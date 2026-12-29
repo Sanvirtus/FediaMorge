@@ -1,0 +1,38 @@
+{
+  "id": "classic",
+  "name": "Classic",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "The original Fedia Morge look: Windows Mica, your accent color, your light or dark theme and a few soft drifting lights.",
+  "baseTheme": "System",
+  "background": {
+    "kind": "Mica"
+  },
+  "shape": {
+    "cornerRadius": 8,
+    "controlCornerRadius": 4,
+    "buttonShape": "Round"
+  },
+  "layout": {
+    "navigation": "Top",
+    "coverSide": "Left",
+    "transport": "UnderCover",
+    "coverShape": "Rounded"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Float",
+      "colors": [
+        "#30808080",
+        "#28A0A0A0"
+      ],
+      "count": 5,
+      "minSize": 260,
+      "maxSize": 460,
+      "speed": 0.6,
+      "opacity": 0.5
+    }
+  ]
+}

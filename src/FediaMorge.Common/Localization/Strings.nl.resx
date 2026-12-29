@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'nl'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Bestanden toevoegen…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Map toevoegen…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Geannuleerd.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Kan het archief “{0}” niet openen: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Comprimeren</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Comprimeren</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Klaar: {0}, {1}, in {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Zet hier bestanden en mappen neer</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Deze map is leeg</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Beide behouden (nieuwe bestanden krijgen een nummer)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>Er staan al bestanden met dezelfde namen in deze map: {0}. Wat moet ermee gebeuren?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>De bestaande bestanden vervangen</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Overslaan en de bestaande bestanden behouden</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Sommige bestanden bestaan al</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Hier uitpakken</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Alles uitpakken in een nieuwe map naast het archief</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Selectie uitpakken…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Uitpakken naar…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Uitgepakt in {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Uitpakken… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} bestanden</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Indeling</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Compressie</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Snelst</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Maximaal</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Normaal</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Opslaan (geen compressie)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Sterkere compressie geeft kleinere archieven, maar duurt langer</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Gewijzigd</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Naam</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>{0} openen…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Opslaan als</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Ingepakt</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Inpakken… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Uit de lijst verwijderen</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>In map weergeven</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Map openen</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Grootte</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Bestanden en mappen</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Omhoog</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Bladeren…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Audiosporen</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Conversie geannuleerd.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Klaar: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Conversie mislukt: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Hardwareversnelling (GPU) gebruiken</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Bronbestand</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Alles behouden</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Selectie behouden</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>In map weergeven</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Uitvoerbestand</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Automatisch: naam_converted.ext naast het origineel</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Pauzeren</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Compatibele streams kopiëren zonder hercoderen (snel)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Als de doelcontainer de bestaande codec accepteert, wordt de stream ongewijzigd gekopieerd in plaats van opnieuw gecodeerd.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Sporen lezen…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Kwaliteit</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Alles verwijderen</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Hervatten</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Converteren…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Converteren</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Ondertitelsporen</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 en WMV kunnen geen tekstondertitels bevatten. Behouden (en vertaalde) ondertitels worden daarom als .srt-bestanden naast de geconverteerde video opgeslagen.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Converteren naar</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Media converteren</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Vertalen uit</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Ondertitels offline vertalen</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Vertalen naar</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV wordt alleen op de CPU gecodeerd en kan bij grote video’s lang duren. MP4 (H.264) gebruikt de grafische kaart en is meestal vele malen sneller.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Er is een onverwachte fout opgetreden en Fedia Morge moet worden gesloten. De details zijn opgeslagen in dit bestand: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Er is een onverwachte fout opgetreden. Je kunt verder werken, maar start Fedia Morge opnieuw als iets zich vreemd gedraagt. De details zijn opgeslagen in het logboek.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Logboekmap openen</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Het logboek blijft op je pc. Er kunnen bestandsnamen in staan; bekijk het voordat je het naar iemand stuurt.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Er is iets misgegaan</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Hiervoor is het gratis programma ffmpeg nodig. Installeer het met "{0}" en probeer het opnieuw.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip-ondertitels</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Toevoegen aan mix</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Mix wissen</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Kies een genre en Fedia Morge componeert, speelt en mixt direct een eigen nummer: zonder samples, zonder internet, nooit twee keer hetzelfde. “Volgende” schrijft een nieuw nummer in hetzelfde genre. Vink meerdere genres aan en druk op “Mix afspelen” om er willekeurig tussen te wisselen.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Nieuw nummer</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Mix afspelen ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Nummer opslaan</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Opgeslagen: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Opslaan… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Alles selecteren</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Verras me</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Akoestisch</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Bands</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Rustig</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Filmmuziek</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Elektronisch</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hiphop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Wereld</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balkan</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Barok</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Keltisch</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Klassiek</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Duistere thriller</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Oost-Aziatisch</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Folk</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Heroïsch</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Indiaas</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Mars</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Middeleeuws</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Meditatie</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Midden-Oosters</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Pianonocturne</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polka</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steelband</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Ware grootte (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Aanpassen aan venster</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Inzoomen</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Uitzoomen</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Terug naar archief</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Comprimeren</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Bestanden en mappen in een archief inpakken</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Converteren</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Het geopende bestand naar een andere indeling converteren (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Zet hier een afbeelding of video neer</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Ondersteunt PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM en meer</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Muziek en radio</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Muziekspeler, afspeellijsten en internetradio</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Openen</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Een afbeelding of video openen (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Taal, thema, Verkenner-menu en vertaalmodellen</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>“{0}” is geen ondersteund afbeeldings- of videobestand.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Bestanden toevoegen</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Map toevoegen</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Zender toevoegen</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Stream-URL toevoegen</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Balans</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Balans tussen linker- en rechterluidspreker (dubbelklik om te centreren)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Afspeellijst wissen</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Mijn muziek</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Afspeellijst verwijderen</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>De afspeellijst “{0}” verwijderen? De muziekbestanden zelf worden niet verwijderd.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Zender bewerken</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Zet hier muziekbestanden of mappen neer, of gebruik “Bestanden toevoegen”.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Exporteren</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>De volledige speler openen</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Generator</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Importeren</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Minispeler</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Overschakelen naar een compacte speler die boven andere vensters blijft</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Nieuwe afspeellijst</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Volgende</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>In de uitzending</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>Kan “{0}” niet afspelen: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Afspeellijst</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Naam van afspeellijst</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} nummers · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Afspeellijst</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Vorige</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Dubbelklik op een zender om te luisteren. Streamlinks (.pls, .m3u) en directe Icecast-/Shoutcast-streams werken.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Radio</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Selectie verwijderen</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Zender verwijderen</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>De zender “{0}” verwijderen?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Naam van afspeellijst wijzigen</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Alles herhalen</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Herhalen uit</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Dit nummer herhalen</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Zoeken in de afspeellijst</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Willekeurig</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Beschrijving</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Zendernaam</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Streamadres (http:// of https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Titel (optioneel)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 seconden terug (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Volledig scherm sluiten (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 seconden vooruit (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Volledig scherm (F11, Enter of middelste muisknop)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Ondertitels laden…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Geen offline model voor {0} → {1}. Download er een in Instellingen → Offline vertaling.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Dempen</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Deze video heeft geen leesbare tekstondertitels om te vertalen.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Afspelen / pauzeren (Spatie)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Vertaalde ondertitels opslaan als .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Positie</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Snelheid</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Ondertitels</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Spoor {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Vertalen uit</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Ondertitels vertalen naar</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Vertaalt de ondertitels op je pc terwijl je kijkt. Er wordt niets naar het internet gestuurd.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Ondertitels vertalen… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Ondertitels vertaald.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Opgeslagen: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} verstreken · nog ongeveer {2}</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} verstreken · resterende tijd schatten…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>Gepauzeerd op {0} · {1} verstreken</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Alles annuleren</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Geannuleerd</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Dit venster sluiten als alles klaar is</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Doorgaan met converteren</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Er worden nog bestanden geconverteerd: {0}. Stoppen en het venster sluiten?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Stoppen en sluiten</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Stoppen met converteren?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Opgeslagen als {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Mislukt: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Alle conversies zijn klaar</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} geconverteerd, {1} mislukt</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>{0} van {1} converteren</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Bestand openen</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Converteren</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Wachten…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Over</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge is vrije opensourcesoftware onder de MIT-licentie: je mag het gebruiken, bestuderen, aanpassen en delen, zolang je de naam van de auteur en de licentietekst behoudt. Er wordt geen enkele garantie gegeven. Het gebruikt alleen .NET en ingebouwde Windows-onderdelen; offline vertaling gebruikt OPUS-MT-modellen van de Universiteit van Helsinki (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Auteur: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Conversie-instellingen</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Taal van ondertitels zonder taalaanduiding</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Downloaden</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Alle talen downloaden</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Geannuleerd na {0} modellen.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Klaar: {0} modellen gedownload; {1} taalparen worden niet aangeboden door OPUS-MT.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Alle taalmodellen zijn al geïnstalleerd.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>{0} taalmodellen downloaden, in totaal ongeveer {1} GB? Dit kan lang duren; je kunt op elk moment annuleren en behouden wat al gedownload is.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Modellen tussen Engels en elke taal, in beide richtingen: ondertitels kunnen dan offline tussen twee willekeurige talen worden vertaald</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Download geannuleerd.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Model {0} → {1} geïnstalleerd.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Een model downloaden</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Model {0} → {1} downloaden…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Model {0} van {1} downloaden: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Algemeen</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Geïnstalleerde modellen</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Taal</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>MIT-licentie</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Licenties van derden</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Minimaliseren naar het systeemvak</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Bij het minimaliseren verdwijnt het venster naast de klok; de muziek speelt door en het menu van het pictogram bevat Afspelen/Pauzeren, Volgende en Vorige.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Modellenmap</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Nog geen vertaalmodellen geïnstalleerd.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Map openen</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Gelijktijdige conversies op de achtergrond</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>“Openen in Fedia Morge” en “Hier uitpakken” bij archieven</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Archieven</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Audio-indelingen in het menu</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>“Toevoegen aan archief” bij elk bestand en elke map</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Afbeeldingsindelingen in het menu</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Contextmenu van Verkenner</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Voegt “Converteren naar” toe aan het rechtermuisknopmenu van afbeeldingen, video’s en muziek, “Openen in Fedia Morge” en “Hier uitpakken” aan archieven en “Toevoegen aan archief” aan elk bestand en elke map. Conversies worden op de achtergrond uitgevoerd en het nieuwe bestand wordt naast het origineel opgeslagen. In Windows 11 staan de opties onder “Meer opties weergeven”.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>“Converteren naar” tonen in het rechtermuisknopmenu</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Video-indelingen in het menu</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Broncode op GitHub</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Thema</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Offline vertaling</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge vertaalt ondertitels met een eigen neurale vertaalengine die volledig op je pc draait. Elk taalpaar heeft een model nodig (ongeveer 300–950 MB), dat eenmalig van Hugging Face wordt gedownload. Paren zonder direct model worden via het Engels vertaald.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Toevoegen aan archief (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Converteren naar</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Hier uitpakken (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Openen in Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>ingebouwd</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>door {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Zelf een maken</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Kopieert de actieve skin naar een nieuwe skin die je kunt bewerken</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Skin verwijderen</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>De skin “{0}” verwijderen? De map wordt verwijderd.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Een skin verandert het hele uiterlijk van Fedia Morge: kleuren, achtergrond, vormen, lettertypen en de plaats van de bediening. Klik op een skin om te wisselen. Je eigen skins staan in de skinsmap, elk in een eigen map met een skin.json; wijzigingen zijn meteen zichtbaar.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Zo maak je een skin</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Skin installeren…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Naam van je skin</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Skinsmap openen</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Skins</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Donker</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Licht</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Windows-instelling gebruiken</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Systeeminstelling gebruiken</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} bestanden geconverteerd</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Conversie voltooid</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>In map weergeven</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Afsluiten</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Fedia Morge openen</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Pauzeren</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Afspelen</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Sluiten</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Minimaliseren</value>
+  </data>
+</root>

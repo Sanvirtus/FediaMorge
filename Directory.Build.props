@@ -1,0 +1,22 @@
+<Project>
+  <!-- Shared settings for every project in the FediaMorge solution. -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>0.1.0</Version>
+    <Authors>Sanvirtus</Authors>
+    <Company>Fedia Morge</Company>
+    <Product>Fedia Morge</Product>
+    <Copyright>Copyright (C) 2026 Sanvirtus</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/Sanvirtus/FediaMorge</RepositoryUrl>
+  </PropertyGroup>
+
+  <!-- Published builds ship without debug symbols (no .pdb files next to the single FediaMorge.exe). -->
+  <PropertyGroup Condition="'$(_IsPublishing)' == 'true'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+</Project>

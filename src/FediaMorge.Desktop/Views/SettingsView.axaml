@@ -1,0 +1,86 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+    x:Class="FediaMorge.Desktop.Views.SettingsView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    xmlns:views="using:FediaMorge.Desktop.Views"
+    xmlns:viewModels="using:FediaMorge.Desktop.ViewModels"
+    x:DataType="viewModels:SettingsViewModel">
+
+    <ScrollViewer>
+        <StackPanel Margin="16,12" Spacing="12">
+            <TextBlock Classes="heading" Text="{helpers:Loc Settings_General}" />
+            <Border Classes="card">
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="16">
+                    <StackPanel Spacing="6">
+                        <TextBlock Text="{helpers:Loc Settings_Language}" />
+                        <ComboBox HorizontalAlignment="Stretch" ItemsSource="{Binding Languages}"
+                                  SelectedItem="{Binding SelectedLanguage}" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="1" Spacing="6">
+                        <TextBlock Text="{helpers:Loc Settings_Theme}" />
+                        <ComboBox HorizontalAlignment="Stretch" ItemsSource="{Binding Themes}"
+                                  SelectedIndex="{Binding SelectedThemeIndex}" />
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <TextBlock Classes="heading" Text="{helpers:Loc Skins_Title}" />
+            <Border Classes="card">
+                <StackPanel Spacing="10">
+                    <ListBox Background="Transparent" ItemsSource="{Binding Skins}"
+                             SelectedItem="{Binding SelectedSkin}"
+                             ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                        <ListBox.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <WrapPanel ItemWidth="150" />
+                            </ItemsPanelTemplate>
+                        </ListBox.ItemsPanel>
+                        <ListBox.ItemTemplate>
+                            <DataTemplate x:DataType="viewModels:SkinOptionViewModel">
+                                <StackPanel Spacing="6">
+                                    <Border Height="64" CornerRadius="6" Background="{Binding Preview}">
+                                        <Border Width="36" Height="8" CornerRadius="4" HorizontalAlignment="Left"
+                                                VerticalAlignment="Bottom"
+                                                Margin="8" Background="{Binding Accent}" />
+                                    </Border>
+                                    <TextBlock TextTrimming="CharacterEllipsis" Text="{Binding Name}" />
+                                </StackPanel>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                    <Button Content="{helpers:Loc Skins_OpenFolder}" Command="{Binding OpenSkinFolderCommand}" />
+                </StackPanel>
+            </Border>
+
+            <TextBlock Classes="heading" Text="{helpers:Loc Settings_Translation}" />
+            <Border Classes="card">
+                <StackPanel Spacing="10">
+                    <TextBlock Classes="secondary" TextWrapping="Wrap"
+                               Text="{helpers:Loc Settings_Translation_Description}" />
+                    <TextBlock Text="{helpers:Loc Settings_DefaultSubtitleLanguage}" />
+                    <ComboBox MinWidth="280" ItemsSource="{Binding Languages}"
+                              SelectedItem="{Binding SubtitleLanguage}" />
+                    <views:TranslationModelsView DataContext="{Binding TranslationModels}" />
+                </StackPanel>
+            </Border>
+
+            <TextBlock Classes="heading" Text="{helpers:Loc Settings_About}" />
+            <Border Classes="card">
+                <StackPanel Spacing="8">
+                    <TextBlock FontWeight="SemiBold" Text="{Binding Version}" />
+                    <TextBlock Classes="secondary" TextWrapping="Wrap" Text="Copyright (C) 2026 Sanvirtus · MIT" />
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <Button Content="{helpers:Loc Settings_SourceCode}" Command="{Binding OpenRepositoryCommand}" />
+                        <Button Content="{helpers:Loc Settings_ThirdPartyLicenses}" Click="OnLicensesClick" />
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

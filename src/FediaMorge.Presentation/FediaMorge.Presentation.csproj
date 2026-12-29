@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\FediaMorge.Library.props"/>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Archives\FediaMorge.Archives.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Imaging\FediaMorge.Imaging.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Media\FediaMorge.Media.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Music\FediaMorge.Music.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Subtitles\FediaMorge.Subtitles.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Translation\FediaMorge.Translation.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Common.Enums"/>
+    <Using Include="FediaMorge.Common.Interfaces"/>
+    <Using Include="FediaMorge.Common.Models"/>
+    <Using Include="FediaMorge.Compression.Enums"/>
+    <Using Include="FediaMorge.Archives.Models"/>
+    <Using Include="FediaMorge.Archives.Interfaces"/>
+    <Using Include="FediaMorge.Imaging.Models"/>
+    <Using Include="FediaMorge.Imaging.Interfaces"/>
+    <Using Include="FediaMorge.Media.Models"/>
+    <Using Include="FediaMorge.Media.Interfaces"/>
+    <Using Include="FediaMorge.Music.Enums"/>
+    <Using Include="FediaMorge.Music.Models"/>
+    <Using Include="FediaMorge.Subtitles.Models"/>
+    <Using Include="FediaMorge.Subtitles.Interfaces"/>
+    <Using Include="FediaMorge.Translation.Models"/>
+    <Using Include="FediaMorge.Translation.Interfaces"/>
+    <Using Include="FediaMorge.Presentation.Enums"/>
+    <Using Include="FediaMorge.Presentation.Models"/>
+    <Using Include="FediaMorge.Presentation.Interfaces"/>
+  </ItemGroup>
+
+</Project>

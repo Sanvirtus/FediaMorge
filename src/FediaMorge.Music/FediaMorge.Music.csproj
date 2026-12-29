@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The music generator, playlists, internet radio and audio tags. -->
+  <Import Project="..\FediaMorge.Library.props"/>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Common.Enums"/>
+    <Using Include="FediaMorge.Common.Models"/>
+    <Using Include="FediaMorge.Music.Enums"/>
+    <Using Include="FediaMorge.Music.Models"/>
+    <Using Include="FediaMorge.Music.Interfaces"/>
+  </ItemGroup>
+
+</Project>

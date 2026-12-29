@@ -1,0 +1,93 @@
+{
+  "id": "sakura",
+  "name": "Sakura",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Soft pink and lavender, round shapes, a spinning record and cherry blossom petals drifting by.",
+  "baseTheme": "Light",
+  "colors": {
+    "accent": "#E64E8D",
+    "accentText": "#C2185B",
+    "onAccent": "#FFFFFF",
+    "surface": "#C8FFFFFF",
+    "surfaceBorder": "#40E64E8D",
+    "layer": "#55FFF2F7",
+    "textSecondary": "#9A6A80"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 120,
+    "gradientStops": [
+      "#FFDDEA",
+      "#FFF3F8",
+      "#F1E4FF"
+    ],
+    "glows": [
+      {
+        "color": "#70FF9EC6",
+        "centerX": 0.12,
+        "centerY": 0.08,
+        "radius": 0.55
+      },
+      {
+        "color": "#60CDB4FF",
+        "centerX": 0.92,
+        "centerY": 0.9,
+        "radius": 0.6
+      },
+      {
+        "color": "#50FFFFFF",
+        "centerX": 0.6,
+        "centerY": 0.35,
+        "radius": 0.4
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 20,
+    "controlCornerRadius": 12,
+    "buttonShape": "Round"
+  },
+  "fonts": {
+    "heading": "Palatino Linotype"
+  },
+  "layout": {
+    "navigation": "Top",
+    "coverSide": "Left",
+    "transport": "UnderCover",
+    "coverShape": "Circle",
+    "spinCover": true
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Petal",
+      "motion": "Fall",
+      "colors": [
+        "#D8FFB3CC",
+        "#C8FF8DB4",
+        "#B0FFFFFF",
+        "#C0F7C4DA"
+      ],
+      "count": 30,
+      "minSize": 7,
+      "maxSize": 14,
+      "speed": 0.7,
+      "opacity": 0.9
+    },
+    {
+      "kind": "Particles",
+      "shape": "Circle",
+      "motion": "Twinkle",
+      "colors": [
+        "#90FFFFFF",
+        "#70FFC2DA"
+      ],
+      "count": 24,
+      "minSize": 3,
+      "maxSize": 7,
+      "speed": 0.8,
+      "opacity": 0.7
+    }
+  ]
+}

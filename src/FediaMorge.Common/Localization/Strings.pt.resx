@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'pt'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Adicionar arquivos…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Adicionar pasta…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Cancelado.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Não foi possível abrir o arquivo compactado “{0}”: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Compactar</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Compactar</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Concluído: {0}, {1}, em {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Solte arquivos e pastas aqui</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Esta pasta está vazia</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Manter ambos (os novos recebem um número)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>Já existem arquivos com os mesmos nomes nesta pasta: {0}. O que fazer com eles?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Substituir os arquivos existentes</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Ignorar e manter os arquivos existentes</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Alguns arquivos já existem</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Extrair aqui</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Extrair tudo para uma nova pasta ao lado do arquivo compactado</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Extrair selecionados…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Extrair para…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Extraído para {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Extraindo… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} arquivos</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Formato</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Compactação</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Mais rápida</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Máxima</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Armazenar (sem compactação)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Uma compactação maior gera arquivos menores, mas demora mais</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Modificado</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Nome</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>Abrindo {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Salvar como</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Compactado</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Compactando… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Remover da lista</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Mostrar na pasta</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Abrir pasta</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Tamanho</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Arquivos e pastas</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Acima</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Procurar…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Faixas de áudio</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Conversão cancelada.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Concluído: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Falha na conversão: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Usar aceleração de hardware (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Arquivo de origem</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Manter todas</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Manter selecionadas</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Mostrar na pasta</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Arquivo de saída</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Automático: nome_converted.ext ao lado do original</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Pausar</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Copiar fluxos compatíveis sem recodificar (rápido)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Quando o contêiner de destino aceita o codec existente, o fluxo é copiado sem alterações em vez de ser recodificado.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Lendo faixas…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Qualidade</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Remover todas</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Continuar</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Convertendo…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Converter</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Faixas de legendas</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 e WMV não podem guardar legendas de texto; por isso, as legendas mantidas (e traduzidas) são salvas como arquivos .srt ao lado do vídeo convertido.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Converter para</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Converter mídia</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Traduzir de</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Traduzir legendas offline</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Traduzir para</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV é codificado apenas na CPU e pode demorar muito em vídeos grandes. MP4 (H.264) usa a placa de vídeo e costuma ser muitas vezes mais rápido.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Ocorreu um erro inesperado e o Fedia Morge precisa ser fechado. Os detalhes foram salvos neste arquivo: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Ocorreu um erro inesperado. Você pode continuar, mas se algo se comportar de forma estranha, reinicie o Fedia Morge. Os detalhes foram salvos no registro.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Abrir a pasta do registro</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>O registro fica no seu PC. Ele pode conter nomes de arquivos; confira-o antes de enviar a alguém.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Algo deu errado</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Isto requer o programa gratuito ffmpeg. Instale-o com "{0}" e tente novamente.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>Legendas SubRip</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Adicionar ao mix</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Limpar mix</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Escolha um gênero e o Fedia Morge compõe, toca e mixa uma música original na hora: sem samples, sem internet, nunca igual. “Próxima” escreve outra música do mesmo gênero. Marque vários gêneros e clique em “Tocar mix” para alternar entre eles ao acaso.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Nova música</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Tocar mix ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Salvar música</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Salvo: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Salvando… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Selecionar tudo</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Surpreenda-me</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Acústica</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Bandas</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Relaxante</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Cinematográfica</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Eletrônica</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hip-hop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Mundo</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balcânica</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Barroco</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Celta</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Clássica</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Suspense sombrio</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Leste Asiático</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Folk</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Heroica</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Indiana</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Marcha</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Medieval</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Meditação</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Oriente Médio</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Noturno para piano</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polca</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steel band</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Tamanho real (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Ajustar à janela</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Ampliar</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Reduzir</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Voltar ao arquivo compactado</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Compactar</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Reunir arquivos e pastas em um arquivo compactado</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Converter</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Converter o arquivo aberto para outro formato (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Solte uma imagem ou um vídeo aqui</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Compatível com PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM e outros</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Música e rádio</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Player de música, playlists e rádio pela internet</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Abrir</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Abrir uma imagem ou um vídeo (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Configurações</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Idioma, tema, menu do Explorador e modelos de tradução</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>“{0}” não é um arquivo de imagem ou vídeo compatível.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Adicionar arquivos</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Adicionar pasta</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Adicionar estação</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Adicionar URL de transmissão</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Balanço</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Balanço entre o alto-falante esquerdo e o direito (clique duplo para centralizar)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Limpar playlist</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Minhas músicas</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Excluir playlist</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>Excluir a playlist “{0}”? Os arquivos de música não serão excluídos.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Editar estação</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Solte arquivos ou pastas de música aqui, ou use “Adicionar arquivos”.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Exportar</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Abrir o player completo</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Gerador</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Importar</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Miniplayer</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Mudar para um player compacto que fica sobre as outras janelas</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Nova playlist</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Próxima</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>No ar</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>Não foi possível tocar “{0}”: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Playlist</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Nome da playlist</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} faixas · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Playlist</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Anterior</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Clique duas vezes em uma estação para ouvir. Links de transmissão (.pls, .m3u) e transmissões diretas Icecast/Shoutcast funcionam.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Rádio</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Remover selecionados</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Remover estação</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Remover a estação “{0}”?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Renomear playlist</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Repetir tudo</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Sem repetição</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Repetir esta faixa</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Pesquisar na playlist</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Aleatório</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Descrição</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Gênero</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Nome da estação</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Endereço da transmissão (http:// ou https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Título (opcional)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Áudio</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>Voltar 10 segundos (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Sair da tela cheia (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>Avançar 10 segundos (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Tela cheia (F11, Enter ou clique do meio)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Carregando legendas…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Não há modelo offline para {0} → {1}. Baixe um em Configurações → Tradução offline.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Sem som</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Este vídeo não tem legendas de texto legíveis para traduzir.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Reproduzir / pausar (Espaço)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Salvar legendas traduzidas como .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Posição</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Velocidade</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Legendas</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Desativadas</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Faixa {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Traduzir de</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Traduzir legendas para</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Traduz as legendas no seu PC enquanto você assiste. Nada é enviado à internet.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Desativada</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Traduzindo legendas… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Legendas traduzidas.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Salvo: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} decorrido · cerca de {2} restantes</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} decorrido · estimando o tempo restante…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>Pausado em {0} · {1} decorrido</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Cancelar tudo</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Cancelado</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Fechar esta janela quando tudo terminar</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Continuar convertendo</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Ainda há arquivos sendo convertidos: {0}. Parar e fechar a janela?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Parar e fechar</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Parar a conversão?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Salvo como {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Falhou: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Todas as conversões terminaram</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} convertidos, {1} com falha</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Convertendo {0} de {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Abrir arquivo</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Convertendo</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Aguardando…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Sobre</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>O Fedia Morge é um software livre e de código aberto sob a licença MIT: você pode usá-lo, estudá-lo, modificá-lo e compartilhá-lo, desde que mantenha o crédito ao autor e o texto da licença. Ele não tem nenhuma garantia. Usa apenas .NET e componentes integrados ao Windows; a tradução offline usa modelos OPUS-MT da Universidade de Helsinque (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Autor: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Padrões de conversão</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Idioma das legendas sem indicação de idioma</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Baixar</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Baixar todos os idiomas</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Cancelado após {0} modelos.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Concluído: {0} modelos baixados; {1} pares de idiomas não são oferecidos pelo OPUS-MT.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Todos os modelos de idioma já estão instalados.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Baixar {0} modelos de idioma, cerca de {1} GB no total? Pode demorar muito; você pode cancelar a qualquer momento e manter o que já foi baixado.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Modelos entre o inglês e cada idioma, nos dois sentidos: assim as legendas podem ser traduzidas offline entre quaisquer dois idiomas</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Download cancelado.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Modelo {0} → {1} instalado.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Baixar um modelo</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Baixando o modelo {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Baixando o modelo {0} de {1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Geral</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Modelos instalados</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>Licença MIT</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Licenças de terceiros</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Minimizar para a área de notificação</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Ao ser minimizada, a janela se esconde ao lado do relógio; a música continua tocando e o menu do ícone tem Reproduzir/Pausar, Próxima e Anterior.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Pasta dos modelos</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Nenhum modelo de tradução instalado ainda.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Abrir pasta</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Conversões simultâneas em segundo plano</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>“Abrir no Fedia Morge” e “Extrair aqui” em arquivos compactados</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Arquivos compactados</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Formatos de áudio no menu</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>“Adicionar ao arquivo compactado” em todos os arquivos e pastas</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Formatos de imagem no menu</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Menu de contexto do Explorador</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Adiciona “Converter para” ao menu do botão direito de imagens, vídeos e músicas, “Abrir no Fedia Morge” e “Extrair aqui” aos arquivos compactados e “Adicionar ao arquivo compactado” a todos os arquivos e pastas. As conversões ocorrem em segundo plano e o novo arquivo é salvo ao lado do original. No Windows 11, as opções ficam em “Mostrar mais opções”.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Mostrar “Converter para” no menu do botão direito</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Formatos de vídeo no menu</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Código-fonte no GitHub</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Configurações</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Tradução offline</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>O Fedia Morge traduz legendas com seu próprio mecanismo neural, que funciona inteiramente no seu PC. Cada par de idiomas precisa de um modelo (cerca de 300–950 MB), baixado uma única vez do Hugging Face. Pares sem modelo direto são traduzidos por meio do inglês.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Adicionar ao arquivo compactado (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Converter para</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Extrair aqui (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Abrir no Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>integrada</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>de {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Criar a minha</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Copia a skin ativa para uma nova skin que você pode editar</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Excluir skin</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>Excluir a skin “{0}”? A pasta dela será removida.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Uma skin muda todo o visual do Fedia Morge: cores, plano de fundo, formas, fontes e a posição dos controles. Clique em uma skin para aplicá-la. Suas skins ficam na pasta de skins, uma pasta para cada uma com um skin.json; as alterações aparecem na hora.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Como criar uma skin</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Instalar skin…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Nome da sua skin</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Abrir pasta de skins</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Skins</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Escuro</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Claro</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Usar a configuração do Windows</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Usar a configuração do sistema</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} arquivos convertidos</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Conversão concluída</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Mostrar na pasta</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Sair</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Abrir o Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Pausar</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Reproduzir</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Fechar</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Minimizar</value>
+  </data>
+</root>

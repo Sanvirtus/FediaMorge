@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'mr'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>फायली जोडा…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>फोल्डर जोडा…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>रद्द केले.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>संग्रह “{0}” उघडता आला नाही: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>संकुचित करा</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>संकुचित करा</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>पूर्ण: {0}, {1}, {2} मध्ये</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>फायली आणि फोल्डर येथे सोडा</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>हे फोल्डर रिकामे आहे</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>दोन्ही ठेवा (नवीन फायलींना क्रमांक मिळेल)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>या फोल्डरमध्ये याच नावाच्या फायली आधीच आहेत: {0}. त्यांचे काय करायचे?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>विद्यमान फायली बदला</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>वगळा आणि विद्यमान फायली ठेवा</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>काही फायली आधीच अस्तित्वात आहेत</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>येथे काढा</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>सर्व काही संग्रहाशेजारील नवीन फोल्डरमध्ये काढा</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>निवडलेले काढा…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>येथे काढा: निवडा…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>{0} मध्ये काढले</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>काढत आहे… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} फायली</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>स्वरूप</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>संकोचन</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>सर्वात जलद</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>कमाल</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>सामान्य</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>फक्त साठवा (संकोचन नाही)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>जास्त संकोचनाने संग्रह लहान होतो, पण वेळ जास्त लागतो</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>अल्ट्रा</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>बदलले</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>नाव</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>{0} उघडत आहे…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>या नावाने जतन करा</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>संकुचित</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>पॅक करत आहे… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>सूचीतून काढा</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>फोल्डरमध्ये दाखवा</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>फोल्डर उघडा</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>आकार</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>फायली आणि फोल्डर</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>वर</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>ब्राउझ करा…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>रद्द करा</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>ऑडिओ ट्रॅक</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>रूपांतरण रद्द केले.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>पूर्ण: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>रूपांतरण अयशस्वी: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>हार्डवेअर प्रवेग वापरा (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>मूळ फाइल</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>सर्व ठेवा</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>निवडलेले ठेवा</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>फोल्डरमध्ये दाखवा</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>आउटपुट फाइल</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>स्वयंचलित: मूळ फाइलशेजारी नाव_converted.ext</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>विराम द्या</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>सुसंगत स्ट्रीम पुन्हा एन्कोड न करता कॉपी करा (जलद)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>लक्ष्य कंटेनर सध्याचा कोडेक स्वीकारत असल्यास स्ट्रीम पुन्हा एन्कोड न करता जसाच्या तसा कॉपी होतो.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>ट्रॅक वाचत आहे…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>गुणवत्ता</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>सर्व काढा</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>पुढे सुरू ठेवा</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>रूपांतर करत आहे…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>रूपांतरित करा</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>उपशीर्षक ट्रॅक</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 आणि WMV मजकूर उपशीर्षके साठवू शकत नाहीत, म्हणून ठेवलेली (आणि अनुवादित) उपशीर्षके रूपांतरित व्हिडिओशेजारी .srt फायलींमध्ये जतन होतात.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>यामध्ये रूपांतरित करा</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>मीडिया रूपांतरित करा</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>या भाषेतून अनुवाद</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>उपशीर्षकांचा ऑफलाइन अनुवाद करा</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>या भाषेत अनुवाद</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV फक्त CPU वर एन्कोड होते आणि मोठ्या व्हिडिओंसाठी बराच वेळ लागू शकतो. MP4 (H.264) ग्राफिक्स कार्ड वापरते आणि सहसा कितीतरी पट जलद असते.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>अनपेक्षित त्रुटी आली आणि Fedia Morge बंद करावे लागेल. तपशील या फाइलमध्ये जतन केले आहेत: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>अनपेक्षित त्रुटी आली. तुम्ही काम सुरू ठेवू शकता, पण काही विचित्र वाटल्यास Fedia Morge पुन्हा सुरू करा. तपशील लॉगमध्ये जतन केले आहेत.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>लॉग फोल्डर उघडा</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>लॉग फक्त तुमच्या PC वर राहतो. त्यात फायलींची नावे असू शकतात, म्हणून कोणालाही पाठवण्यापूर्वी तपासा.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>काहीतरी चूक झाली</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>यासाठी मोफत ffmpeg प्रोग्राम आवश्यक आहे. तो "{0}" ने स्थापित करा आणि पुन्हा प्रयत्न करा.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip उपशीर्षके</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>मिक्समध्ये जोडा</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>मिक्स रिकामे करा</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>एक शैली निवडा आणि Fedia Morge लगेच मूळ गाणे रचेल, वाजवेल आणि मिक्स करेल: नमुने नाहीत, इंटरनेट नाही, कधीही सारखे नाही. “पुढील” त्याच शैलीत नवीन गाणे तयार करते. अनेक शैलींवर खूण करा आणि त्यांच्यात यादृच्छिकपणे बदलण्यासाठी “मिक्स वाजवा” दाबा.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>नवीन गाणे</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>मिक्स वाजवा ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>गाणे जतन करा</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>जतन केले: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>जतन करत आहे… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>सर्व निवडा</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>मला चकित करा</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>अकूस्टिक</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>बँड</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>निवांत</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>चित्रपट संगीत</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>इलेक्ट्रॉनिक</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>हिप-हॉप</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>जागतिक</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>बाल्कन</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>बरोक</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>केल्टिक</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>पाश्चात्त्य शास्त्रीय</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>गडद थ्रिलर</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>पूर्व आशियाई</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>लोकसंगीत</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>वीरश्रीयुक्त</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>भारतीय</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>मार्च</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>मध्ययुगीन</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>ध्यान</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>मध्य पूर्वेकडील</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>पियानो नॉक्टर्न</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>पोल्का</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>स्टील बँड</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>प्रत्यक्ष आकार (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>विंडोमध्ये बसवा</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>मोठे करा</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>लहान करा</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>संग्रहाकडे परत</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>संकुचित करा</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>फायली आणि फोल्डर एका संग्रहात पॅक करा</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>रूपांतरित करा</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>उघडलेली फाइल दुसऱ्या स्वरूपात बदला (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>प्रतिमा किंवा व्हिडिओ येथे टाका</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM इत्यादींना समर्थन</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>संगीत आणि रेडिओ</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>संगीत प्लेअर, प्लेलिस्ट आणि इंटरनेट रेडिओ</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>उघडा</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>प्रतिमा किंवा व्हिडिओ उघडा (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>सेटिंग्ज</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>भाषा, थीम, Explorer मेनू आणि अनुवाद मॉडेल</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>“{0}” ही समर्थित प्रतिमा किंवा व्हिडिओ फाइल नाही.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>फायली जोडा</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>फोल्डर जोडा</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>स्टेशन जोडा</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>स्ट्रीम URL जोडा</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>संतुलन</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>डाव्या आणि उजव्या स्पीकरचे संतुलन (मध्यभागी आणण्यासाठी डबल-क्लिक करा)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>प्लेलिस्ट रिकामी करा</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>माझे संगीत</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>प्लेलिस्ट हटवा</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>प्लेलिस्ट “{0}” हटवायची? संगीत फायली हटवल्या जाणार नाहीत.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>स्टेशन संपादित करा</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>संगीत फायली किंवा फोल्डर येथे सोडा, किंवा “फायली जोडा” वापरा.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>निर्यात करा</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>पूर्ण प्लेअर उघडा</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>जनरेटर</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>आयात करा</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>मिनी प्लेअर</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>इतर विंडोंच्या वर राहणाऱ्या लहान प्लेअरवर जा</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>नवीन प्लेलिस्ट</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>पुढील</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>प्रसारण सुरू</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>“{0}” वाजवता आले नाही: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>प्लेलिस्ट</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>प्लेलिस्टचे नाव</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} ट्रॅक · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>प्लेलिस्ट</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>मागील</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>ऐकण्यासाठी स्टेशनवर डबल-क्लिक करा. स्ट्रीम दुवे (.pls, .m3u) आणि थेट Icecast/Shoutcast स्ट्रीम चालतात.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>रेडिओ</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>निवडलेले काढा</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>स्टेशन काढा</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>स्टेशन “{0}” काढायचे?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>प्लेलिस्टचे नाव बदला</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>सर्व पुन्हा वाजवा</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>पुनरावृत्ती बंद</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>हा ट्रॅक पुन्हा वाजवा</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>प्लेलिस्टमध्ये शोधा</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>शफल</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>वर्णन</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>शैली</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>स्टेशनचे नाव</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>स्ट्रीमचा पत्ता (http:// किंवा https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>शीर्षक (ऐच्छिक)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>ऑडिओ</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 सेकंद मागे (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>पूर्ण स्क्रीनमधून बाहेर पडा (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 सेकंद पुढे (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>पूर्ण स्क्रीन (F11, Enter किंवा मधले क्लिक)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>उपशीर्षके लोड होत आहेत…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>{0} → {1} साठी ऑफलाइन मॉडेल नाही. सेटिंग्ज → ऑफलाइन अनुवाद मधून डाउनलोड करा.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>आवाज बंद</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>या व्हिडिओत अनुवाद करण्याजोगी मजकूर उपशीर्षके नाहीत.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>वाजवा / विराम (Space)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>अनुवादित उपशीर्षके .srt म्हणून जतन करा</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>स्थान</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>वेग</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>उपशीर्षके</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>बंद</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>ट्रॅक {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>या भाषेतून अनुवाद</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>उपशीर्षकांचे भाषांतर करा</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>पाहताना उपशीर्षकांचा अनुवाद तुमच्या PC वरच होतो. इंटरनेटवर काहीही पाठवले जात नाही.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>बंद</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>उपशीर्षकांचा अनुवाद होत आहे… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>उपशीर्षकांचा अनुवाद झाला.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>जतन केले: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>आवाज</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} झाले · सुमारे {2} बाकी</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} झाले · उरलेल्या वेळेचा अंदाज घेत आहे…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>{0} वर थांबवले · {1} झाले</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>सर्व रद्द करा</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>रद्द केले</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>सर्व पूर्ण झाल्यावर ही विंडो बंद करा</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>रूपांतरण सुरू ठेवा</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>फायली अजून रूपांतरित होत आहेत: {0}. त्या थांबवून विंडो बंद करायची?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>थांबवा आणि बंद करा</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>रूपांतरण थांबवायचे?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>{0} म्हणून जतन केले · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>अयशस्वी: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>सर्व रूपांतरणे पूर्ण झाली</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} रूपांतरित, {1} अयशस्वी</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>{1} पैकी {0} रूपांतरित होत आहे</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>फाइल उघडा</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — रूपांतर करत आहे</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>प्रतीक्षेत…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>परिचय</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge हे मुक्त आणि ओपन-सोर्स सॉफ्टवेअर आहे, जे MIT परवान्याखाली आहे: लेखकाचे नाव आणि परवान्याचा मजकूर कायम ठेवून तुम्ही ते वापरू, अभ्यासू, बदलू आणि शेअर करू शकता. कोणतीही हमी नाही. ते फक्त .NET आणि Windows चे अंगभूत घटक वापरते; ऑफलाइन अनुवाद हेलसिंकी विद्यापीठाची OPUS-MT मॉडेल (CC BY 4.0) वापरतो.</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>लेखक: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>रूपांतरणाची मूलभूत सेटिंग्ज</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>भाषा टॅग नसलेल्या उपशीर्षकांची भाषा</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>डाउनलोड करा</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>सर्व भाषा डाउनलोड करा</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>{0} मॉडेलनंतर रद्द केले.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>पूर्ण: {0} मॉडेल डाउनलोड झाली; {1} भाषा जोड्या OPUS-MT मध्ये उपलब्ध नाहीत.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>सर्व भाषा मॉडेल आधीच स्थापित आहेत.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>{0} भाषा मॉडेल, एकूण सुमारे {1} GB, डाउनलोड करायची? यास बराच वेळ लागू शकतो; तुम्ही कधीही रद्द करू शकता आणि डाउनलोड झालेली मॉडेल राहतील.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>इंग्रजी आणि प्रत्येक भाषेदरम्यान दोन्ही दिशांची मॉडेल: मग कोणत्याही दोन भाषांमध्ये उपशीर्षकांचा ऑफलाइन अनुवाद करता येतो</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>डाउनलोड रद्द केले.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>मॉडेल {0} → {1} स्थापित झाले.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>मॉडेल डाउनलोड करा</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>मॉडेल {0} → {1} डाउनलोड होत आहे…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>{1} पैकी मॉडेल {0} डाउनलोड होत आहे: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>सामान्य</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>स्थापित मॉडेल</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>भाषा</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>MIT परवाना</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>तृतीय-पक्ष परवाने</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>सूचना क्षेत्रात लहान करा</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>लहान केल्यावर विंडो घड्याळाजवळ लपते; संगीत सुरू राहते आणि चिन्हाच्या मेनूमध्ये वाजवा/विराम, पुढील आणि मागील असतात.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>मॉडेल फोल्डर</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>अद्याप कोणतेही अनुवाद मॉडेल स्थापित नाही.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>फोल्डर उघडा</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>पार्श्वभूमीत एकाच वेळी होणारी रूपांतरणे</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>संग्रहांवर “Fedia Morge मध्ये उघडा” आणि “येथे काढा”</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>संग्रह</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>मेनूमधील ऑडिओ स्वरूपे</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>प्रत्येक फाइल आणि फोल्डरवर “संग्रहात जोडा”</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>मेनूमधील प्रतिमा स्वरूपे</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Explorer चा संदर्भ मेनू</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>प्रतिमा, व्हिडिओ आणि संगीताच्या राइट-क्लिक मेनूमध्ये “यामध्ये रूपांतरित करा”, संग्रहांमध्ये “Fedia Morge मध्ये उघडा” आणि “येथे काढा”, तसेच प्रत्येक फाइल आणि फोल्डरमध्ये “संग्रहात जोडा” जोडते. रूपांतरण पार्श्वभूमीत चालते आणि नवीन फाइल मूळ फाइलशेजारी जतन होते. Windows 11 मध्ये हे “Show more options” खाली असतात.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>राइट-क्लिक मेनूमध्ये “यामध्ये रूपांतरित करा” दाखवा</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>मेनूमधील व्हिडिओ स्वरूपे</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>GitHub वरील सोर्स कोड</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>थीम</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>सेटिंग्ज</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>ऑफलाइन अनुवाद</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge स्वतःच्या न्यूरल अनुवाद इंजिनने उपशीर्षकांचा अनुवाद करते, जे पूर्णपणे तुमच्या PC वर चालते. प्रत्येक भाषा जोडीसाठी एक मॉडेल (सुमारे 300–950 MB) लागते, जे Hugging Face वरून एकदाच डाउनलोड होते. थेट मॉडेल नसलेल्या जोड्यांचा अनुवाद इंग्रजीमार्गे होतो.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>संग्रहात जोडा (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>यामध्ये रूपांतरित करा</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>येथे काढा (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Fedia Morge मध्ये उघडा</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>अंगभूत</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>{0} यांची</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>स्वतःची तयार करा</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>सक्रिय स्किन संपादन करता येणाऱ्या नवीन स्किनमध्ये कॉपी करते</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>स्किन हटवा</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>स्किन “{0}” हटवायची? तिचे फोल्डर काढले जाईल.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>स्किन Fedia Morge चे संपूर्ण रूप बदलते: रंग, पार्श्वभूमी, आकार, फॉन्ट आणि नियंत्रणांची जागा. बदलण्यासाठी स्किनवर क्लिक करा. तुमच्या स्किन स्किन फोल्डरमध्ये असतात, प्रत्येकीचे skin.json असलेले स्वतंत्र फोल्डर; बदल लगेच दिसतात.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>स्किन कशी बनवावी</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>स्किन स्थापित करा…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>तुमच्या स्किनचे नाव</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>स्किन फोल्डर उघडा</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>स्किन</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>गडद</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>फिकट</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Windows सेटिंग वापरा</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>सिस्टम सेटिंग वापरा</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} फायली रूपांतरित झाल्या</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>रूपांतरण पूर्ण झाले</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>फोल्डरमध्ये दाखवा</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>बाहेर पडा</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Fedia Morge उघडा</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>विराम द्या</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>वाजवा</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>बंद करा</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>लहान करा</value>
+  </data>
+</root>

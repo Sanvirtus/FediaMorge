@@ -1,0 +1,341 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+  x:Class="FediaMorge.App.Views.Music.MusicPlayerView"
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:helpers="using:FediaMorge.App.Helpers"
+  xmlns:shared="using:FediaMorge.Presentation.ViewModels.Music"
+  xmlns:viewModels="using:FediaMorge.App.ViewModels.Music"
+  KeyboardAcceleratorPlacementMode="Hidden">
+
+  <UserControl.KeyboardAccelerators>
+    <KeyboardAccelerator Key="Space" Invoked="OnPlayPauseAccelerator" />
+    <KeyboardAccelerator Key="Right" Modifiers="Control" Invoked="OnNextAccelerator" />
+    <KeyboardAccelerator Key="Left" Modifiers="Control" Invoked="OnPreviousAccelerator" />
+  </UserControl.KeyboardAccelerators>
+
+  <UserControl.Resources>
+    <DataTemplate x:Key="TrackTemplate" x:DataType="shared:PlaylistEntryViewModel">
+      <Grid Padding="0,6" ColumnSpacing="12">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="Auto" />
+          <ColumnDefinition Width="*" />
+          <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+        <FontIcon FontSize="14" Glyph="{x:Bind Glyph, Mode=OneWay}"
+                  Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+        <StackPanel Grid.Column="1">
+          <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}" TextTrimming="CharacterEllipsis"
+                     Text="{x:Bind Title, Mode=OneWay}" />
+          <TextBlock Style="{StaticResource CaptionTextBlockStyle}"
+                     Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                     TextTrimming="CharacterEllipsis" Text="{x:Bind Details, Mode=OneWay}" />
+        </StackPanel>
+        <TextBlock Grid.Column="2" VerticalAlignment="Center" FontFamily="{ThemeResource FediaNumberFontFamily}"
+                   Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                   Text="{x:Bind DurationText, Mode=OneWay}" />
+      </Grid>
+    </DataTemplate>
+
+    <DataTemplate x:Key="StationTemplate" x:DataType="shared:RadioStationViewModel">
+      <Grid Padding="0,6" ColumnSpacing="12">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="Auto" />
+          <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <FontIcon FontSize="16" Glyph="{x:Bind Glyph, Mode=OneWay}"
+                  Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+        <StackPanel Grid.Column="1">
+          <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}" TextTrimming="CharacterEllipsis"
+                     Text="{x:Bind Name, Mode=OneWay}" />
+          <TextBlock Style="{StaticResource CaptionTextBlockStyle}"
+                     Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                     TextTrimming="CharacterEllipsis" Text="{x:Bind Details, Mode=OneWay}" />
+        </StackPanel>
+      </Grid>
+    </DataTemplate>
+
+    <DataTemplate x:Key="GenreCardTemplate" x:DataType="viewModels:GenreCardViewModel">
+      <Grid>
+        <Button Height="64" Padding="12,8" CornerRadius="8" HorizontalAlignment="Stretch"
+                HorizontalContentAlignment="Left" VerticalContentAlignment="Bottom"
+                Background="{x:Bind Background}" Foreground="{x:Bind Foreground}"
+                BorderBrush="{ThemeResource TextFillColorPrimaryBrush}"
+                BorderThickness="{x:Bind BorderThickness, Mode=OneWay}" Command="{x:Bind PlayCommand}"
+                AutomationProperties.Name="{x:Bind Name}" ToolTipService.ToolTip="{x:Bind Name}">
+          <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}" TextWrapping="Wrap" MaxLines="2"
+                     Margin="0,0,20,0" Text="{x:Bind Name}" />
+        </Button>
+        <CheckBox HorizontalAlignment="Right" VerticalAlignment="Top" MinWidth="0" MinHeight="0" Margin="0,8,8,0"
+                  Padding="0"
+                  IsChecked="{x:Bind IsInMix, Mode=TwoWay}"
+                  AutomationProperties.Name="{helpers:Loc Key=Generator_AddToMix}"
+                  ToolTipService.ToolTip="{helpers:Loc Key=Generator_AddToMix}" />
+      </Grid>
+    </DataTemplate>
+
+    <DataTemplate x:Key="GenreGroupTemplate" x:DataType="viewModels:GenreGroupViewModel">
+      <StackPanel Spacing="8" Margin="0,0,0,12">
+        <TextBlock Style="{StaticResource SubtitleTextBlockStyle}" Text="{x:Bind Name}" />
+        <ItemsRepeater ItemsSource="{x:Bind Genres}" ItemTemplate="{StaticResource GenreCardTemplate}">
+          <ItemsRepeater.Layout>
+            <UniformGridLayout MinItemWidth="150" MinItemHeight="64" MinRowSpacing="8" MinColumnSpacing="8"
+                               ItemsStretch="Fill" />
+          </ItemsRepeater.Layout>
+        </ItemsRepeater>
+      </StackPanel>
+    </DataTemplate>
+
+  </UserControl.Resources>
+
+  <Grid Padding="16,8,16,16" ColumnSpacing="20" RowSpacing="8">
+    <Grid.ColumnDefinitions>
+      <ColumnDefinition x:Name="FirstColumn" Width="320" />
+      <ColumnDefinition x:Name="SecondColumn" Width="*" />
+    </Grid.ColumnDefinitions>
+    <Grid.RowDefinitions>
+      <RowDefinition Height="*" />
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="Auto" />
+    </Grid.RowDefinitions>
+
+    <!-- Now playing, plus the transport controls when the skin puts them under the cover -->
+    <ScrollViewer x:Name="SidePane" VerticalScrollBarVisibility="Auto">
+      <StackPanel Spacing="10">
+        <ContentControl x:Name="NowPlayingHost" HorizontalContentAlignment="Stretch" />
+        <ContentControl x:Name="StackedTransportHost" HorizontalContentAlignment="Stretch" />
+      </StackPanel>
+    </ScrollViewer>
+
+    <!-- Playlist and radio -->
+    <Pivot x:Name="LibraryPane" Grid.Column="1" SelectedIndex="{x:Bind ViewModel.SelectedTabIndex, Mode=TwoWay}">
+      <PivotItem Header="{helpers:Loc Key=Music_PlaylistTab}" Margin="0,8,0,0">
+        <Grid RowSpacing="8">
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+          </Grid.RowDefinitions>
+
+          <Grid ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="Auto" />
+              <ColumnDefinition Width="Auto" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <ComboBox MinWidth="220" MaxWidth="320" VerticalAlignment="Center"
+                      AutomationProperties.Name="{helpers:Loc Key=Music_Playlist}"
+                      ItemsSource="{x:Bind ViewModel.PlaylistChoices}"
+                      SelectedIndex="{x:Bind ViewModel.SelectedPlaylistIndex, Mode=TwoWay}" />
+            <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="4">
+              <Button Click="OnNewPlaylistClick" ToolTipService.ToolTip="{helpers:Loc Key=Music_NewPlaylist}"
+                      AutomationProperties.Name="{helpers:Loc Key=Music_NewPlaylist}">
+                <FontIcon FontSize="14" Glyph="&#xE710;" />
+              </Button>
+              <Button Click="OnRenamePlaylistClick" ToolTipService.ToolTip="{helpers:Loc Key=Music_RenamePlaylist}"
+                      AutomationProperties.Name="{helpers:Loc Key=Music_RenamePlaylist}">
+                <FontIcon FontSize="14" Glyph="&#xE70F;" />
+              </Button>
+              <Button Click="OnDeletePlaylistClick" ToolTipService.ToolTip="{helpers:Loc Key=Music_DeletePlaylist}"
+                      AutomationProperties.Name="{helpers:Loc Key=Music_DeletePlaylist}">
+                <FontIcon FontSize="14" Glyph="&#xE74D;" />
+              </Button>
+            </StackPanel>
+            <AutoSuggestBox Grid.Column="2" MinWidth="160" VerticalAlignment="Center" QueryIcon="Find"
+                            PlaceholderText="{helpers:Loc Key=Music_Search}"
+                            AutomationProperties.Name="{helpers:Loc Key=Music_Search}"
+                            Text="{x:Bind ViewModel.SearchText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+          </Grid>
+
+          <CommandBar Grid.Row="1" HorizontalAlignment="Left" DefaultLabelPosition="Right" Background="Transparent"
+                      IsOpen="False">
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Music_AddFiles}"
+                          Click="OnAddFilesClick">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE8E5;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Music_AddFolder}"
+                          Click="OnAddFolderClick">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE8F4;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Music_AddStream}"
+                          Click="OnAddStreamClick">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE774;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarSeparator />
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Music_Import}" Click="OnImportClick">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE8B5;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Music_Export}" Click="OnExportClick">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xEDE1;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <CommandBar.SecondaryCommands>
+              <AppBarButton Label="{helpers:Loc Key=Music_RemoveSelected}" Click="OnRemoveTracksClick">
+                <AppBarButton.Icon>
+                  <FontIcon Glyph="&#xE738;" />
+                </AppBarButton.Icon>
+              </AppBarButton>
+              <AppBarButton Label="{helpers:Loc Key=Music_ClearPlaylist}"
+                            Command="{x:Bind ViewModel.ClearPlaylistCommand}">
+                <AppBarButton.Icon>
+                  <FontIcon Glyph="&#xE894;" />
+                </AppBarButton.Icon>
+              </AppBarButton>
+            </CommandBar.SecondaryCommands>
+          </CommandBar>
+
+          <ListView x:Name="TrackList" Grid.Row="2" SelectionMode="Extended"
+                    ItemTemplate="{StaticResource TrackTemplate}"
+                    ItemsSource="{x:Bind ViewModel.DisplayedTracks, Mode=OneWay}"
+                    CanReorderItems="{x:Bind ViewModel.IsReorderEnabled, Mode=OneWay}"
+                    CanDragItems="{x:Bind ViewModel.IsReorderEnabled, Mode=OneWay}"
+                    AllowDrop="{x:Bind ViewModel.IsReorderEnabled, Mode=OneWay}"
+                    DoubleTapped="OnTrackDoubleTapped" KeyDown="OnTrackListKeyDown" />
+          <TextBlock Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Center" TextAlignment="Center"
+                     MaxWidth="360" TextWrapping="Wrap"
+                     Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                     Text="{helpers:Loc Key=Music_EmptyPlaylist}"
+                     Visibility="{x:Bind VisibleWhen(ViewModel.IsPlaylistEmpty), Mode=OneWay}" IsHitTestVisible="False" />
+
+          <TextBlock Grid.Row="3" Style="{StaticResource CaptionTextBlockStyle}"
+                     Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                     Text="{x:Bind ViewModel.PlaylistSummary, Mode=OneWay}" />
+        </Grid>
+      </PivotItem>
+
+      <PivotItem Header="{helpers:Loc Key=Music_RadioTab}" Margin="0,8,0,0">
+        <Grid RowSpacing="8">
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+          </Grid.RowDefinitions>
+          <CommandBar HorizontalAlignment="Left" DefaultLabelPosition="Right" Background="Transparent" IsOpen="False">
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Music_AddStation}"
+                          Click="OnAddStationClick">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE710;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Music_EditStation}"
+                          Click="OnEditStationClick">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE70F;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Music_RemoveStation}"
+                          Click="OnRemoveStationClick">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE74D;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+          </CommandBar>
+          <ListView x:Name="StationList" Grid.Row="1" SelectionMode="Single"
+                    ItemTemplate="{StaticResource StationTemplate}"
+                    ItemsSource="{x:Bind ViewModel.Stations}" CanReorderItems="True" CanDragItems="True"
+                    AllowDrop="True"
+                    DoubleTapped="OnStationDoubleTapped" KeyDown="OnStationListKeyDown"
+                    DragItemsCompleted="OnStationsReordered" />
+          <TextBlock Grid.Row="2" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap"
+                     Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                     Text="{helpers:Loc Key=Music_RadioHint}" />
+        </Grid>
+      </PivotItem>
+
+      <PivotItem Header="{helpers:Loc Key=Music_GeneratorTab}" Margin="0,8,0,0">
+        <Grid RowSpacing="8">
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+          </Grid.RowDefinitions>
+          <CommandBar HorizontalAlignment="Left" DefaultLabelPosition="Right" Background="Transparent" IsOpen="False">
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Generator_SurpriseMe}"
+                          Command="{x:Bind ViewModel.SurpriseMeCommand}">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE8B1;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Generator_NewSong}"
+                          Command="{x:Bind ViewModel.NewSongCommand}">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE72C;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton AllowFocusOnInteraction="False" Label="{x:Bind ViewModel.PlayMixLabel, Mode=OneWay}"
+                          Command="{x:Bind ViewModel.PlayMixCommand}"
+                          IsEnabled="{x:Bind ViewModel.HasMix, Mode=OneWay}">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE8D6;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Generator_SelectAll}"
+                          Command="{x:Bind ViewModel.SelectAllGenresCommand}"
+                          Visibility="{x:Bind VisibleWhen(ViewModel.CanSelectAllGenres), Mode=OneWay}">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE8B3;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Generator_ClearMix}"
+                          Command="{x:Bind ViewModel.ClearMixCommand}"
+                          Visibility="{x:Bind VisibleWhen(ViewModel.HasMix), Mode=OneWay}">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE894;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+            <AppBarButton AllowFocusOnInteraction="False" Label="{helpers:Loc Key=Generator_SaveSong}"
+                          Click="OnSaveSongClick"
+                          IsEnabled="{x:Bind CanSaveSong(ViewModel.HasGeneratedSong, ViewModel.IsSavingSong), Mode=OneWay}">
+              <AppBarButton.Icon>
+                <FontIcon Glyph="&#xE74E;" />
+              </AppBarButton.Icon>
+            </AppBarButton>
+          </CommandBar>
+          <StackPanel Grid.Row="1" Spacing="2"
+                      Visibility="{x:Bind VisibleWhen(ViewModel.HasGeneratedSong), Mode=OneWay}">
+            <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}" TextTrimming="CharacterEllipsis"
+                       Text="{x:Bind ViewModel.GeneratedSongTitle, Mode=OneWay}" />
+            <TextBlock Style="{StaticResource CaptionTextBlockStyle}"
+                       Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap"
+                       Text="{x:Bind ViewModel.GeneratedSongDetails, Mode=OneWay}" />
+            <TextBlock Style="{StaticResource CaptionTextBlockStyle}"
+                       Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}"
+                       Text="{x:Bind ViewModel.GeneratorStatus, Mode=OneWay}"
+                       Visibility="{x:Bind VisibleWhenText(ViewModel.GeneratorStatus), Mode=OneWay}" />
+          </StackPanel>
+          <ScrollViewer Grid.Row="2" VerticalScrollBarVisibility="Auto" Padding="0,0,12,0">
+            <ItemsRepeater ItemsSource="{x:Bind ViewModel.GenreGroups}"
+                           ItemTemplate="{StaticResource GenreGroupTemplate}" />
+          </ScrollViewer>
+          <TextBlock Grid.Row="3" Style="{StaticResource CaptionTextBlockStyle}" TextWrapping="Wrap"
+                     Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                     Text="{helpers:Loc Key=Generator_Hint}" />
+        </Grid>
+      </PivotItem>
+    </Pivot>
+
+    <!-- Transport as a full-width bar (skins with "transport": "BottomBar") -->
+    <ContentControl x:Name="BarTransportHost" Grid.Row="1" Grid.ColumnSpan="2" HorizontalContentAlignment="Stretch"
+                    Visibility="Collapsed" />
+
+    <InfoBar Grid.Row="2" Grid.ColumnSpan="2" Severity="Warning" IsOpen="{x:Bind ViewModel.HasError, Mode=OneWay}"
+             Visibility="{x:Bind VisibleWhenText(ViewModel.ErrorMessage), Mode=OneWay}"
+             Message="{x:Bind ViewModel.ErrorMessage, Mode=OneWay}"
+             CloseButtonCommand="{x:Bind ViewModel.DismissErrorCommand}" />
+  </Grid>
+</UserControl>

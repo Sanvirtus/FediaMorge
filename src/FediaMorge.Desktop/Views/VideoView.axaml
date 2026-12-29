@@ -1,0 +1,89 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+    x:Class="FediaMorge.Desktop.Views.VideoView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    xmlns:viewModels="using:FediaMorge.Desktop.ViewModels"
+    x:DataType="viewModels:VideoViewModel">
+
+    <Grid x:Name="Root" RowDefinitions="*,Auto" Background="Black">
+        <Panel x:Name="Screen" Grid.RowSpan="2" Background="Transparent" DoubleTapped="OnScreenDoubleTapped"
+               Tapped="OnScreenTapped">
+            <Image x:Name="Picture" Stretch="Uniform" Source="{Binding Picture}" />
+            <Border x:Name="SubtitlePlate" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="24,0,24,110"
+                    Padding="12,6" CornerRadius="6" Background="#A0000000" IsVisible="{Binding HasSubtitleText}">
+                <TextBlock x:Name="SubtitleText" Foreground="White" FontSize="24" TextAlignment="Center"
+                           TextWrapping="Wrap"
+                           Text="{Binding SubtitleText}" />
+            </Border>
+        </Panel>
+
+        <Border x:Name="Controls" Grid.Row="1" Padding="14,8" Background="#C0101010">
+            <StackPanel Spacing="4">
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                    <Slider Maximum="{Binding DurationSeconds}" Value="{Binding PositionSeconds}"
+                            AutomationProperties.Name="{helpers:Loc Player_Seek}" />
+                    <TextBlock Grid.Column="1" VerticalAlignment="Center" Foreground="White" FontSize="12"
+                               FlowDirection="LeftToRight" Text="{Binding TimeText}" />
+                </Grid>
+                <WrapPanel ItemSpacing="8" LineSpacing="4">
+                    <Button Classes="tool" Foreground="White" Command="{Binding SkipBackCommand}"
+                            ToolTip.Tip="{helpers:Loc Player_Back10}"
+                            AutomationProperties.Name="{helpers:Loc Player_Back10}">
+                        <PathIcon Data="{StaticResource Icon.Previous}" />
+                    </Button>
+                    <Button Classes="tool" Foreground="White" Command="{Binding PlayPauseCommand}"
+                            ToolTip.Tip="{helpers:Loc Player_PlayPause}"
+                            AutomationProperties.Name="{helpers:Loc Player_PlayPause}">
+                        <Panel>
+                            <PathIcon Data="{StaticResource Icon.Play}" IsVisible="{Binding !IsPlaying}" />
+                            <PathIcon Data="{StaticResource Icon.Pause}" IsVisible="{Binding IsPlaying}" />
+                        </Panel>
+                    </Button>
+                    <Button Classes="tool" Foreground="White" Command="{Binding SkipForwardCommand}"
+                            ToolTip.Tip="{helpers:Loc Player_Forward10}"
+                            AutomationProperties.Name="{helpers:Loc Player_Forward10}">
+                        <PathIcon Data="{StaticResource Icon.Next}" />
+                    </Button>
+                    <PathIcon Width="16" Height="16" Foreground="White" Data="{StaticResource Icon.Volume}" />
+                    <Slider Width="110" Maximum="100" Value="{Binding Volume}"
+                            AutomationProperties.Name="{helpers:Loc Player_Volume}" />
+                    <ComboBox ItemsSource="{Binding Speeds}" SelectedItem="{Binding SelectedSpeed}"
+                              ToolTip.Tip="{helpers:Loc Player_Speed}"
+                              AutomationProperties.Name="{helpers:Loc Player_Speed}" />
+                    <ComboBox MaxWidth="200" ItemsSource="{Binding AudioTracks}"
+                              SelectedItem="{Binding SelectedAudioTrack}"
+                              IsVisible="{Binding HasSeveralAudioTracks}" ToolTip.Tip="{helpers:Loc Player_AudioTrack}"
+                              AutomationProperties.Name="{helpers:Loc Player_AudioTrack}" />
+                    <ComboBox MaxWidth="200" ItemsSource="{Binding SubtitleTracks}"
+                              SelectedItem="{Binding SelectedSubtitles}"
+                              IsVisible="{Binding HasSubtitles}" ToolTip.Tip="{helpers:Loc Player_Subtitles}"
+                              AutomationProperties.Name="{helpers:Loc Player_Subtitles}" />
+                    <ComboBox MaxWidth="200" ItemsSource="{Binding Translation.TargetLanguages}"
+                              SelectedIndex="{Binding Translation.SelectedTargetIndex}"
+                              IsVisible="{Binding HasSubtitles}"
+                              ToolTip.Tip="{helpers:Loc Player_TranslateTo}"
+                              AutomationProperties.Name="{helpers:Loc Player_TranslateTo}" />
+                    <Button Classes="tool" Foreground="White" Command="{Binding Translation.SaveCommand}"
+                            IsVisible="{Binding HasSubtitles}" ToolTip.Tip="{helpers:Loc Player_SaveTranslation}"
+                            AutomationProperties.Name="{helpers:Loc Player_SaveTranslation}">
+                        <PathIcon Data="{StaticResource Icon.Save}" />
+                    </Button>
+                    <Button Classes="tool" Foreground="White" Click="OnFullScreenClick"
+                            ToolTip.Tip="{helpers:Loc Player_FullScreen}"
+                            AutomationProperties.Name="{helpers:Loc Player_FullScreen}">
+                        <PathIcon Data="{StaticResource Icon.FullScreen}" />
+                    </Button>
+                </WrapPanel>
+                <TextBlock Foreground="#CCCCCC" FontSize="12" TextWrapping="Wrap"
+                           Text="{Binding Translation.StatusText}"
+                           IsVisible="{Binding Translation.StatusText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

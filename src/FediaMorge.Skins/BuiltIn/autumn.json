@@ -1,0 +1,87 @@
+{
+  "id": "autumn",
+  "name": "Autumn Leaves",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "A gusty October afternoon: red, orange and gold leaves blowing past.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#E0702A",
+    "accentText": "#F09050",
+    "onAccent": "#1A0A00",
+    "surface": "#B0201006",
+    "surfaceBorder": "#50E0702A",
+    "layer": "#50160A04",
+    "textSecondary": "#C0A080"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 110,
+    "gradientStops": [
+      "#1A0C06",
+      "#2E1608",
+      "#44200A",
+      "#1E0E06"
+    ],
+    "glows": [
+      {
+        "color": "#50E0702A",
+        "centerX": 0.85,
+        "centerY": 0.1,
+        "radius": 0.5
+      },
+      {
+        "color": "#30C0A030",
+        "centerX": 0.1,
+        "centerY": 0.9,
+        "radius": 0.5
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 12,
+    "controlCornerRadius": 6,
+    "buttonShape": "Soft"
+  },
+  "fonts": {
+    "heading": "Georgia"
+  },
+  "layout": {
+    "navigation": "Left",
+    "coverSide": "Left",
+    "transport": "UnderCover",
+    "coverShape": "Rounded"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Petal",
+      "motion": "Wind",
+      "colors": [
+        "#FFE0702A",
+        "#FFC8401E",
+        "#FFE8B030",
+        "#FF9A3A14"
+      ],
+      "count": 26,
+      "minSize": 12,
+      "maxSize": 22,
+      "speed": 0.8,
+      "opacity": 0.9
+    },
+    {
+      "kind": "Particles",
+      "shape": "Petal",
+      "motion": "Fall",
+      "colors": [
+        "#E0E8B030",
+        "#E0C8401E"
+      ],
+      "count": 14,
+      "minSize": 8,
+      "maxSize": 14,
+      "speed": 0.7,
+      "opacity": 0.85
+    }
+  ]
+}

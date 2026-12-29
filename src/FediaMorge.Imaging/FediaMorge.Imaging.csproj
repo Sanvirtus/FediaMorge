@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Image conversion through WIC plus Fedia Morge's own WebP, QOI, TGA, ICO and animated GIF coders. -->
+  <Import Project="..\FediaMorge.MultiLibrary.props"/>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Common.Enums"/>
+    <Using Include="FediaMorge.Common.Models"/>
+    <Using Include="FediaMorge.Imaging.Models"/>
+    <Using Include="FediaMorge.Imaging.Interfaces"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="FediaMorge"/> <!-- the assembly of FediaMorge.Desktop -->
+  </ItemGroup>
+
+  <!-- Windows Imaging Component; the other files are Fedia Morge's own codecs. -->
+  <ItemGroup Condition="'$(IsWindowsPart)' != 'true'">
+    <Compile Remove="Helpers\AnimatedGifWriter.cs"/>
+    <Compile Remove="Helpers\WicImageCodec.cs"/>
+    <Compile Remove="Services\ImageConversionService.cs"/>
+  </ItemGroup>
+
+</Project>

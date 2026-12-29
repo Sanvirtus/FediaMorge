@@ -1,0 +1,111 @@
+{
+  "id": "cyberpunk",
+  "name": "Night City",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Neon signs in the rain: acid yellow on black, cyan and magenta reflections, hard edges.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#FCEE0A",
+    "accentText": "#FFF35A",
+    "onAccent": "#141400",
+    "surface": "#C00A0A12",
+    "surfaceBorder": "#6000F0FF",
+    "layer": "#60060610",
+    "textSecondary": "#9AA6C0"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 100,
+    "gradientStops": [
+      "#05050A",
+      "#0C0A1E",
+      "#1A0A24",
+      "#050A14"
+    ],
+    "glows": [
+      {
+        "color": "#50FF0090",
+        "centerX": 0.95,
+        "centerY": 0.1,
+        "radius": 0.45
+      },
+      {
+        "color": "#4000F0FF",
+        "centerX": 0.05,
+        "centerY": 0.9,
+        "radius": 0.5
+      },
+      {
+        "color": "#30FCEE0A",
+        "centerX": 0.5,
+        "centerY": 1.05,
+        "radius": 0.4
+      }
+    ],
+    "gridColor": "#10FF0090",
+    "gridSpacing": 30
+  },
+  "shape": {
+    "cornerRadius": 0,
+    "controlCornerRadius": 0,
+    "buttonShape": "Square"
+  },
+  "fonts": {
+    "text": "Bahnschrift",
+    "heading": "Bahnschrift",
+    "numbers": "Consolas"
+  },
+  "layout": {
+    "navigation": "Top",
+    "coverSide": "Right",
+    "transport": "BottomBar",
+    "coverShape": "Square"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Line",
+      "motion": "Rain",
+      "colors": [
+        "#9000F0FF",
+        "#80FF0090",
+        "#60FFFFFF"
+      ],
+      "count": 60,
+      "minSize": 20,
+      "maxSize": 60,
+      "speed": 1,
+      "opacity": 0.7
+    },
+    {
+      "kind": "Particles",
+      "shape": "Square",
+      "motion": "Twinkle",
+      "colors": [
+        "#E0FCEE0A",
+        "#C000F0FF",
+        "#C0FF0090"
+      ],
+      "count": 30,
+      "minSize": 2,
+      "maxSize": 5,
+      "speed": 2.5,
+      "opacity": 0.9
+    },
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Float",
+      "colors": [
+        "#40FF0090",
+        "#4000F0FF"
+      ],
+      "count": 4,
+      "minSize": 220,
+      "maxSize": 420,
+      "speed": 0.8,
+      "opacity": 0.7
+    }
+  ]
+}

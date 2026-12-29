@@ -1,0 +1,31 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<Application
+  x:Class="FediaMorge.App.App"
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Application.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls" />
+        <!--
+                  Defaults for the skin-dependent resources. They live in a merged dictionary (not directly here)
+                  because keys defined directly in Application.Resources would win over the skin's dictionary,
+                  which SkinManager merges after this one.
+                -->
+        <ResourceDictionary>
+          <CornerRadius x:Key="FediaCardCornerRadius">8</CornerRadius>
+          <CornerRadius x:Key="FediaTransportCornerRadius">22</CornerRadius>
+          <CornerRadius x:Key="FediaPlayCornerRadius">28</CornerRadius>
+          <CornerRadius x:Key="FediaMiniButtonCornerRadius">17</CornerRadius>
+          <CornerRadius x:Key="FediaMiniPlayCornerRadius">19</CornerRadius>
+          <FontFamily x:Key="FediaHeadingFontFamily">Segoe UI Variable Display</FontFamily>
+          <FontFamily x:Key="FediaNumberFontFamily">Consolas</FontFamily>
+        </ResourceDictionary>
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+  </Application.Resources>
+</Application>

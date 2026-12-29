@@ -1,0 +1,95 @@
+{
+  "id": "forest",
+  "name": "Forest",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Deep green woods with warm sunlight from above and leaves drifting down.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#8BC34A",
+    "accentText": "#B7E08C",
+    "onAccent": "#0D1A08",
+    "surface": "#A8142418",
+    "surfaceBorder": "#408BC34A",
+    "layer": "#600E1C13",
+    "textSecondary": "#A8BFA0"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 160,
+    "gradientStops": [
+      "#0A1810",
+      "#11301E",
+      "#1B3A1B",
+      "#2A2914"
+    ],
+    "glows": [
+      {
+        "color": "#48FFE08A",
+        "centerX": 0.82,
+        "centerY": -0.05,
+        "radius": 0.6
+      },
+      {
+        "color": "#3346A35A",
+        "centerX": 0.08,
+        "centerY": 0.92,
+        "radius": 0.6
+      },
+      {
+        "color": "#22FFF4C2",
+        "centerX": 0.45,
+        "centerY": 0.15,
+        "radius": 0.35
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 12,
+    "controlCornerRadius": 6,
+    "buttonShape": "Soft"
+  },
+  "fonts": {
+    "text": "Candara",
+    "heading": "Candara"
+  },
+  "layout": {
+    "navigation": "Bottom",
+    "coverSide": "Right",
+    "transport": "UnderCover",
+    "coverShape": "Rounded"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Petal",
+      "motion": "Fall",
+      "colors": [
+        "#D08BC34A",
+        "#C0CDDC39",
+        "#B0FFB74D",
+        "#A0A1773F",
+        "#B05E9C3A"
+      ],
+      "count": 24,
+      "minSize": 9,
+      "maxSize": 17,
+      "speed": 0.6,
+      "opacity": 0.8
+    },
+    {
+      "kind": "Particles",
+      "shape": "Circle",
+      "motion": "Rise",
+      "colors": [
+        "#90FFF59D",
+        "#70FFE082"
+      ],
+      "count": 18,
+      "minSize": 2,
+      "maxSize": 4,
+      "speed": 0.5,
+      "opacity": 0.8
+    }
+  ]
+}

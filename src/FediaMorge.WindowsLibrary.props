@@ -1,0 +1,14 @@
+<Project>
+
+  <!--
+    Shared settings of the libraries that use Windows itself: the Windows SDK projection that comes with the windows
+    TFM, and native Windows DLLs through P/Invoke / COM interop. Still no NuGet packages.
+  -->
+  <Import Project="FediaMorge.Library.props"/>
+
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows10.0.26100.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+  </PropertyGroup>
+
+</Project>

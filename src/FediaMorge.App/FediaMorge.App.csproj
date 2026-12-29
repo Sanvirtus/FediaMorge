@@ -1,0 +1,162 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    FediaMorge desktop app (WinUI 3). The only package reference is the Windows App SDK itself
+    (WinUI + Foundation components); everything else is .NET and Windows built-ins.
+    Unpackaged + self-contained: FediaMorge.exe runs without installing the Windows App SDK runtime.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows10.0.26100.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <RootNamespace>FediaMorge.App</RootNamespace>
+    <AssemblyName>FediaMorge</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">win-$(Platform.ToLowerInvariant().Replace('anycpu','x64'))</RuntimeIdentifier>
+    <UseWinUI>true</UseWinUI>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <SelfContained>true</SelfContained>
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+    <!-- The custom entry point; also tells IDEs that analyze XAML-generated code on their own which Main to use. -->
+    <StartupObject>FediaMorge.App.Program</StartupObject>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationIcon>Assets\FediaMorge.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <!--
+    "dotnet publish" produces one FediaMorge.exe in <repository>\publish: the .NET runtime, the Windows App SDK,
+    every translation and the assets are bundled and compressed inside it, and unused framework code is trimmed away.
+    On first start the bundled native files are unpacked once to %TEMP%\.net (later starts reuse them).
+  -->
+  <PropertyGroup Label="Single-file publish">
+    <PublishDir>$(MSBuildThisFileDirectory)..\..\publish\</PublishDir>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <PublishTrimmed>true</PublishTrimmed>
+    <!-- Trim the framework and the Windows projections, keep FediaMorge's own code whole (it uses reflection-based JSON). -->
+    <TrimMode>partial</TrimMode>
+    <JsonSerializerIsReflectionEnabledByDefault>true</JsonSerializerIsReflectionEnabledByDefault>
+    <!-- Media Foundation is called through classic [ComImport] interfaces, which trimming disables by default. -->
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+    <!-- Code compiled ahead of time: windows open about twice as fast, especially on slow processors, for ~8 MB more. -->
+    <PublishReadyToRun>true</PublishReadyToRun>
+    <!--
+      The trim analyzer flags reflection-based JSON and [ComImport] interop. Both live in FediaMorge's own assemblies,
+      which TrimMode=partial keeps intact; the self-tests pass when published with these same trimming settings.
+    -->
+    <SuppressTrimAnalysisWarnings>true</SuppressTrimAnalysisWarnings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" Version="2.7.2"/>
+    <PackageReference Include="Microsoft.WindowsAppSDK.Foundation" Version="2.7.2"/>
+    <!-- Pinned so restore picks an exact, published version of WinUI's windowing dependency (avoids NU1603). -->
+    <PackageReference Include="Microsoft.WindowsAppSDK.InteractiveExperiences" Version="2.7.2"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Compression\FediaMorge.Compression.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Archives\FediaMorge.Archives.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Imaging\FediaMorge.Imaging.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Subtitles\FediaMorge.Subtitles.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Translation\FediaMorge.Translation.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Media\FediaMorge.Media.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Music\FediaMorge.Music.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Skins\FediaMorge.Skins.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Presentation\FediaMorge.Presentation.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Shell\FediaMorge.Shell.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Common.Enums"/>
+    <Using Include="FediaMorge.Common.Models"/>
+    <Using Include="FediaMorge.Common.Interfaces"/>
+    <Using Include="FediaMorge.Compression.Enums"/>
+    <Using Include="FediaMorge.Archives.Models"/>
+    <Using Include="FediaMorge.Archives.Interfaces"/>
+    <Using Include="FediaMorge.Imaging.Models"/>
+    <Using Include="FediaMorge.Imaging.Interfaces"/>
+    <Using Include="FediaMorge.Subtitles.Models"/>
+    <Using Include="FediaMorge.Subtitles.Interfaces"/>
+    <Using Include="FediaMorge.Translation.Models"/>
+    <Using Include="FediaMorge.Translation.Interfaces"/>
+    <Using Include="FediaMorge.Media.Models"/>
+    <Using Include="FediaMorge.Media.Interfaces"/>
+    <Using Include="FediaMorge.Music.Enums"/>
+    <Using Include="FediaMorge.Music.Models"/>
+    <Using Include="FediaMorge.Music.Interfaces"/>
+    <Using Include="FediaMorge.Skins.Enums"/>
+    <Using Include="FediaMorge.Skins.Models"/>
+    <Using Include="FediaMorge.Skins.Interfaces"/>
+    <Using Include="FediaMorge.Presentation.Enums"/>
+    <Using Include="FediaMorge.Presentation.Helpers"/>
+    <Using Include="FediaMorge.Presentation.Interfaces"/>
+    <Using Include="FediaMorge.Presentation.Models"/>
+    <Using Include="FediaMorge.Presentation.ViewModels"/>
+    <Using Include="FediaMorge.Presentation.ViewModels.Archives"/>
+    <Using Include="FediaMorge.Presentation.ViewModels.Conversion"/>
+    <Using Include="FediaMorge.Presentation.ViewModels.Music"/>
+    <Using Include="FediaMorge.Presentation.ViewModels.Settings"/>
+    <Using Include="FediaMorge.Presentation.ViewModels.VideoPlayer"/>
+    <Using Include="FediaMorge.Shell.Models"/>
+    <Using Include="FediaMorge.Shell.Interfaces"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\**" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+
+  <!--
+    The licenses of the bundled Microsoft components ask for their texts to travel with the app. They are taken from
+    the very packages being bundled, so they always match the versions in use (Settings > About > Third-party licenses).
+  -->
+  <PropertyGroup>
+    <!-- Lets the target below look up where NuGet unpacked each package. -->
+    <EmitLegacyAssetsFileItems>true</EmitLegacyAssetsFileItems>
+  </PropertyGroup>
+  <Target Name="IncludeThirdPartyLicenses" BeforeTargets="AssignTargetPaths"
+          DependsOnTargets="RunResolvePackageDependencies;ResolveFrameworkReferences">
+    <ItemGroup>
+      <LicensedPackage Include="@(PackageDefinitions->'%(ResolvedPath)')"
+                       Condition="'%(PackageDefinitions.Name)' == 'Microsoft.WindowsAppSDK.Base' Or '%(PackageDefinitions.Name)' == 'Microsoft.WindowsAppSDK.WinUI' Or '%(PackageDefinitions.Name)' == 'Microsoft.Web.WebView2'"
+                       LicenseFolder="%(PackageDefinitions.Name)"/>
+      <LicensedPackage Include="@(ResolvedRuntimePack->'%(PackageDirectory)')"
+                       Condition="'%(ResolvedRuntimePack.FrameworkName)' == 'Microsoft.NETCore.App'"
+                       LicenseFolder="Microsoft.NETCore.App.Runtime"/>
+    </ItemGroup>
+    <PropertyGroup>
+      <LicensedPackageCount>@(LicensedPackage->Count())</LicensedPackageCount>
+    </PropertyGroup>
+    <Error Condition="'$(LicensedPackageCount)' != '4'"
+           Text="Expected 4 bundled packages with license texts, found $(LicensedPackageCount): @(LicensedPackage)"/>
+    <ItemGroup>
+      <Content Include="%(LicensedPackage.Identity)\LICENSE.txt" CopyToOutputDirectory="PreserveNewest"
+               Link="Licenses\%(LicensedPackage.LicenseFolder)\LICENSE.txt" Visible="false"/>
+      <Content Include="%(LicensedPackage.Identity)\*NOTICE*.txt" CopyToOutputDirectory="PreserveNewest"
+               Link="Licenses\%(LicensedPackage.LicenseFolder)\NOTICE.txt" Visible="false"/>
+      <Content Include="..\..\LICENSE" CopyToOutputDirectory="PreserveNewest" Link="Licenses\LICENSE.txt" Visible="false"/>
+      <Content Include="..\..\NOTICE" CopyToOutputDirectory="PreserveNewest" Link="Licenses\NOTICE.txt" Visible="false"/>
+    </ItemGroup>
+  </Target>
+
+  <!--
+    Self-contained mode adds the Windows App SDK runtime (DLLs plus one .mui resource folder per Windows language)
+    as linked None items. They are only copied to the output, but IDEs such as Rider and Visual Studio would show
+    ~100 virtual folders (af-ZA, am-ET, ...) in Solution Explorer, so they are hidden here.
+  -->
+  <Target Name="HideWindowsAppSdkPayloadInSolutionExplorer" AfterTargets="AddMicrosoftWindowsAppSDKPayloadFilesFromComponents">
+    <ItemGroup>
+      <None Condition="'%(None.Link)' != ''">
+        <Visible>false</Visible>
+      </None>
+    </ItemGroup>
+  </Target>
+
+</Project>

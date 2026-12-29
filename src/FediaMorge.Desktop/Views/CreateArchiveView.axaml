@@ -1,0 +1,101 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+    x:Class="FediaMorge.Desktop.Views.CreateArchiveView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    xmlns:archives="using:FediaMorge.Presentation.ViewModels.Archives"
+    xmlns:models="using:FediaMorge.Presentation.Models"
+    x:DataType="archives:CreateArchiveViewModel">
+
+    <Grid RowDefinitions="Auto,Auto,*,Auto,Auto" RowSpacing="10" Margin="16,12">
+        <TextBlock Classes="heading" Text="{helpers:Loc Archive_CreateTitle}" />
+
+        <WrapPanel Grid.Row="1" IsEnabled="{Binding IsIdle}">
+            <Button Classes="tool" Click="OnAddFilesClick">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.File}" />
+                    <TextBlock Text="{helpers:Loc Archive_AddFiles}" />
+                </StackPanel>
+            </Button>
+            <Button Classes="tool" Click="OnAddFolderClick">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Folder}" />
+                    <TextBlock Text="{helpers:Loc Archive_AddFolder}" />
+                </StackPanel>
+            </Button>
+            <Button Classes="tool" Click="OnRemoveClick">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Close}" />
+                    <TextBlock Text="{helpers:Loc Archive_Remove}" />
+                </StackPanel>
+            </Button>
+        </WrapPanel>
+
+        <Panel Grid.Row="2">
+            <ListBox x:Name="SourceList" SelectionMode="Multiple" Background="Transparent"
+                     ItemsSource="{Binding Sources}"
+                     IsEnabled="{Binding IsIdle}">
+                <ListBox.ItemTemplate>
+                    <DataTemplate x:DataType="models:ArchiveSourceItem">
+                        <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12">
+                            <Panel Width="16">
+                                <PathIcon Width="16" Height="16" Data="{StaticResource Icon.Folder}"
+                                          IsVisible="{Binding IsFolder}" />
+                                <PathIcon Width="16" Height="16" Data="{StaticResource Icon.File}"
+                                          IsVisible="{Binding !IsFolder}" />
+                            </Panel>
+                            <StackPanel Grid.Column="1">
+                                <TextBlock TextTrimming="CharacterEllipsis" Text="{Binding Name}" />
+                                <TextBlock Classes="secondary" FontSize="12" TextTrimming="CharacterEllipsis"
+                                           Text="{Binding Location}" />
+                            </StackPanel>
+                        </Grid>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+            <TextBlock Classes="secondary" HorizontalAlignment="Center" VerticalAlignment="Center"
+                       IsHitTestVisible="False"
+                       Text="{helpers:Loc Archive_DropHint}" IsVisible="{Binding HasNoSources}" />
+        </Panel>
+
+        <Border Grid.Row="3" Classes="card">
+            <Grid ColumnDefinitions="Auto,*,Auto,*" RowDefinitions="Auto,Auto" ColumnSpacing="12" RowSpacing="10"
+                  IsEnabled="{Binding IsIdle}">
+                <TextBlock VerticalAlignment="Center" Text="{helpers:Loc Archive_Format}" />
+                <ComboBox Grid.Column="1" HorizontalAlignment="Stretch" ItemsSource="{Binding FormatNames}"
+                          SelectedIndex="{Binding SelectedFormatIndex}" />
+                <TextBlock Grid.Column="2" VerticalAlignment="Center" Text="{helpers:Loc Archive_Level}" />
+                <ComboBox Grid.Column="3" HorizontalAlignment="Stretch" ItemsSource="{Binding LevelNames}"
+                          SelectedIndex="{Binding SelectedLevelIndex}"
+                          ToolTip.Tip="{helpers:Loc Archive_Level_Tooltip}" />
+                <TextBlock Grid.Row="1" VerticalAlignment="Center" Text="{helpers:Loc Archive_Output}" />
+                <Grid Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="3" ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                    <TextBox IsReadOnly="True" Text="{Binding OutputPath, Mode=OneWay}" />
+                    <Button Grid.Column="1" Content="{helpers:Loc Common_Browse}" Click="OnBrowseClick" />
+                </Grid>
+            </Grid>
+        </Border>
+
+        <StackPanel Grid.Row="4" Spacing="8">
+            <ProgressBar Maximum="100" Value="{Binding ProgressValue}" IsVisible="{Binding IsRunning}" />
+            <TextBlock Foreground="#E5484D" TextWrapping="Wrap" Text="{Binding ErrorMessage}"
+                       IsVisible="{Binding ErrorMessage, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+            <Grid ColumnDefinitions="*,Auto,Auto,Auto" ColumnSpacing="8">
+                <TextBlock Classes="secondary" VerticalAlignment="Center" TextWrapping="Wrap"
+                           Text="{Binding StatusText}" />
+                <Button Grid.Column="1" Content="{helpers:Loc Archive_ShowArchive}"
+                        Command="{Binding ShowArchiveCommand}"
+                        IsVisible="{Binding HasCreated}" />
+                <Button Grid.Column="2" Content="{helpers:Loc Common_Cancel}" Command="{Binding CancelCommand}"
+                        IsVisible="{Binding IsRunning}" />
+                <Button Grid.Column="3" Classes="accent" Content="{helpers:Loc Archive_Create}"
+                        Command="{Binding CreateCommand}" />
+            </Grid>
+        </StackPanel>
+    </Grid>
+</UserControl>

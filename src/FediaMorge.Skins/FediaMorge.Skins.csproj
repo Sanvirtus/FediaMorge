@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Skins: the built-in catalog, skin.json parsing, validation and user skin packages. -->
+  <Import Project="..\FediaMorge.Library.props"/>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Common.Enums"/>
+    <Using Include="FediaMorge.Skins.Enums"/>
+    <Using Include="FediaMorge.Skins.Models"/>
+    <Using Include="FediaMorge.Skins.Interfaces"/>
+  </ItemGroup>
+
+  <!-- The built-in skins, in the same skin.json format users write. -->
+  <ItemGroup>
+    <EmbeddedResource Include="BuiltIn\*.json" LogicalName="FediaMorge.Skins.%(Filename)%(Extension)"/>
+  </ItemGroup>
+
+</Project>

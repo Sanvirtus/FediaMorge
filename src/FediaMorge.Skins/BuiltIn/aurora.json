@@ -1,0 +1,101 @@
+{
+  "id": "aurora",
+  "name": "Aurora",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Arctic night: curtains of green and violet light drifting over a starry sky.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#3CF0B4",
+    "accentText": "#6FFFCB",
+    "onAccent": "#00140E",
+    "surface": "#A0061418",
+    "surfaceBorder": "#403CF0B4",
+    "layer": "#40030A10",
+    "textSecondary": "#8FB8C0"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 90,
+    "gradientStops": [
+      "#01040C",
+      "#041226",
+      "#06162A",
+      "#020810"
+    ],
+    "glows": [
+      {
+        "color": "#2A3CF0B4",
+        "centerX": 0.3,
+        "centerY": 0.2,
+        "radius": 0.5
+      },
+      {
+        "color": "#228A4BFF",
+        "centerX": 0.8,
+        "centerY": 0.15,
+        "radius": 0.45
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 12,
+    "controlCornerRadius": 6,
+    "buttonShape": "Round"
+  },
+  "fonts": {
+    "heading": "Segoe UI Variable Display"
+  },
+  "layout": {
+    "navigation": "Top",
+    "coverSide": "Left",
+    "transport": "BottomBar",
+    "coverShape": "Circle"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Float",
+      "colors": [
+        "#703CF0B4",
+        "#6028D7FF",
+        "#608A4BFF",
+        "#5033FF88"
+      ],
+      "count": 10,
+      "minSize": 260,
+      "maxSize": 520,
+      "speed": 1.0,
+      "opacity": 0.8
+    },
+    {
+      "kind": "Particles",
+      "shape": "Circle",
+      "motion": "Twinkle",
+      "colors": [
+        "#FFFFFFFF",
+        "#C0CFF8FF"
+      ],
+      "count": 90,
+      "minSize": 1,
+      "maxSize": 2.5,
+      "speed": 1,
+      "opacity": 0.9
+    },
+    {
+      "kind": "Particles",
+      "shape": "Line",
+      "motion": "Streak",
+      "colors": [
+        "#B0FFFFFF",
+        "#906FFFCB"
+      ],
+      "count": 2,
+      "minSize": 80,
+      "maxSize": 150,
+      "speed": 1.4,
+      "opacity": 0.7
+    }
+  ]
+}

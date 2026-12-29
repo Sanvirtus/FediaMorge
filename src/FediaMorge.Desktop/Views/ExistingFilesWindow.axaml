@@ -1,0 +1,24 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<Window
+    x:Class="FediaMorge.Desktop.Views.ExistingFilesWindow"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    Title="{helpers:Loc Archive_ExistingTitle}"
+    Width="460" SizeToContent="Height" CanResize="False" ShowInTaskbar="False" WindowStartupLocation="CenterOwner">
+
+    <StackPanel Margin="20" Spacing="12">
+        <TextBlock x:Name="Question" TextWrapping="Wrap" />
+        <RadioButton x:Name="KeepBoth" IsChecked="True" Content="{helpers:Loc Archive_ExistingKeepBoth}" />
+        <RadioButton x:Name="Replace" Content="{helpers:Loc Archive_ExistingReplace}" />
+        <RadioButton x:Name="Skip" Content="{helpers:Loc Archive_ExistingSkip}" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+            <Button Classes="accent" IsDefault="True" Content="{helpers:Loc Common_OK}" Click="OnOkClick" />
+            <Button IsCancel="True" Content="{helpers:Loc Common_Cancel}" Click="OnCancelClick" />
+        </StackPanel>
+    </StackPanel>
+</Window>

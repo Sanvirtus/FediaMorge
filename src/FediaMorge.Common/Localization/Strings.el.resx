@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'el'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Προσθήκη αρχείων…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Προσθήκη φακέλου…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Ακυρώθηκε.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Δεν είναι δυνατό το άνοιγμα του συμπιεσμένου αρχείου «{0}»: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Συμπίεση</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Συμπίεση</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Έτοιμο: {0}, {1}, σε {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Αποθέστε αρχεία και φακέλους εδώ</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Αυτός ο φάκελος είναι κενός</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Διατήρηση και των δύο (τα νέα αρχεία παίρνουν αριθμό)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>Υπάρχουν ήδη αρχεία με τα ίδια ονόματα σε αυτόν τον φάκελο: {0}. Τι να γίνει με αυτά;</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Αντικατάσταση των υπαρχόντων αρχείων</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Παράλειψη και διατήρηση των υπαρχόντων αρχείων</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Ορισμένα αρχεία υπάρχουν ήδη</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Εξαγωγή εδώ</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Εξαγωγή όλων σε νέο φάκελο δίπλα στο συμπιεσμένο αρχείο</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Εξαγωγή επιλεγμένων…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Εξαγωγή σε…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Έγινε εξαγωγή στο {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Εξαγωγή… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} αρχεία</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Μορφή</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Συμπίεση</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Ταχύτερη</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Μέγιστη</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Κανονική</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Αποθήκευση (χωρίς συμπίεση)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Η ισχυρότερη συμπίεση δίνει μικρότερα αρχεία αλλά διαρκεί περισσότερο</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Τροποποιήθηκε</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Όνομα</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>Άνοιγμα {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Αποθήκευση ως</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Συμπιεσμένο</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Συμπίεση… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Αφαίρεση από τη λίστα</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Εμφάνιση στον φάκελο</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Άνοιγμα φακέλου</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Μέγεθος</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Αρχεία και φάκελοι</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Επάνω</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Αναζήτηση…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Άκυρο</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Κομμάτια ήχου</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Η μετατροπή ακυρώθηκε.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Έτοιμο: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Η μετατροπή απέτυχε: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Χρήση επιτάχυνσης υλικού (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Αρχείο προέλευσης</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Διατήρηση όλων</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Διατήρηση επιλεγμένων</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Εμφάνιση στον φάκελο</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Αρχείο εξόδου</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Αυτόματα: όνομα_converted.ext δίπλα στο αρχικό</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Παύση</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Αντιγραφή συμβατών ροών χωρίς επανακωδικοποίηση (γρήγορο)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Όταν η μορφή προορισμού δέχεται τον υπάρχοντα κωδικοποιητή, η ροή αντιγράφεται αυτούσια αντί να κωδικοποιηθεί ξανά.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Ανάγνωση κομματιών…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Ποιότητα</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Αφαίρεση όλων</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Συνέχεια</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Μετατροπή…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Μετατροπή</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Κομμάτια υποτίτλων</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>Τα MP4 και WMV δεν μπορούν να αποθηκεύσουν υπότιτλους κειμένου, οπότε οι υπότιτλοι που διατηρούνται (και μεταφράζονται) αποθηκεύονται ως αρχεία .srt δίπλα στο βίντεο που μετατράπηκε.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Μετατροπή σε</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Μετατροπή πολυμέσων</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Μετάφραση από</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Μετάφραση υποτίτλων εκτός σύνδεσης</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Μετάφραση σε</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>Το WMV κωδικοποιείται μόνο από τον επεξεργαστή και μπορεί να αργήσει πολύ σε μεγάλα βίντεο. Το MP4 (H.264) χρησιμοποιεί την κάρτα γραφικών και είναι συνήθως πολλές φορές ταχύτερο.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Παρουσιάστηκε απρόσμενο σφάλμα και το Fedia Morge πρέπει να κλείσει. Οι λεπτομέρειες αποθηκεύτηκαν σε αυτό το αρχείο: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Παρουσιάστηκε απρόσμενο σφάλμα. Μπορείτε να συνεχίσετε, αλλά αν κάτι συμπεριφέρεται παράξενα, επανεκκινήστε το Fedia Morge. Οι λεπτομέρειες αποθηκεύτηκαν στο αρχείο καταγραφής.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Άνοιγμα φακέλου καταγραφής</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Το αρχείο καταγραφής μένει στον υπολογιστή σας. Μπορεί να περιέχει ονόματα αρχείων, γι’ αυτό ελέγξτε το πριν το στείλετε σε κάποιον.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Κάτι πήγε στραβά</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Για αυτό χρειάζεται το δωρεάν πρόγραμμα ffmpeg. Εγκαταστήστε το με «{0}» και δοκιμάστε ξανά.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>Υπότιτλοι SubRip</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Προσθήκη στο μιξ</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Εκκαθάριση μιξ</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Επιλέξτε είδος και το Fedia Morge συνθέτει, παίζει και μιξάρει αμέσως ένα πρωτότυπο τραγούδι: χωρίς δείγματα, χωρίς διαδίκτυο, ποτέ το ίδιο. Το «Επόμενο» γράφει νέο τραγούδι στο ίδιο είδος. Επιλέξτε πολλά είδη και πατήστε «Αναπαραγωγή μιξ» για τυχαία εναλλαγή μεταξύ τους.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Νέο τραγούδι</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Αναπαραγωγή μιξ ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Αποθήκευση τραγουδιού</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Αποθηκεύτηκε: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Αποθήκευση… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Επιλογή όλων</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Έκπληξη</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Ακουστική</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Συγκροτήματα</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Χαλαρή</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Κινηματογραφική</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Ηλεκτρονική</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Χιπ χοπ</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Κόσμος</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Βαλκανική</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Μπαρόκ</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Κέλτικη</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Κλασική</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Σκοτεινό θρίλερ</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Ανατολική Ασία</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Φολκ</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Ηρωική</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Ινδική</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Εμβατήριο</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Μεσαιωνική</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Διαλογισμός</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Μέση Ανατολή</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Νυχτερινό για πιάνο</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Πόλκα</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steel band</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Πραγματικό μέγεθος (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Προσαρμογή στο παράθυρο</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Μεγέθυνση</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Σμίκρυνση</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Επιστροφή στο συμπιεσμένο αρχείο</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Συμπίεση</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Συσκευασία αρχείων και φακέλων σε συμπιεσμένο αρχείο</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Μετατροπή</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Μετατροπή του ανοιχτού αρχείου σε άλλη μορφή (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Αποθέστε εδώ μια εικόνα ή ένα βίντεο</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Υποστηρίζει PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM και άλλα</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Μουσική και ραδιόφωνο</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Πρόγραμμα μουσικής, λίστες και διαδικτυακό ραδιόφωνο</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Άνοιγμα</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Άνοιγμα εικόνας ή βίντεο (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Γλώσσα, θέμα, μενού Εξερεύνησης και μοντέλα μετάφρασης</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>Το «{0}» δεν είναι υποστηριζόμενο αρχείο εικόνας ή βίντεο.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Προσθήκη αρχείων</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Προσθήκη φακέλου</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Προσθήκη σταθμού</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Προσθήκη URL ροής</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Ισορροπία</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Ισορροπία αριστερού και δεξιού ηχείου (διπλό κλικ για κέντρο)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Εκκαθάριση λίστας</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Η μουσική μου</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Διαγραφή λίστας</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>Διαγραφή της λίστας «{0}»; Τα ίδια τα αρχεία μουσικής δεν διαγράφονται.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Επεξεργασία σταθμού</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Αποθέστε εδώ αρχεία ή φακέλους μουσικής ή χρησιμοποιήστε το «Προσθήκη αρχείων».</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Εξαγωγή</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Άνοιγμα πλήρους προγράμματος</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Γεννήτρια</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Εισαγωγή</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Μίνι αναπαραγωγή</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Μετάβαση σε μικρό παράθυρο που μένει πάνω από τα άλλα</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Νέα λίστα</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Επόμενο</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>Στον αέρα</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>Δεν είναι δυνατή η αναπαραγωγή του «{0}»: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Λίστα αναπαραγωγής</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Όνομα λίστας</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} κομμάτια · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Λίστα αναπαραγωγής</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Προηγούμενο</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Κάντε διπλό κλικ σε έναν σταθμό για να τον ακούσετε. Λειτουργούν σύνδεσμοι ροής (.pls, .m3u) και άμεσες ροές Icecast/Shoutcast.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Ραδιόφωνο</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Αφαίρεση επιλεγμένων</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Αφαίρεση σταθμού</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Αφαίρεση του σταθμού «{0}»;</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Μετονομασία λίστας</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Επανάληψη όλων</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Χωρίς επανάληψη</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Επανάληψη αυτού του κομματιού</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Αναζήτηση στη λίστα</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Τυχαία σειρά</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Περιγραφή</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Είδος</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Όνομα σταθμού</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Διεύθυνση ροής (http:// ή https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Τίτλος (προαιρετικό)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Ήχος</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 δευτερόλεπτα πίσω (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Έξοδος από πλήρη οθόνη (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 δευτερόλεπτα μπροστά (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Πλήρης οθόνη (F11, Enter ή μεσαίο κλικ)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Φόρτωση υποτίτλων…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Δεν υπάρχει μοντέλο εκτός σύνδεσης για {0} → {1}. Κατεβάστε ένα από Ρυθμίσεις → Μετάφραση εκτός σύνδεσης.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Σίγαση</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Αυτό το βίντεο δεν έχει αναγνώσιμους υπότιτλους κειμένου για μετάφραση.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Αναπαραγωγή / παύση (Διάστημα)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Αποθήκευση μεταφρασμένων υποτίτλων ως .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Θέση</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Ταχύτητα</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Υπότιτλοι</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Ανενεργοί</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Κομμάτι {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Μετάφραση από</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Μετάφραση υποτίτλων σε</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Μεταφράζει τους υπότιτλους στον υπολογιστή σας ενώ παρακολουθείτε. Τίποτα δεν στέλνεται στο διαδίκτυο.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Ανενεργή</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Μετάφραση υποτίτλων… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Οι υπότιτλοι μεταφράστηκαν.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Αποθηκεύτηκε: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Ένταση</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · πέρασαν {1} · απομένουν περίπου {2}</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · πέρασαν {1} · υπολογισμός χρόνου που απομένει…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>Σε παύση στο {0} · πέρασαν {1}</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Ακύρωση όλων</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Ακυρώθηκε</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Κλείσιμο του παραθύρου όταν ολοκληρωθούν όλα</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Συνέχιση μετατροπής</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Μετατρέπονται ακόμη αρχεία: {0}. Διακοπή και κλείσιμο του παραθύρου;</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Διακοπή και κλείσιμο</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Διακοπή μετατροπής;</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Αποθηκεύτηκε ως {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Απέτυχε: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Όλες οι μετατροπές ολοκληρώθηκαν</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} μετατράπηκαν, {1} απέτυχαν</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Μετατροπή {0} από {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Άνοιγμα αρχείου</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Μετατροπή</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Αναμονή…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Πληροφορίες</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Το Fedia Morge είναι ελεύθερο λογισμικό ανοιχτού κώδικα με άδεια MIT: μπορείτε να το χρησιμοποιείτε, να το μελετάτε, να το τροποποιείτε και να το μοιράζεστε, εφόσον διατηρείτε το όνομα του δημιουργού και το κείμενο της άδειας. Παρέχεται χωρίς καμία εγγύηση. Χρησιμοποιεί μόνο .NET και ενσωματωμένα στοιχεία των Windows· η μετάφραση εκτός σύνδεσης χρησιμοποιεί μοντέλα OPUS-MT του Πανεπιστημίου του Ελσίνκι (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Δημιουργός: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Προεπιλογές μετατροπής</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Γλώσσα υποτίτλων χωρίς ένδειξη γλώσσας</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Λήψη</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Λήψη όλων των γλωσσών</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Ακυρώθηκε μετά από {0} μοντέλα.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Έτοιμο: λήφθηκαν {0} μοντέλα· {1} ζεύγη γλωσσών δεν προσφέρονται από το OPUS-MT.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Όλα τα γλωσσικά μοντέλα είναι ήδη εγκατεστημένα.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Λήψη {0} γλωσσικών μοντέλων, περίπου {1} GB συνολικά; Μπορεί να διαρκέσει πολύ· μπορείτε να ακυρώσετε ανά πάσα στιγμή και να κρατήσετε όσα έχουν ήδη ληφθεί.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Μοντέλα μεταξύ αγγλικών και κάθε γλώσσας, και προς τις δύο κατευθύνσεις: έτσι οι υπότιτλοι μεταφράζονται εκτός σύνδεσης μεταξύ οποιωνδήποτε δύο γλωσσών</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Η λήψη ακυρώθηκε.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Το μοντέλο {0} → {1} εγκαταστάθηκε.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Λήψη μοντέλου</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Λήψη μοντέλου {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Λήψη μοντέλου {0} από {1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Γενικά</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Εγκατεστημένα μοντέλα</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Γλώσσα</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>Άδεια MIT</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Άδειες τρίτων</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Ελαχιστοποίηση στην περιοχή ειδοποιήσεων</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Όταν ελαχιστοποιείται, το παράθυρο κρύβεται δίπλα στο ρολόι· η μουσική συνεχίζει και το μενού του εικονιδίου έχει Αναπαραγωγή/Παύση, Επόμενο και Προηγούμενο.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Φάκελος μοντέλων</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Δεν υπάρχουν ακόμη εγκατεστημένα μοντέλα μετάφρασης.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Άνοιγμα φακέλου</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Ταυτόχρονες μετατροπές στο παρασκήνιο</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>«Άνοιγμα στο Fedia Morge» και «Εξαγωγή εδώ» στα συμπιεσμένα αρχεία</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Συμπιεσμένα αρχεία</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Μορφές ήχου στο μενού</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>«Προσθήκη σε συμπιεσμένο αρχείο» σε κάθε αρχείο και φάκελο</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Μορφές εικόνας στο μενού</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Μενού περιβάλλοντος της Εξερεύνησης</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Προσθέτει το «Μετατροπή σε» στο μενού δεξιού κλικ για εικόνες, βίντεο και μουσική, τα «Άνοιγμα στο Fedia Morge» και «Εξαγωγή εδώ» στα συμπιεσμένα αρχεία και το «Προσθήκη σε συμπιεσμένο αρχείο» σε κάθε αρχείο και φάκελο. Οι μετατροπές γίνονται στο παρασκήνιο και το νέο αρχείο αποθηκεύεται δίπλα στο αρχικό. Στα Windows 11 οι εντολές βρίσκονται στην «Εμφάνιση περισσότερων επιλογών».</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Εμφάνιση του «Μετατροπή σε» στο μενού δεξιού κλικ</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Μορφές βίντεο στο μενού</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Πηγαίος κώδικας στο GitHub</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Θέμα</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Ρυθμίσεις</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Μετάφραση εκτός σύνδεσης</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Το Fedia Morge μεταφράζει υπότιτλους με δική του νευρωνική μηχανή που λειτουργεί εξ ολοκλήρου στον υπολογιστή σας. Κάθε ζεύγος γλωσσών χρειάζεται ένα μοντέλο (περίπου 300–950 MB), που λαμβάνεται μία φορά από το Hugging Face. Ζεύγη χωρίς άμεσο μοντέλο μεταφράζονται μέσω αγγλικών.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Προσθήκη σε συμπιεσμένο αρχείο (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Μετατροπή σε</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Εξαγωγή εδώ (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Άνοιγμα στο Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>ενσωματωμένο</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>από {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Δημιουργία δικού μου</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Αντιγράφει το ενεργό σκιν σε νέο που μπορείτε να επεξεργαστείτε</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Διαγραφή σκιν</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>Διαγραφή του σκιν «{0}»; Ο φάκελός του θα αφαιρεθεί.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Ένα σκιν αλλάζει όλη την εμφάνιση του Fedia Morge: χρώματα, φόντο, σχήματα, γραμματοσειρές και θέση των χειριστηρίων. Κάντε κλικ σε ένα σκιν για αλλαγή. Τα δικά σας βρίσκονται στον φάκελο σκιν, το καθένα στον δικό του φάκελο με ένα skin.json· οι αλλαγές φαίνονται αμέσως.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Πώς φτιάχνεται ένα σκιν</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Εγκατάσταση σκιν…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Όνομα του σκιν σας</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Άνοιγμα φακέλου σκιν</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Σκιν</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Σκούρο</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Ανοιχτό</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Χρήση ρύθμισης των Windows</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Χρήση ρύθμισης του συστήματος</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>Μετατράπηκαν {0} αρχεία</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Η μετατροπή ολοκληρώθηκε</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Εμφάνιση στον φάκελο</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Έξοδος</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Άνοιγμα Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Παύση</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Αναπαραγωγή</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Κλείσιμο</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Ελαχιστοποίηση</value>
+  </data>
+</root>

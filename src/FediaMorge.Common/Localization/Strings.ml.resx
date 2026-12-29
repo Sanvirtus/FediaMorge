@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'ml'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>ഫയലുകൾ ചേർക്കുക…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>ഫോൾഡർ ചേർക്കുക…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>റദ്ദാക്കി.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>“{0}” എന്ന ആർക്കൈവ് തുറക്കാനായില്ല: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>ചുരുക്കുക</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>ചുരുക്കുക</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>പൂർത്തിയായി: {0}, {1}, {2} കൊണ്ട്</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>ഫയലുകളും ഫോൾഡറുകളും ഇവിടെ ഇടുക</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>ഈ ഫോൾഡർ ശൂന്യമാണ്</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>രണ്ടും സൂക്ഷിക്കുക (പുതിയ ഫയലുകൾക്ക് നമ്പർ ചേർക്കും)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>ഇതേ പേരുള്ള ഫയലുകൾ ഈ ഫോൾഡറിൽ ഇതിനകം ഉണ്ട്: {0}. അവ എന്തു ചെയ്യണം?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>നിലവിലുള്ള ഫയലുകൾ മാറ്റിസ്ഥാപിക്കുക</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>ഒഴിവാക്കി നിലവിലുള്ള ഫയലുകൾ സൂക്ഷിക്കുക</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>ചില ഫയലുകൾ ഇതിനകം ഉണ്ട്</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>ഇവിടെ എക്സ്ട്രാക്റ്റ് ചെയ്യുക</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>എല്ലാം ആർക്കൈവിനടുത്തുള്ള പുതിയ ഫോൾഡറിലേക്ക് എക്സ്ട്രാക്റ്റ് ചെയ്യുക</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>തിരഞ്ഞെടുത്തവ എക്സ്ട്രാക്റ്റ് ചെയ്യുക…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>എക്സ്ട്രാക്റ്റ് ചെയ്യേണ്ട ഇടം…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>{0} എന്നതിലേക്ക് എക്സ്ട്രാക്റ്റ് ചെയ്തു</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>എക്സ്ട്രാക്റ്റ് ചെയ്യുന്നു… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} ഫയലുകൾ</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>ഫോർമാറ്റ്</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>ചുരുക്കൽ</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>ഏറ്റവും വേഗം</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>പരമാവധി</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>സാധാരണ</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>സംഭരണം മാത്രം (ചുരുക്കാതെ)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>കൂടുതൽ ചുരുക്കിയാൽ ആർക്കൈവ് ചെറുതാകും, പക്ഷേ കൂടുതൽ സമയമെടുക്കും</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>അൾട്രാ</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>പരിഷ്കരിച്ചത്</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>പേര്</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>{0} തുറക്കുന്നു…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>ഇങ്ങനെ സേവ് ചെയ്യുക</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>ചുരുക്കിയത്</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>പാക്ക് ചെയ്യുന്നു… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>പട്ടികയിൽ നിന്ന് നീക്കുക</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>ഫോൾഡറിൽ കാണിക്കുക</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>ഫോൾഡർ തുറക്കുക</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>വലുപ്പം</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>ഫയലുകളും ഫോൾഡറുകളും</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>മുകളിലേക്ക്</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>ബ്രൗസ് ചെയ്യുക…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>റദ്ദാക്കുക</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>ഓഡിയോ ട്രാക്കുകൾ</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>പരിവർത്തനം റദ്ദാക്കി.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>പൂർത്തിയായി: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>പരിവർത്തനം പരാജയപ്പെട്ടു: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>ഹാർഡ്‌വെയർ ആക്സിലറേഷൻ ഉപയോഗിക്കുക (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>ഉറവിട ഫയൽ</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>എല്ലാം സൂക്ഷിക്കുക</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>തിരഞ്ഞെടുത്തവ സൂക്ഷിക്കുക</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>ഫോൾഡറിൽ കാണിക്കുക</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>ഔട്ട്പുട്ട് ഫയൽ</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>സ്വയമേവ: ഉറവിടത്തിനടുത്ത് പേര്_converted.ext</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>താൽക്കാലികമായി നിർത്തുക</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>അനുയോജ്യമായ സ്ട്രീമുകൾ വീണ്ടും എൻകോഡ് ചെയ്യാതെ പകർത്തുക (വേഗം)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>ലക്ഷ്യ കണ്ടെയ്നർ നിലവിലെ കോഡെക് സ്വീകരിക്കുമെങ്കിൽ, സ്ട്രീം വീണ്ടും എൻകോഡ് ചെയ്യാതെ അതേപടി പകർത്തും.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>ട്രാക്കുകൾ വായിക്കുന്നു…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>ഗുണനിലവാരം</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>എല്ലാം നീക്കുക</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>തുടരുക</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>പരിവർത്തനം ചെയ്യുന്നു…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>പരിവർത്തനം ചെയ്യുക</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>സബ്ടൈറ്റിൽ ട്രാക്കുകൾ</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4, WMV എന്നിവയ്ക്ക് ടെക്സ്റ്റ് സബ്ടൈറ്റിലുകൾ സൂക്ഷിക്കാനാവില്ല, അതിനാൽ നിലനിർത്തിയ (വിവർത്തനം ചെയ്ത) സബ്ടൈറ്റിലുകൾ പരിവർത്തനം ചെയ്ത വീഡിയോയ്ക്കടുത്ത് .srt ഫയലുകളായി സേവ് ചെയ്യും.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>ഇതിലേക്ക് പരിവർത്തനം ചെയ്യുക</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>മീഡിയ പരിവർത്തനം ചെയ്യുക</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>ഈ ഭാഷയിൽ നിന്ന്</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>സബ്ടൈറ്റിലുകൾ ഓഫ്‌ലൈനായി വിവർത്തനം ചെയ്യുക</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>ഈ ഭാഷയിലേക്ക്</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV എൻകോഡ് ചെയ്യുന്നത് CPU മാത്രമാണ്, വലിയ വീഡിയോകൾക്ക് ഏറെ സമയമെടുത്തേക്കാം. MP4 (H.264) ഗ്രാഫിക്സ് കാർഡ് ഉപയോഗിക്കുന്നു, സാധാരണയായി പല മടങ്ങ് വേഗമുണ്ട്.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>അപ്രതീക്ഷിത പിശക് സംഭവിച്ചു, Fedia Morge അടയ്ക്കേണ്ടതുണ്ട്. വിശദാംശങ്ങൾ ഈ ഫയലിൽ സേവ് ചെയ്തു: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>അപ്രതീക്ഷിത പിശക് സംഭവിച്ചു. നിങ്ങൾക്ക് തുടരാം, പക്ഷേ എന്തെങ്കിലും വിചിത്രമായി തോന്നിയാൽ Fedia Morge വീണ്ടും തുടങ്ങുക. വിശദാംശങ്ങൾ ലോഗിൽ സേവ് ചെയ്തു.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>ലോഗ് ഫോൾഡർ തുറക്കുക</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>ലോഗ് നിങ്ങളുടെ PC-യിൽ മാത്രമേ ഉള്ളൂ. അതിൽ ഫയൽ പേരുകൾ ഉണ്ടായേക്കാം, അതിനാൽ ആർക്കെങ്കിലും അയയ്ക്കുന്നതിന് മുമ്പ് പരിശോധിക്കുക.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>എന്തോ കുഴപ്പം സംഭവിച്ചു</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>ഇതിന് സൗജന്യ ffmpeg പ്രോഗ്രാം ആവശ്യമാണ്. "{0}" ഉപയോഗിച്ച് ഇൻസ്റ്റാൾ ചെയ്ത് വീണ്ടും ശ്രമിക്കുക.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip സബ്ടൈറ്റിലുകൾ</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>മിക്സിലേക്ക് ചേർക്കുക</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>മിക്സ് ശൂന്യമാക്കുക</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>ഒരു വിഭാഗം തിരഞ്ഞെടുക്കൂ, Fedia Morge ഉടൻ ഒരു പുതിയ ഗാനം ചിട്ടപ്പെടുത്തി വായിച്ച് മിക്സ് ചെയ്യും: സാമ്പിളുകളില്ല, ഇന്റർനെറ്റ് വേണ്ട, ഒരിക്കലും ആവർത്തിക്കില്ല. “അടുത്തത്” അതേ വിഭാഗത്തിൽ പുതിയ ഗാനം എഴുതും. പല വിഭാഗങ്ങൾ അടയാളപ്പെടുത്തി “മിക്സ് പ്ലേ ചെയ്യുക” അമർത്തിയാൽ അവയ്ക്കിടയിൽ ക്രമരഹിതമായി മാറും.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>പുതിയ ഗാനം</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>മിക്സ് പ്ലേ ചെയ്യുക ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>ഗാനം സേവ് ചെയ്യുക</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>സേവ് ചെയ്തു: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>സേവ് ചെയ്യുന്നു… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>എല്ലാം തിരഞ്ഞെടുക്കുക</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>എന്നെ അത്ഭുതപ്പെടുത്തൂ</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>അക്കോസ്റ്റിക്</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>ബാൻഡുകൾ</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>ശാന്തം</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>സിനിമാ സംഗീതം</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>ഇലക്ട്രോണിക്</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>ഹിപ്-ഹോപ്പ്</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>ലോകം</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>ബാൽക്കൻ</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>ബറോക്ക്</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>കെൽറ്റിക്</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>പാശ്ചാത്യ ക്ലാസിക്കൽ</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>ഡാർക്ക് ത്രില്ലർ</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>കിഴക്കൻ ഏഷ്യൻ</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>നാടോടി</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>വീരോചിതം</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>ഇന്ത്യൻ</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>മാർച്ച്</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>മധ്യകാല</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>ധ്യാനം</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>മധ്യപൂർവേഷ്യൻ</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>പിയാനോ നോക്റ്റേൺ</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>പോൾക്ക</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>സ്റ്റീൽ ബാൻഡ്</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>യഥാർത്ഥ വലുപ്പം (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>വിൻഡോയ്ക്ക് ഒതുക്കുക</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>വലുതാക്കുക</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>ചെറുതാക്കുക</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>ആർക്കൈവിലേക്ക് മടങ്ങുക</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>ചുരുക്കുക</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>ഫയലുകളും ഫോൾഡറുകളും ഒരു ആർക്കൈവിലേക്ക് പാക്ക് ചെയ്യുക</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>പരിവർത്തനം ചെയ്യുക</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>തുറന്ന ഫയൽ മറ്റൊരു ഫോർമാറ്റിലേക്ക് മാറ്റുക (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>ചിത്രമോ വീഡിയോയോ ഇവിടെ ഇടുക</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM തുടങ്ങിയവ പിന്തുണയ്ക്കുന്നു</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>സംഗീതവും റേഡിയോയും</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>മ്യൂസിക് പ്ലെയർ, പ്ലേലിസ്റ്റുകൾ, ഇന്റർനെറ്റ് റേഡിയോ</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>തുറക്കുക</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>ചിത്രമോ വീഡിയോയോ തുറക്കുക (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>ക്രമീകരണങ്ങൾ</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>ഭാഷ, തീം, Explorer മെനു, വിവർത്തന മോഡലുകൾ</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>“{0}” പിന്തുണയ്ക്കുന്ന ചിത്രമോ വീഡിയോ ഫയലോ അല്ല.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>ഫയലുകൾ ചേർക്കുക</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>ഫോൾഡർ ചേർക്കുക</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>സ്റ്റേഷൻ ചേർക്കുക</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>സ്ട്രീം URL ചേർക്കുക</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>ബാലൻസ്</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>ഇടത്, വലത് സ്പീക്കറുകളുടെ ബാലൻസ് (മധ്യത്തിലാക്കാൻ ഡബിൾ-ക്ലിക്ക് ചെയ്യുക)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റ് ശൂന്യമാക്കുക</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>എന്റെ സംഗീതം</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റ് ഇല്ലാതാക്കുക</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>“{0}” എന്ന പ്ലേലിസ്റ്റ് ഇല്ലാതാക്കണോ? സംഗീത ഫയലുകൾ ഇല്ലാതാക്കില്ല.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>സ്റ്റേഷൻ തിരുത്തുക</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>സംഗീത ഫയലുകളോ ഫോൾഡറുകളോ ഇവിടെ ഇടുക, അല്ലെങ്കിൽ “ഫയലുകൾ ചേർക്കുക” ഉപയോഗിക്കുക.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>എക്സ്പോർട്ട്</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>പൂർണ്ണ പ്ലെയർ തുറക്കുക</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>ജനറേറ്റർ</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>ഇംപോർട്ട്</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>മിനി പ്ലെയർ</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>മറ്റ് വിൻഡോകൾക്ക് മുകളിൽ നിൽക്കുന്ന ചെറിയ പ്ലെയറിലേക്ക് മാറുക</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>പുതിയ പ്ലേലിസ്റ്റ്</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>അടുത്തത്</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>പ്രക്ഷേപണത്തിൽ</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>“{0}” പ്ലേ ചെയ്യാനായില്ല: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റ്</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റിന്റെ പേര്</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} ട്രാക്കുകൾ · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റ്</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>മുമ്പത്തേത്</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>കേൾക്കാൻ സ്റ്റേഷനിൽ ഡബിൾ-ക്ലിക്ക് ചെയ്യുക. സ്ട്രീം ലിങ്കുകളും (.pls, .m3u) നേരിട്ടുള്ള Icecast/Shoutcast സ്ട്രീമുകളും പ്രവർത്തിക്കും.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>റേഡിയോ</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>തിരഞ്ഞെടുത്തവ നീക്കുക</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>സ്റ്റേഷൻ നീക്കുക</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>“{0}” എന്ന സ്റ്റേഷൻ നീക്കണോ?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റിന്റെ പേര് മാറ്റുക</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>എല്ലാം ആവർത്തിക്കുക</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>ആവർത്തനമില്ല</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>ഈ ട്രാക്ക് ആവർത്തിക്കുക</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>പ്ലേലിസ്റ്റിൽ തിരയുക</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>ഷഫിൾ</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>വിവരണം</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>വിഭാഗം</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>സ്റ്റേഷന്റെ പേര്</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>സ്ട്രീം വിലാസം (http:// അല്ലെങ്കിൽ https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>ശീർഷകം (ഐച്ഛികം)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>ഓഡിയോ</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 സെക്കൻഡ് പിന്നോട്ട് (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>പൂർണ്ണ സ്ക്രീനിൽ നിന്ന് പുറത്തുകടക്കുക (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 സെക്കൻഡ് മുന്നോട്ട് (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>പൂർണ്ണ സ്ക്രീൻ (F11, Enter അല്ലെങ്കിൽ മധ്യ ക്ലിക്ക്)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>സബ്ടൈറ്റിലുകൾ ലോഡ് ചെയ്യുന്നു…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>{0} → {1} എന്നതിന് ഓഫ്‌ലൈൻ മോഡൽ ഇല്ല. ക്രമീകരണങ്ങൾ → ഓഫ്‌ലൈൻ വിവർത്തനം എന്നതിൽ ഡൗൺലോഡ് ചെയ്യുക.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>നിശബ്ദമാക്കുക</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>ഈ വീഡിയോയിൽ വിവർത്തനം ചെയ്യാവുന്ന ടെക്സ്റ്റ് സബ്ടൈറ്റിലുകൾ ഇല്ല.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>പ്ലേ / താൽക്കാലിക നിർത്തൽ (Space)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>വിവർത്തനം ചെയ്ത സബ്ടൈറ്റിലുകൾ .srt ആയി സേവ് ചെയ്യുക</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>സ്ഥാനം</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>വേഗത</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>സബ്ടൈറ്റിലുകൾ</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>ഓഫ്</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>ട്രാക്ക് {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>ഈ ഭാഷയിൽ നിന്ന്</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>സബ്ടൈറ്റിലുകൾ വിവർത്തനം ചെയ്യുക</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>നിങ്ങൾ കാണുമ്പോൾ തന്നെ സബ്ടൈറ്റിലുകൾ നിങ്ങളുടെ PC-യിൽ വിവർത്തനം ചെയ്യുന്നു. ഇന്റർനെറ്റിലേക്ക് ഒന്നും അയയ്ക്കുന്നില്ല.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>ഓഫ്</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>സബ്ടൈറ്റിലുകൾ വിവർത്തനം ചെയ്യുന്നു… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>സബ്ടൈറ്റിലുകൾ വിവർത്തനം ചെയ്തു.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>സേവ് ചെയ്തു: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>ശബ്ദം</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} കഴിഞ്ഞു · ഏകദേശം {2} ബാക്കി</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} കഴിഞ്ഞു · ബാക്കി സമയം കണക്കാക്കുന്നു…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>{0} എന്നിടത്ത് നിർത്തി · {1} കഴിഞ്ഞു</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>എല്ലാം റദ്ദാക്കുക</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>റദ്ദാക്കി</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>എല്ലാം പൂർത്തിയാകുമ്പോൾ ഈ വിൻഡോ അടയ്ക്കുക</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>പരിവർത്തനം തുടരുക</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>ഫയലുകൾ ഇപ്പോഴും പരിവർത്തനം ചെയ്യുകയാണ്: {0}. അവ നിർത്തി വിൻഡോ അടയ്ക്കണോ?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>നിർത്തി അടയ്ക്കുക</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>പരിവർത്തനം നിർത്തണോ?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>{0} ആയി സേവ് ചെയ്തു · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>പരാജയപ്പെട്ടു: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>എല്ലാ പരിവർത്തനങ്ങളും പൂർത്തിയായി</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} പരിവർത്തനം ചെയ്തു, {1} പരാജയപ്പെട്ടു</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>{1}-ൽ {0} പരിവർത്തനം ചെയ്യുന്നു</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>ഫയൽ തുറക്കുക</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — പരിവർത്തനം ചെയ്യുന്നു</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>കാത്തിരിക്കുന്നു…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>ആമുഖം</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>MIT ലൈസൻസിന് കീഴിലുള്ള സ്വതന്ത്ര, ഓപ്പൺ സോഴ്സ് സോഫ്റ്റ്‌വെയറാണ് Fedia Morge: രചയിതാവിന്റെ പേരും ലൈസൻസിന്റെ വാചകവും നിലനിർത്തിയാൽ നിങ്ങൾക്ക് ഇത് ഉപയോഗിക്കാം, പഠിക്കാം, മാറ്റാം, പങ്കിടാം. യാതൊരു വാറന്റിയുമില്ല. ഇത് .NET, Windows-ന്റെ അന്തർനിർമ്മിത ഘടകങ്ങൾ എന്നിവ മാത്രം ഉപയോഗിക്കുന്നു; ഓഫ്‌ലൈൻ വിവർത്തനം ഹെൽസിങ്കി സർവകലാശാലയുടെ OPUS-MT മോഡലുകൾ (CC BY 4.0) ഉപയോഗിക്കുന്നു.</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>രചയിതാവ്: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>പരിവർത്തന ക്രമീകരണങ്ങൾ</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>ഭാഷാ ടാഗ് ഇല്ലാത്ത സബ്ടൈറ്റിലുകളുടെ ഭാഷ</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>ഡൗൺലോഡ് ചെയ്യുക</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>എല്ലാ ഭാഷകളും ഡൗൺലോഡ് ചെയ്യുക</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>{0} മോഡലുകൾക്ക് ശേഷം റദ്ദാക്കി.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>പൂർത്തിയായി: {0} മോഡലുകൾ ഡൗൺലോഡ് ചെയ്തു; {1} ഭാഷാ ജോഡികൾ OPUS-MT-യിൽ ഇല്ല.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>എല്ലാ ഭാഷാ മോഡലുകളും ഇതിനകം ഇൻസ്റ്റാൾ ചെയ്തിട്ടുണ്ട്.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>{0} ഭാഷാ മോഡലുകൾ, ആകെ ഏകദേശം {1} GB, ഡൗൺലോഡ് ചെയ്യണോ? ഇതിന് ഏറെ സമയമെടുത്തേക്കാം; എപ്പോൾ വേണമെങ്കിലും റദ്ദാക്കാം, ഡൗൺലോഡ് ചെയ്തവ നിലനിൽക്കും.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>ഇംഗ്ലീഷിനും ഓരോ ഭാഷയ്ക്കും ഇടയിൽ ഇരുദിശയിലുമുള്ള മോഡലുകൾ: പിന്നെ ഏത് രണ്ട് ഭാഷകൾക്കിടയിലും സബ്ടൈറ്റിലുകൾ ഓഫ്‌ലൈനായി വിവർത്തനം ചെയ്യാം</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>ഡൗൺലോഡ് റദ്ദാക്കി.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>മോഡൽ {0} → {1} ഇൻസ്റ്റാൾ ചെയ്തു.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>മോഡൽ ഡൗൺലോഡ് ചെയ്യുക</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>മോഡൽ {0} → {1} ഡൗൺലോഡ് ചെയ്യുന്നു…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>{1}-ൽ മോഡൽ {0} ഡൗൺലോഡ് ചെയ്യുന്നു: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>പൊതുവായവ</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>ഇൻസ്റ്റാൾ ചെയ്ത മോഡലുകൾ</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>ഭാഷ</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>MIT ലൈസൻസ്</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>മൂന്നാം കക്ഷി ലൈസൻസുകൾ</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>അറിയിപ്പ് ഭാഗത്തേക്ക് ചെറുതാക്കുക</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>ചെറുതാക്കുമ്പോൾ വിൻഡോ ക്ലോക്കിനടുത്ത് മറയും; സംഗീതം തുടരും, ഐക്കണിന്റെ മെനുവിൽ പ്ലേ/നിർത്തുക, അടുത്തത്, മുമ്പത്തേത് എന്നിവയുണ്ട്.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>മോഡലുകളുടെ ഫോൾഡർ</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>വിവർത്തന മോഡലുകളൊന്നും ഇതുവരെ ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>ഫോൾഡർ തുറക്കുക</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>പശ്ചാത്തലത്തിൽ ഒരേസമയമുള്ള പരിവർത്തനങ്ങൾ</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>ആർക്കൈവുകളിൽ “Fedia Morge-ൽ തുറക്കുക”, “ഇവിടെ എക്സ്ട്രാക്റ്റ് ചെയ്യുക”</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>ആർക്കൈവുകൾ</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>മെനുവിലെ ഓഡിയോ ഫോർമാറ്റുകൾ</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>എല്ലാ ഫയലിലും ഫോൾഡറിലും “ആർക്കൈവിലേക്ക് ചേർക്കുക”</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>മെനുവിലെ ചിത്ര ഫോർമാറ്റുകൾ</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Explorer സന്ദർഭ മെനു</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>ചിത്രങ്ങൾ, വീഡിയോകൾ, സംഗീതം എന്നിവയുടെ റൈറ്റ്-ക്ലിക്ക് മെനുവിൽ “ഇതിലേക്ക് പരിവർത്തനം ചെയ്യുക”, ആർക്കൈവുകളിൽ “Fedia Morge-ൽ തുറക്കുക”, “ഇവിടെ എക്സ്ട്രാക്റ്റ് ചെയ്യുക”, എല്ലാ ഫയലിലും ഫോൾഡറിലും “ആർക്കൈവിലേക്ക് ചേർക്കുക” എന്നിവ ചേർക്കുന്നു. പരിവർത്തനം പശ്ചാത്തലത്തിൽ നടക്കും, പുതിയ ഫയൽ യഥാർത്ഥ ഫയലിനടുത്ത് സേവ് ചെയ്യും. Windows 11-ൽ ഇവ “Show more options” എന്നതിന് കീഴിലാണ്.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>റൈറ്റ്-ക്ലിക്ക് മെനുവിൽ “ഇതിലേക്ക് പരിവർത്തനം ചെയ്യുക” കാണിക്കുക</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>മെനുവിലെ വീഡിയോ ഫോർമാറ്റുകൾ</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>GitHub-ലെ സോഴ്സ് കോഡ്</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>തീം</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>ക്രമീകരണങ്ങൾ</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>ഓഫ്‌ലൈൻ വിവർത്തനം</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>പൂർണ്ണമായും നിങ്ങളുടെ PC-യിൽ പ്രവർത്തിക്കുന്ന സ്വന്തം ന്യൂറൽ വിവർത്തന എഞ്ചിൻ ഉപയോഗിച്ചാണ് Fedia Morge സബ്ടൈറ്റിലുകൾ വിവർത്തനം ചെയ്യുന്നത്. ഓരോ ഭാഷാ ജോഡിക്കും ഒരു മോഡൽ (ഏകദേശം 300–950 MB) വേണം, അത് Hugging Face-ൽ നിന്ന് ഒരിക്കൽ ഡൗൺലോഡ് ചെയ്യും. നേരിട്ടുള്ള മോഡൽ ഇല്ലാത്ത ജോഡികൾ ഇംഗ്ലീഷ് വഴി വിവർത്തനം ചെയ്യും.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>ആർക്കൈവിലേക്ക് ചേർക്കുക (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>ഇതിലേക്ക് പരിവർത്തനം ചെയ്യുക</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>ഇവിടെ എക്സ്ട്രാക്റ്റ് ചെയ്യുക (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Fedia Morge-ൽ തുറക്കുക</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>അന്തർനിർമ്മിതം</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>നിർമ്മിച്ചത്: {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>സ്വന്തമായി സൃഷ്ടിക്കുക</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>സജീവ സ്കിൻ നിങ്ങൾക്ക് തിരുത്താവുന്ന പുതിയ സ്കിന്നായി പകർത്തുന്നു</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>സ്കിൻ ഇല്ലാതാക്കുക</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>“{0}” എന്ന സ്കിൻ ഇല്ലാതാക്കണോ? അതിന്റെ ഫോൾഡർ നീക്കം ചെയ്യും.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>സ്കിൻ Fedia Morge-ന്റെ മുഴുവൻ രൂപവും മാറ്റുന്നു: നിറങ്ങൾ, പശ്ചാത്തലം, ആകൃതികൾ, ഫോണ്ടുകൾ, നിയന്ത്രണങ്ങളുടെ സ്ഥാനം. മാറാൻ ഒരു സ്കിന്നിൽ ക്ലിക്ക് ചെയ്യുക. നിങ്ങളുടെ സ്കിന്നുകൾ സ്കിൻ ഫോൾഡറിലാണ്, ഓരോന്നിനും skin.json ഉള്ള സ്വന്തം ഫോൾഡർ; മാറ്റങ്ങൾ ഉടൻ കാണാം.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>സ്കിൻ എങ്ങനെ ഉണ്ടാക്കാം</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>സ്കിൻ ഇൻസ്റ്റാൾ ചെയ്യുക…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>നിങ്ങളുടെ സ്കിന്നിന്റെ പേര്</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>സ്കിൻ ഫോൾഡർ തുറക്കുക</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>സ്കിന്നുകൾ</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>ഡാർക്ക്</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>ലൈറ്റ്</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Windows ക്രമീകരണം ഉപയോഗിക്കുക</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>സിസ്റ്റം ക്രമീകരണം ഉപയോഗിക്കുക</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} ഫയലുകൾ പരിവർത്തനം ചെയ്തു</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>പരിവർത്തനം പൂർത്തിയായി</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>ഫോൾഡറിൽ കാണിക്കുക</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>പുറത്തുകടക്കുക</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Fedia Morge തുറക്കുക</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>താൽക്കാലികമായി നിർത്തുക</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>പ്ലേ ചെയ്യുക</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>അടയ്ക്കുക</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>ചെറുതാക്കുക</value>
+  </data>
+</root>

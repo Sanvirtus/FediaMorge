@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'ja'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>ファイルを追加…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>フォルダーを追加…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>キャンセルしました。</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>書庫「{0}」を開けません: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>圧縮</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>圧縮</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>完了: {0}、{1}、所要時間 {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>ここにファイルやフォルダーをドロップ</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>このフォルダーは空です</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>両方残す（新しいファイルに番号を付ける）</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>同じ名前のファイルがこのフォルダーに既にあります: {0}。どうしますか？</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>既存のファイルを置き換える</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>スキップして既存のファイルを残す</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>既に存在するファイルがあります</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>ここに展開</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>書庫の隣の新しいフォルダーにすべて展開します</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>選択項目を展開…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>展開先を指定…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>{0} に展開しました</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>展開中… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} 個のファイル</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>形式</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>圧縮</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>最速</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>最大</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>標準</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>格納（圧縮なし）</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>圧縮率を上げると書庫は小さくなりますが、時間がかかります</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>超圧縮</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>更新日時</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>{0} を開いています…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>名前を付けて保存</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>圧縮後</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>圧縮中… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>一覧から削除</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>フォルダーに表示</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>フォルダーを開く</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>サイズ</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>ファイルとフォルダー</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>上へ</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>参照…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>音声トラック</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>変換をキャンセルしました。</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>完了: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>変換に失敗しました: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>ハードウェアアクセラレーション（GPU）を使用</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>元のファイル</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>すべて残す</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>選択したものを残す</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>フォルダーに表示</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>出力ファイル</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>自動: 元のファイルの隣に 名前_converted.ext</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>一時停止</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>互換性のあるストリームは再エンコードせずにコピー（高速）</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>変換先のコンテナーが既存のコーデックに対応している場合、再エンコードせずにそのままコピーします。</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>トラックを読み込み中…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>品質</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>すべて削除</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>再開</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>変換中…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>変換</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>字幕トラック</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 と WMV はテキスト字幕を格納できないため、残した（翻訳した）字幕は変換後の動画の隣に .srt ファイルとして保存されます。</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>変換先</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>メディアの変換</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>翻訳元</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>字幕をオフラインで翻訳</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>翻訳先</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV は CPU だけでエンコードするため、大きな動画では時間がかかることがあります。MP4 (H.264) はグラフィックカードを使い、通常は何倍も高速です。</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>予期しないエラーが発生したため、Fedia Morge を終了します。詳細は次のファイルに保存されました: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>予期しないエラーが発生しました。作業は続けられますが、動作がおかしい場合は Fedia Morge を再起動してください。詳細はログに保存されました。</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>ログフォルダーを開く</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>ログはこの PC にのみ保存されます。ファイル名が含まれることがあるため、誰かに送る前に内容を確認してください。</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>問題が発生しました</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>これには無料プログラム ffmpeg が必要です。「{0}」でインストールして、もう一度お試しください。</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip 字幕</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>ミックスに追加</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>ミックスをクリア</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>ジャンルを選ぶと、Fedia Morge がその場でオリジナル曲を作曲、演奏、ミックスします。サンプルもインターネットも使わず、同じ曲は二度とできません。「次へ」で同じジャンルの新しい曲を作ります。複数のジャンルにチェックを入れて「ミックスを再生」を押すと、ランダムに切り替わります。</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>新しい曲</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>ミックスを再生 ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>曲を保存</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>保存しました: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>保存中… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>おまかせ</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>アコースティック</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>バンド</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>チル</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>映画音楽</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>エレクトロニック</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>ヒップホップ</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>ワールド</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>バルカン</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>バロック</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>ケルト</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>クラシック</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>ダークスリラー</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>東アジア</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>フォーク</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>勇壮</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>インド</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>行進曲</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>中世</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>瞑想</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>中東</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>ピアノ夜想曲</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>ポルカ</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>スティールバンド</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>実際のサイズ（100 %）</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>ウィンドウに合わせる</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>拡大</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>縮小</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>書庫に戻る</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>圧縮</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>ファイルやフォルダーを書庫にまとめます</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>変換</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>開いているファイルを別の形式に変換 (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>ここに画像または動画をドロップ</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>PNG、JPEG、WebP、HEIC、AVIF、GIF、TIFF、MP4、MKV、MOV、AVI、WMV、WebM などに対応</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>音楽とラジオ</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>音楽プレーヤー、プレイリスト、インターネットラジオ</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>画像または動画を開く (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>言語、テーマ、エクスプローラーメニュー、翻訳モデル</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>「{0}」は対応している画像または動画ファイルではありません。</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>ファイルを追加</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>フォルダーを追加</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>放送局を追加</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>ストリーム URL を追加</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>バランス</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>左右スピーカーのバランス（ダブルクリックで中央）</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>プレイリストを空にする</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>マイミュージック</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>プレイリストを削除</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>プレイリスト「{0}」を削除しますか？音楽ファイル自体は削除されません。</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>放送局を編集</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>ここに音楽ファイルやフォルダーをドロップするか、「ファイルを追加」を使ってください。</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>エクスポート</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>フルプレーヤーを開く</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>ジェネレーター</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>インポート</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>ミニプレーヤー</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>他のウィンドウの手前に表示される小型プレーヤーに切り替え</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>新しいプレイリスト</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>次へ</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>放送中</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>「{0}」を再生できません: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>プレイリスト</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>プレイリスト名</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} 曲 · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>プレイリスト</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>前へ</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>放送局をダブルクリックすると再生します。ストリームのリンク（.pls、.m3u）と Icecast/Shoutcast の直接ストリームに対応しています。</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>ラジオ</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>選択項目を削除</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>放送局を削除</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>放送局「{0}」を削除しますか？</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>プレイリスト名を変更</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>すべてリピート</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>リピートオフ</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>この曲をリピート</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>プレイリストを検索</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>シャッフル</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>ジャンル</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>放送局名</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>ストリームのアドレス（http:// または https://）</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>タイトル（省略可）</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>音声</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 秒戻る (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>全画面表示を終了 (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 秒進む (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>全画面表示（F11、Enter、または中央クリック）</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>字幕を読み込み中…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>{0} → {1} のオフラインモデルがありません。設定 → オフライン翻訳 からダウンロードしてください。</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>ミュート</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>この動画には翻訳できるテキスト字幕がありません。</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>再生 / 一時停止（スペース）</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>翻訳した字幕を .srt として保存</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>トラック {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>翻訳元</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>字幕の翻訳先</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>視聴中に字幕をこの PC で翻訳します。インターネットには何も送信されません。</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>字幕を翻訳中… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>字幕を翻訳しました。</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>保存しました: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>音量</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · 経過 {1} · 残り約 {2}</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · 経過 {1} · 残り時間を計算中…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>{0} で一時停止中 · 経過 {1}</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>すべてキャンセル</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>キャンセルしました</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>すべて完了したらこのウィンドウを閉じる</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>変換を続ける</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>まだ変換中のファイルがあります: {0}。中止してウィンドウを閉じますか？</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>中止して閉じる</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>変換を中止しますか？</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>{0} として保存 · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>失敗: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>すべての変換が完了しました</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} 件変換、{1} 件失敗</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>変換中 {0} / {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>ファイルを開く</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — 変換中</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>待機中…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>バージョン情報</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge は MIT ライセンスの自由なオープンソースソフトウェアです。作者名とライセンス文を残せば、使用、研究、改変、共有ができます。いかなる保証もありません。.NET と Windows の標準コンポーネントだけを使用し、オフライン翻訳にはヘルシンキ大学の OPUS-MT モデル（CC BY 4.0）を使用します。</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>作者: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>変換の既定値</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>言語タグのない字幕の言語</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>ダウンロード</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>すべての言語をダウンロード</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>{0} 個のモデルでキャンセルしました。</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>完了: {0} 個のモデルをダウンロードしました。{1} 組の言語は OPUS-MT で提供されていません。</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>すべての言語モデルがインストール済みです。</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>{0} 個の言語モデル（合計約 {1} GB）をダウンロードしますか？時間がかかることがあります。いつでもキャンセルでき、ダウンロード済みのものは残ります。</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>英語と各言語の間の双方向モデル。どの 2 言語間でも字幕をオフラインで翻訳できるようになります</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>ダウンロードをキャンセルしました。</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>モデル {0} → {1} をインストールしました。</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>モデルをダウンロード</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>モデル {0} → {1} をダウンロード中…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>モデルをダウンロード中 ({0} / {1}): {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>全般</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>インストール済みモデル</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>MIT ライセンス</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>サードパーティのライセンス</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>通知領域に最小化</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>最小化するとウィンドウは時計の横に隠れます。音楽は再生され続け、アイコンのメニューから再生/一時停止、次へ、前へを操作できます。</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>モデルのフォルダー</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>翻訳モデルはまだインストールされていません。</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>フォルダーを開く</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>バックグラウンドでの同時変換数</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>書庫に「Fedia Morge で開く」と「ここに展開」を表示</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>書庫</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>メニューに表示する音声形式</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>すべてのファイルとフォルダーに「書庫に追加」を表示</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>メニューに表示する画像形式</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>エクスプローラーのコンテキストメニュー</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>画像、動画、音楽の右クリックメニューに「変換先」、書庫に「Fedia Morge で開く」と「ここに展開」、すべてのファイルとフォルダーに「書庫に追加」を追加します。変換はバックグラウンドで行われ、新しいファイルは元のファイルの隣に保存されます。Windows 11 では「その他のオプションを確認」の中にあります。</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>右クリックメニューに「変換先」を表示</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>メニューに表示する動画形式</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>GitHub のソースコード</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>テーマ</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>オフライン翻訳</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge は、完全にこの PC 上で動く独自のニューラル翻訳エンジンで字幕を翻訳します。言語の組ごとにモデル（約 300–950 MB）が必要で、Hugging Face から一度だけダウンロードします。直接のモデルがない組は英語を経由して翻訳します。</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>書庫に追加 (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>変換先</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>ここに展開 (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Fedia Morge で開く</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>内蔵</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>作者: {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>自分で作る</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>現在のスキンをコピーして、編集できる新しいスキンを作ります</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>スキンを削除</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>スキン「{0}」を削除しますか？フォルダーも削除されます。</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>スキンは Fedia Morge の見た目全体（色、背景、形、フォント、操作ボタンの位置）を変えます。クリックすると切り替わります。自作のスキンはスキンフォルダー内にあり、それぞれ skin.json の入ったフォルダーです。編集はすぐに反映されます。</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>スキンの作り方</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>スキンをインストール…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>スキンの名前</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>スキンフォルダーを開く</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>スキン</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>ライト</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Windows の設定を使用</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>システムの設定を使用</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} 個のファイルを変換しました</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>変換が完了しました</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>フォルダーに表示</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Fedia Morge を開く</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>一時停止</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>再生</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>最小化</value>
+  </data>
+</root>

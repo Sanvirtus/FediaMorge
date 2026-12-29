@@ -1,0 +1,105 @@
+{
+  "id": "halloween",
+  "name": "Pumpkin Night",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Halloween: a full moon, a pumpkin-orange glow, bats flitting about and will-o'-the-wisps.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#FF8A00",
+    "accentText": "#FFA640",
+    "onAccent": "#1A0C00",
+    "surface": "#B0140A1A",
+    "surfaceBorder": "#50FF8A00",
+    "layer": "#500C0612",
+    "textSecondary": "#B8A0B8"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 90,
+    "gradientStops": [
+      "#0A0410",
+      "#180A24",
+      "#2A0E2A",
+      "#3A1408"
+    ],
+    "glows": [
+      {
+        "color": "#70FF8A00",
+        "centerX": 0.5,
+        "centerY": 1.05,
+        "radius": 0.55
+      },
+      {
+        "color": "#60FFE0A0",
+        "centerX": 0.82,
+        "centerY": 0.24,
+        "radius": 0.14
+      },
+      {
+        "color": "#306A1FA0",
+        "centerX": 0.1,
+        "centerY": 0.2,
+        "radius": 0.5
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 12,
+    "controlCornerRadius": 6,
+    "buttonShape": "Soft"
+  },
+  "fonts": {
+    "heading": "Ink Free"
+  },
+  "layout": {
+    "navigation": "Top",
+    "coverSide": "Left",
+    "transport": "BottomBar",
+    "coverShape": "Circle"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Wander",
+      "colors": [
+        "#5060FFB0",
+        "#50B080FF"
+      ],
+      "count": 6,
+      "minSize": 30,
+      "maxSize": 60,
+      "speed": 0.5,
+      "opacity": 0.8
+    },
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Ember",
+      "colors": [
+        "#FFFF8A00",
+        "#FFFFC040"
+      ],
+      "count": 24,
+      "minSize": 3,
+      "maxSize": 7,
+      "speed": 1,
+      "opacity": 0.9
+    },
+    {
+      "kind": "Particles",
+      "shape": "Bat",
+      "motion": "Wander",
+      "colors": [
+        "#FF0A0610",
+        "#FF140A1A"
+      ],
+      "count": 12,
+      "minSize": 20,
+      "maxSize": 40,
+      "speed": 1.4,
+      "opacity": 0.95
+    }
+  ]
+}

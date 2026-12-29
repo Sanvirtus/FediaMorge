@@ -1,0 +1,14 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<Window
+  x:Class="FediaMorge.App.Views.Main.MainWindow"
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  Title="Fedia Morge">
+
+  <!-- The shell is created in code so it can be rebuilt instantly when the UI language changes. -->
+  <Grid x:Name="RootHost" />
+</Window>

@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Dependency-free test runner. Run it with: dotnet run (project tests/FediaMorge.SelfTest). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- On macOS and Linux only the shared libraries are tested; -p:SharedOnly=true does the same on Windows. -->
+    <SharedOnly Condition="'$(SharedOnly)' == '' And !$([MSBuild]::IsOSPlatform('Windows'))">true</SharedOnly>
+    <TargetFramework>net11.0-windows10.0.26100.0</TargetFramework>
+    <TargetFramework Condition="'$(SharedOnly)' == 'true'">net11.0</TargetFramework>
+    <SupportedOSPlatformVersion Condition="'$(SharedOnly)' != 'true'">10.0.19041.0</SupportedOSPlatformVersion>
+    <RootNamespace>FediaMorge.SelfTest</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\FediaMorge.Common\FediaMorge.Common.csproj"/>
+    <ProjectReference Include="..\..\src\FediaMorge.Compression\FediaMorge.Compression.csproj"/>
+    <ProjectReference Include="..\..\src\FediaMorge.Audio\FediaMorge.Audio.csproj"/>
+    <ProjectReference Include="..\..\src\FediaMorge.Media\FediaMorge.Media.csproj"/>
+    <ProjectReference Include="..\..\src\FediaMorge.FFmpeg\FediaMorge.FFmpeg.csproj"/>
+    <ProjectReference Include="..\..\src\FediaMorge.Archives\FediaMorge.Archives.csproj"/>
+    <ProjectReference Include="..\..\src\FediaMorge.Subtitles\FediaMorge.Subtitles.csproj"/>
+    <ProjectReference Include="..\..\src\FediaMorge.Translation\FediaMorge.Translation.csproj"/>
+    <ProjectReference Include="..\..\src\FediaMorge.Music\FediaMorge.Music.csproj"/>
+    <ProjectReference Include="..\..\src\FediaMorge.Skins\FediaMorge.Skins.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Common.Enums"/>
+    <Using Include="FediaMorge.Common.Models"/>
+    <Using Include="FediaMorge.Compression.Enums"/>
+    <Using Include="FediaMorge.Compression.Models"/>
+    <Using Include="FediaMorge.Archives.Models"/>
+    <Using Include="FediaMorge.Media.Models"/>
+    <Using Include="FediaMorge.Subtitles.Enums"/>
+    <Using Include="FediaMorge.Subtitles.Models"/>
+    <Using Include="FediaMorge.Translation.Models"/>
+    <Using Include="FediaMorge.Music.Enums"/>
+    <Using Include="FediaMorge.Music.Models"/>
+    <Using Include="FediaMorge.Skins.Enums"/>
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(SharedOnly)' != 'true'">
+    <ProjectReference Include="..\..\src\FediaMorge.Imaging\FediaMorge.Imaging.csproj"/>
+    <ProjectReference Include="..\..\src\FediaMorge.Shell\FediaMorge.Shell.csproj"/>
+    <Using Include="FediaMorge.Imaging.Models"/>
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(SharedOnly)' == 'true'">
+    <Compile Remove="WindowsOnly\**"/>
+  </ItemGroup>
+
+</Project>

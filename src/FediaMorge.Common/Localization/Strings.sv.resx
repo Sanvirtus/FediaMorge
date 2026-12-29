@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'sv'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Lägg till filer…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Lägg till mapp…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Avbrutet.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Det går inte att öppna arkivet ”{0}”: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Komprimera</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Komprimera</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Klart: {0}, {1}, på {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Släpp filer och mappar här</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Mappen är tom</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Behåll båda (nya filer får ett nummer)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>Det finns redan filer med samma namn i mappen: {0}. Vad ska hända med dem?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Ersätt de befintliga filerna</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Hoppa över och behåll de befintliga filerna</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Vissa filer finns redan</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Packa upp här</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Packa upp allt i en ny mapp bredvid arkivet</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Packa upp markerade…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Packa upp till…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Uppackat till {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Packar upp… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} filer</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Komprimering</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Snabbast</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Maximal</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Lagra (ingen komprimering)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Starkare komprimering ger mindre arkiv men tar längre tid</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Ändrad</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Namn</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>Öppnar {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Spara som</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Packad</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Packar… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Ta bort från listan</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Visa i mapp</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Öppna mapp</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Storlek</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Filer och mappar</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Upp</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Bläddra…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Avbryt</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Ljudspår</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Konverteringen avbröts.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Klart: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Konverteringen misslyckades: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Använd maskinvaruacceleration (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Källfil</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Behåll alla</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Behåll markerade</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Visa i mapp</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Utdatafil</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Automatiskt: namn_converted.ext bredvid originalet</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Pausa</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Kopiera kompatibla strömmar utan omkodning (snabbt)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>När målformatet stöder den befintliga kodeken kopieras strömmen oförändrad i stället för att kodas om.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Läser spår…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Kvalitet</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Ta bort alla</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Fortsätt</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Konverterar…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Konvertera</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Undertextspår</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 och WMV kan inte lagra textundertexter, så undertexter som behålls (och översätts) sparas som .srt-filer bredvid den konverterade videon.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Konvertera till</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Konvertera media</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Översätt från</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Översätt undertexter offline</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Översätt till</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV kodas bara på processorn och kan ta lång tid för stora videor. MP4 (H.264) använder grafikkortet och är oftast många gånger snabbare.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Ett oväntat fel inträffade och Fedia Morge måste avslutas. Detaljerna sparades i den här filen: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Ett oväntat fel inträffade. Du kan fortsätta arbeta, men starta om Fedia Morge om något beter sig konstigt. Detaljerna sparades i loggen.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Öppna loggmappen</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Loggen stannar på din dator. Den kan innehålla filnamn, så titta igenom den innan du skickar den till någon.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Något gick fel</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Detta kräver gratisprogrammet ffmpeg. Installera det med "{0}" och försök igen.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip-undertexter</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Lägg till i mixen</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Töm mixen</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Välj en genre så komponerar, spelar och mixar Fedia Morge en egen låt direkt: inga samplingar, inget internet, aldrig samma två gånger. ”Nästa” skriver en ny låt i samma genre. Markera flera genrer och tryck på ”Spela mix” för att hoppa slumpvis mellan dem.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Ny låt</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Spela mix ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Spara låt</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Sparat: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Sparar… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Markera alla</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Överraska mig</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Akustiskt</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Band</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Lugnt</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Filmmusik</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Elektroniskt</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hiphop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Världen</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balkan</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Barock</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Keltiskt</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Klassiskt</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Mörk thriller</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Östasiatiskt</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Folkmusik</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Heroiskt</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Indiskt</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Marsch</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Medeltida</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Meditation</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Mellanöstern</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Pianonocturne</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polka</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steelband</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Verklig storlek (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Anpassa till fönstret</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Zooma in</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Zooma ut</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Tillbaka till arkivet</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Komprimera</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Packa filer och mappar i ett arkiv</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Konvertera</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Konvertera den öppna filen till ett annat format (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Släpp en bild eller video här</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Stöder PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM med flera</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Musik och radio</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Musikspelare, spellistor och internetradio</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Öppna</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Öppna en bild eller video (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Inställningar</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Språk, tema, Utforskarmeny och översättningsmodeller</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>”{0}” är inte en bild- eller videofil som stöds.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Lägg till filer</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Lägg till mapp</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Lägg till station</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Lägg till ström-URL</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Balans</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Balans mellan vänster och höger högtalare (dubbelklicka för att centrera)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Töm spellistan</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Min musik</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Ta bort spellistan</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>Ta bort spellistan ”{0}”? Själva musikfilerna tas inte bort.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Redigera station</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Släpp musikfiler eller mappar här, eller använd ”Lägg till filer”.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Exportera</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Öppna den fullständiga spelaren</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Generator</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Importera</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Minispelare</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Byt till en liten spelare som ligger kvar ovanpå andra fönster</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Ny spellista</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Nästa</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>I sändning</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>Det går inte att spela ”{0}”: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Spellista</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Spellistans namn</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} spår · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Spellista</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Föregående</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Dubbelklicka på en station för att lyssna. Strömlänkar (.pls, .m3u) och direkta Icecast/Shoutcast-strömmar fungerar.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Radio</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Ta bort markerade</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Ta bort station</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Ta bort stationen ”{0}”?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Byt namn på spellistan</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Upprepa alla</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Upprepning av</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Upprepa det här spåret</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Sök i spellistan</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Blanda</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Beskrivning</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Stationens namn</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Strömadress (http:// eller https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Titel (valfritt)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Ljud</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 sekunder bakåt (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Avsluta helskärm (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 sekunder framåt (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Helskärm (F11, Retur eller mittenklick)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Läser in undertexter…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Ingen offlinemodell för {0} → {1}. Hämta en i Inställningar → Offlineöversättning.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Ljud av</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Videon har inga läsbara textundertexter att översätta.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Spela / pausa (Blanksteg)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Spara översatta undertexter som .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Position</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Hastighet</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Undertexter</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Av</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Spår {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Översätt från</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Översätt undertexter till</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Översätter undertexterna på din dator medan du tittar. Inget skickas till internet.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Av</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Översätter undertexter… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Undertexterna är översatta.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Sparat: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Volym</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} har gått · cirka {2} kvar</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} har gått · beräknar återstående tid…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>Pausad vid {0} · {1} har gått</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Avbryt alla</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Avbrutet</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Stäng fönstret när allt är klart</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Fortsätt konvertera</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Filer konverteras fortfarande: {0}. Vill du stoppa och stänga fönstret?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Stoppa och stäng</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Stoppa konverteringen?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Sparad som {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Misslyckades: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Alla konverteringar är klara</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} konverterade, {1} misslyckades</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Konverterar {0} av {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Öppna fil</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Konverterar</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Väntar…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Om</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge är fri programvara med öppen källkod under MIT-licensen: du får använda, studera, ändra och dela den, så länge du behåller upphovsmannens namn och licenstexten. Den levereras utan någon garanti. Den använder bara .NET och inbyggda Windows-komponenter; offlineöversättningen använder OPUS-MT-modeller från Helsingfors universitet (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Upphovsman: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Standardval för konvertering</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Språk för undertexter utan språktagg</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Hämta</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Hämta alla språk</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Avbrutet efter {0} modeller.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Klart: {0} modeller hämtade; {1} språkpar erbjuds inte av OPUS-MT.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Alla språkmodeller är redan installerade.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Hämta {0} språkmodeller, totalt cirka {1} GB? Det kan ta lång tid; du kan avbryta när som helst och behålla det som redan hämtats.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Modeller mellan engelska och varje språk, åt båda håll: undertexter kan då översättas offline mellan två valfria språk</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Hämtningen avbröts.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Modellen {0} → {1} är installerad.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Hämta en modell</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Hämtar modellen {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Hämtar modell {0} av {1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Allmänt</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Installerade modeller</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Språk</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>Licensen MIT</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Tredjepartslicenser</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Minimera till meddelandefältet</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>När fönstret minimeras göms det bredvid klockan; musiken fortsätter spela och ikonens meny har Spela/Pausa, Nästa och Föregående.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Modellmapp</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Inga översättningsmodeller är installerade ännu.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Öppna mapp</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Samtidiga konverteringar i bakgrunden</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>”Öppna i Fedia Morge” och ”Packa upp här” på arkiv</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Arkiv</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Ljudformat i menyn</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>”Lägg till i arkiv” på alla filer och mappar</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Bildformat i menyn</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Utforskarens snabbmeny</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Lägger till ”Konvertera till” i högerklicksmenyn för bilder, videor och musik, ”Öppna i Fedia Morge” och ”Packa upp här” för arkiv och ”Lägg till i arkiv” för alla filer och mappar. Konverteringar körs i bakgrunden och den nya filen sparas bredvid originalet. I Windows 11 finns kommandona under ”Visa fler alternativ”.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Visa ”Konvertera till” i högerklicksmenyn</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Videoformat i menyn</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Källkod på GitHub</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Inställningar</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Offlineöversättning</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge översätter undertexter med en egen neural översättningsmotor som körs helt på din dator. Varje språkpar behöver en modell (cirka 300–950 MB) som hämtas en gång från Hugging Face. Par utan direkt modell översätts via engelska.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Lägg till i arkiv (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Konvertera till</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Packa upp här (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Öppna i Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>inbyggt</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>av {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Skapa ett eget</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Kopierar det aktiva utseendet till ett nytt som du kan redigera</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Ta bort utseende</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>Ta bort utseendet ”{0}”? Dess mapp tas bort.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Ett utseende ändrar hela Fedia Morge: färger, bakgrund, former, teckensnitt och var kontrollerna sitter. Klicka på ett utseende för att byta. Dina egna finns i utseendemappen, en mapp var med en skin.json; ändringar syns direkt.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Så gör du ett utseende</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Installera utseende…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Namn på ditt utseende</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Öppna utseendemappen</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Utseenden</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Mörkt</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Ljust</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Använd Windows-inställningen</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Använd systeminställningen</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} filer konverterade</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Konverteringen är klar</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Visa i mapp</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Avsluta</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Öppna Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Pausa</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Spela</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Stäng</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Minimera</value>
+  </data>
+</root>

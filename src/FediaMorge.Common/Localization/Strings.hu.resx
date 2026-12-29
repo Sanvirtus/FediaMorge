@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'hu'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Fájlok hozzáadása…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Mappa hozzáadása…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Megszakítva.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Nem nyitható meg a(z) „{0}” archívum: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Tömörítés</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Tömörítés</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Kész: {0}, {1}, idő: {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Húzzon ide fájlokat és mappákat</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Ez a mappa üres</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Mindkettő megtartása (az új fájlok számot kapnak)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>A mappában már vannak azonos nevű fájlok: {0}. Mi történjen velük?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>A meglévő fájlok cseréje</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Kihagyás, a meglévő fájlok megtartása</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Néhány fájl már létezik</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Kibontás ide</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Minden kibontása egy új mappába az archívum mellé</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Kijelöltek kibontása…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Kibontás ide…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Kibontva ide: {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Kibontás… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} fájl</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Formátum</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Tömörítés</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Leggyorsabb</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Maximális</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Normál</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Tárolás (tömörítés nélkül)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Az erősebb tömörítés kisebb archívumot ad, de tovább tart</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Módosítva</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Név</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>{0} megnyitása…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Mentés másként</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Tömörítve</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Tömörítés… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Eltávolítás a listáról</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Megjelenítés mappában</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Mappa megnyitása</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Méret</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Fájlok és mappák</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Fel</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Tallózás…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Mégse</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Hangsávok</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Az átalakítás megszakítva.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Kész: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Az átalakítás nem sikerült: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Hardveres gyorsítás használata (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Forrásfájl</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Összes megtartása</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Kijelöltek megtartása</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Megjelenítés mappában</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Kimeneti fájl</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Automatikus: név_converted.ext az eredeti mellett</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Szünet</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Kompatibilis adatfolyamok másolása újrakódolás nélkül (gyors)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Ha a cél tároló támogatja a meglévő kodeket, az adatfolyam változatlanul másolódik újrakódolás helyett.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Sávok beolvasása…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Minőség</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Összes eltávolítása</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Folytatás</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Átalakítás…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Konvertálás</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Feliratsávok</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>Az MP4 és a WMV nem tárolhat szöveges feliratot, ezért a megtartott (és lefordított) feliratok .srt fájlként az átalakított videó mellé kerülnek.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Konvertálás erre</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Média átalakítása</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Fordítás erről</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Feliratok fordítása offline</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Fordítás erre</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>A WMV-t csak a processzor kódolja, ami nagy videóknál sokáig tarthat. Az MP4 (H.264) a videokártyát használja, és általában sokszor gyorsabb.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Váratlan hiba történt, és a Fedia Morge bezárul. A részletek ebbe a fájlba kerültek: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Váratlan hiba történt. Folytathatja a munkát, de ha valami furcsán viselkedik, indítsa újra a Fedia Morge programot. A részletek a naplóba kerültek.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Naplómappa megnyitása</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>A napló a számítógépén marad. Fájlneveket tartalmazhat, ezért nézze át, mielőtt elküldi valakinek.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Hiba történt</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Ehhez az ingyenes ffmpeg program szükséges. Telepítse a következővel: „{0}”, majd próbálja újra.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip felirat</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Hozzáadás a mixhez</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Mix ürítése</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Válasszon műfajt, és a Fedia Morge azonnal eredeti dalt szerez, játszik le és kever: minták és internet nélkül, sosem kétszer ugyanazt. A „Következő” új dalt ír ugyanabban a műfajban. Jelöljön be több műfajt, és nyomja meg a „Mix lejátszása” gombot, hogy véletlenszerűen váltson köztük.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Új dal</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Mix lejátszása ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Dal mentése</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Mentve: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Mentés… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Összes kijelölése</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Lepj meg</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Akusztikus</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Zenekarok</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Nyugodt</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Filmzene</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Elektronikus</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hiphop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Világ</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balkáni</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Barokk</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Kelta</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Klasszikus</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Sötét thriller</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Kelet-ázsiai</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Folk</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Hősies</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Indiai</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Induló</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Középkori</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Meditáció</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Közel-keleti</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Zongoranoktürn</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polka</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steel band</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Tényleges méret (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Igazítás az ablakhoz</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Nagyítás</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Kicsinyítés</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Vissza az archívumhoz</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Tömörítés</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Fájlok és mappák csomagolása archívumba</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Konvertálás</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>A megnyitott fájl átalakítása más formátumba (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Húzzon ide egy képet vagy videót</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Támogatott: PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM és mások</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Zene és rádió</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Zenelejátszó, lejátszási listák és internetes rádió</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Megnyitás</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Kép vagy videó megnyitása (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Nyelv, téma, Fájlkezelő menü és fordítási modellek</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>A(z) „{0}” nem támogatott kép- vagy videofájl.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Fájlok hozzáadása</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Mappa hozzáadása</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Állomás hozzáadása</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Adatfolyam URL-címének hozzáadása</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Balansz</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>A bal és a jobb hangszóró egyensúlya (dupla kattintásra középre áll)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Lejátszási lista ürítése</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Saját zene</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Lejátszási lista törlése</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>Törli a(z) „{0}” lejátszási listát? Maguk a zenefájlok nem törlődnek.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Állomás szerkesztése</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Húzzon ide zenefájlokat vagy mappákat, vagy használja a „Fájlok hozzáadása” gombot.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Exportálás</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>A teljes lejátszó megnyitása</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Generátor</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Importálás</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Minilejátszó</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Váltás kis lejátszóra, amely a többi ablak fölött marad</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Új lejátszási lista</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Következő</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>Adásban</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>A(z) „{0}” nem játszható le: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Lejátszási lista</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Lejátszási lista neve</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} szám · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Lejátszási lista</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Előző</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Kattintson duplán egy állomásra a hallgatáshoz. A hivatkozások (.pls, .m3u) és a közvetlen Icecast/Shoutcast adatfolyamok is működnek.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Rádió</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Kijelöltek eltávolítása</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Állomás eltávolítása</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Eltávolítja a(z) „{0}” állomást?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Lejátszási lista átnevezése</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Összes ismétlése</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Ismétlés kikapcsolva</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>A szám ismétlése</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Keresés a lejátszási listában</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Véletlenszerű</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Leírás</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Műfaj</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Állomás neve</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Adatfolyam címe (http:// vagy https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Cím (nem kötelező)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Hang</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 másodperc vissza (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Kilépés a teljes képernyőből (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 másodperc előre (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Teljes képernyő (F11, Enter vagy középső kattintás)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Feliratok betöltése…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Nincs offline modell ehhez: {0} → {1}. Töltsön le egyet itt: Beállítások → Offline fordítás.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Némítás</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>A videóban nincs lefordítható szöveges felirat.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Lejátszás / szünet (Szóköz)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Lefordított felirat mentése .srt fájlként</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Pozíció</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Sebesség</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Feliratok</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Ki</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>{0}. sáv</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Fordítás erről</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Feliratok fordítása erre</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Megtekintés közben a számítógépén fordítja le a feliratokat. Semmi sem kerül az internetre.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Ki</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Feliratok fordítása… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>A feliratok lefordítva.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Mentve: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Hangerő</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · eltelt: {1} · hátravan kb. {2}</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · eltelt: {1} · hátralévő idő becslése…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>Szüneteltetve: {0} · eltelt: {1}</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Összes megszakítása</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Megszakítva</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Az ablak bezárása, ha minden elkészült</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Átalakítás folytatása</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Még folyamatban lévő fájlok: {0}. Leállítja őket, és bezárja az ablakot?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Leállítás és bezárás</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Leállítja az átalakítást?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Mentve: {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Sikertelen: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Minden átalakítás befejeződött</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} átalakítva, {1} sikertelen</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Átalakítás: {0} / {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Fájl megnyitása</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Átalakítás</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Várakozás…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Névjegy</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>A Fedia Morge szabad, nyílt forráskódú szoftver az MIT licenc alatt: használhatja, tanulmányozhatja, módosíthatja és megoszthatja, amíg megőrzi a szerző nevét és a licenc szövegét. Semmilyen garancia nem jár hozzá. Csak a .NET-et és a Windows beépített összetevőit használja; az offline fordítás a Helsinki Egyetem OPUS-MT modelljeit használja (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Szerző: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Az átalakítás alapértékei</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>A nyelvjelölés nélküli feliratok nyelve</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Letöltés</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Összes nyelv letöltése</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Megszakítva {0} modell után.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Kész: {0} modell letöltve; {1} nyelvpárt az OPUS-MT nem kínál.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Már minden nyelvi modell telepítve van.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Letölt {0} nyelvi modellt, összesen kb. {1} GB-ot? Ez sokáig tarthat; bármikor megszakíthatja, és a már letöltött modellek megmaradnak.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Modellek az angol és minden nyelv között, mindkét irányban: így a feliratok bármely két nyelv között offline fordíthatók</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>A letöltés megszakítva.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>A(z) {0} → {1} modell telepítve.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Modell letöltése</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Modell letöltése: {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Modell letöltése ({0} / {1}): {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Általános</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Telepített modellek</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Nyelv</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>MIT licenc</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Harmadik felek licencei</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Kis méretre állítás az értesítési területre</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Kis méretben az ablak az óra mellé rejtőzik; a zene tovább szól, és az ikon menüjében Lejátszás/Szünet, Következő és Előző található.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Modellek mappája</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Még nincs telepítve fordítási modell.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Mappa megnyitása</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Egyidejű háttér-átalakítások</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>„Megnyitás a Fedia Morge programban” és „Kibontás ide” az archívumoknál</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Archívumok</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Hangformátumok a menüben</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>„Hozzáadás archívumhoz” minden fájlnál és mappánál</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Képformátumok a menüben</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>A Fájlkezelő helyi menüje</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>A „Konvertálás erre” parancsot a képek, videók és zenék jobb gombos menüjéhez, a „Megnyitás a Fedia Morge programban” és „Kibontás ide” parancsot az archívumokhoz, a „Hozzáadás archívumhoz” parancsot pedig minden fájlhoz és mappához hozzáadja. Az átalakítás a háttérben fut, az új fájl az eredeti mellé kerül. Windows 11-ben a parancsok a „További beállítások megjelenítése” alatt vannak.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>„Konvertálás erre” megjelenítése a jobb gombos menüben</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Videoformátumok a menüben</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Forráskód a GitHubon</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Téma</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Beállítások</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Offline fordítás</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>A Fedia Morge saját neurális fordítómotorral fordítja a feliratokat, amely teljes egészében a számítógépén fut. Minden nyelvpárhoz egy modell kell (kb. 300–950 MB), amelyet egyszer tölt le a Hugging Face-ről. A közvetlen modell nélküli párokat angolon keresztül fordítja.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Hozzáadás archívumhoz (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Konvertálás erre</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Kibontás ide (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Megnyitás a Fedia Morge programban</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>beépített</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>készítette: {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Saját készítése</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Az aktív felületet új, szerkeszthető felületbe másolja</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Felület törlése</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>Törli a(z) „{0}” felületet? A mappája is törlődik.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>A felület a Fedia Morge teljes megjelenését megváltoztatja: a színeket, a hátteret, a formákat, a betűtípusokat és a vezérlők helyét. Kattintson egy felületre a váltáshoz. A saját felületek a felületek mappájában vannak, mindegyik külön mappában egy skin.json fájllal; a módosítások azonnal látszanak.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Hogyan készíthető felület</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Felület telepítése…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>A felület neve</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Felületek mappájának megnyitása</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Felületek</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Sötét</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Világos</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Windows-beállítás használata</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Rendszerbeállítás használata</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} fájl átalakítva</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>A konvertálás befejeződött</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Megjelenítés mappában</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Kilépés</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>A Fedia Morge megnyitása</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Szünet</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Lejátszás</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Bezárás</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Kis méret</value>
+  </data>
+</root>

@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'ta'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>கோப்புகளைச் சேர்…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>கோப்புறையைச் சேர்…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>ரத்து செய்யப்பட்டது.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>“{0}” காப்பகத்தைத் திறக்க முடியவில்லை: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>சுருக்கு</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>சுருக்கு</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>முடிந்தது: {0}, {1}, {2} நேரத்தில்</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>கோப்புகளையும் கோப்புறைகளையும் இங்கே விடவும்</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>இந்தக் கோப்புறை காலியாக உள்ளது</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>இரண்டையும் வைத்திரு (புதிய கோப்புகளுக்கு எண் சேர்க்கப்படும்)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>இதே பெயருள்ள கோப்புகள் இந்தக் கோப்புறையில் ஏற்கெனவே உள்ளன: {0}. அவற்றை என்ன செய்வது?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>இருக்கும் கோப்புகளை மாற்று</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>தவிர்த்து, இருக்கும் கோப்புகளை வைத்திரு</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>சில கோப்புகள் ஏற்கெனவே உள்ளன</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>இங்கே பிரித்தெடு</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>அனைத்தையும் காப்பகத்தின் அருகே புதிய கோப்புறையில் பிரித்தெடு</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>தேர்ந்தெடுத்தவற்றைப் பிரித்தெடு…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>பிரித்தெடுக்கும் இடம்…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>{0} இல் பிரித்தெடுக்கப்பட்டது</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>பிரித்தெடுக்கிறது… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} கோப்புகள்</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>வடிவம்</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>சுருக்கம்</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>மிக வேகமானது</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>அதிகபட்சம்</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>இயல்பானது</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>சேமிப்பு மட்டும் (சுருக்கம் இல்லை)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>அதிக சுருக்கம் சிறிய காப்பகத்தை உருவாக்கும், ஆனால் அதிக நேரம் எடுக்கும்</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>அல்ட்ரா</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>மாற்றப்பட்டது</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>பெயர்</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>{0} திறக்கப்படுகிறது…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>இவ்வாறு சேமி</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>சுருக்கப்பட்டது</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>சுருக்குகிறது… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>பட்டியலிலிருந்து நீக்கு</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>கோப்புறையில் காட்டு</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>கோப்புறையைத் திற</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>அளவு</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>கோப்புகளும் கோப்புறைகளும்</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>மேலே</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>உலாவு…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>ரத்துசெய்</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>ஆடியோ தடங்கள்</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>மாற்றம் ரத்து செய்யப்பட்டது.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>முடிந்தது: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>மாற்றம் தோல்வி: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>வன்பொருள் முடுக்கத்தைப் பயன்படுத்து (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>மூலக் கோப்பு</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>அனைத்தையும் வைத்திரு</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>தேர்ந்தெடுத்தவற்றை வைத்திரு</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>கோப்புறையில் காட்டு</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>வெளியீட்டுக் கோப்பு</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>தானியங்கி: மூலக் கோப்பின் அருகே பெயர்_converted.ext</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>இடைநிறுத்து</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>இணக்கமான ஸ்ட்ரீம்களை மீண்டும் குறியாக்காமல் நகலெடு (வேகமானது)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>இலக்கு வடிவம் தற்போதைய கோடெக்கை ஏற்றால், ஸ்ட்ரீம் மீண்டும் குறியாக்கப்படாமல் அப்படியே நகலெடுக்கப்படும்.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>தடங்களைப் படிக்கிறது…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>தரம்</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>அனைத்தையும் நீக்கு</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>தொடர்</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>மாற்றுகிறது…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>மாற்று</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>வசனத் தடங்கள்</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 மற்றும் WMV உரை வசனங்களைச் சேமிக்க முடியாது, எனவே வைத்திருக்கும் (மற்றும் மொழிபெயர்த்த) வசனங்கள் மாற்றப்பட்ட வீடியோவின் அருகே .srt கோப்புகளாகச் சேமிக்கப்படும்.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>இதற்கு மாற்று</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>மீடியாவை மாற்று</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>மூல மொழி</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>வசனங்களை ஆஃப்லைனில் மொழிபெயர்</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>இலக்கு மொழி</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV ஆனது CPU மூலம் மட்டுமே குறியாக்கப்படுகிறது; பெரிய வீடியோக்களுக்கு நீண்ட நேரம் ஆகலாம். MP4 (H.264) கிராபிக்ஸ் கார்டைப் பயன்படுத்துகிறது, பொதுவாகப் பல மடங்கு வேகமானது.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>எதிர்பாராத பிழை ஏற்பட்டது, Fedia Morge மூடப்பட வேண்டும். விவரங்கள் இந்தக் கோப்பில் சேமிக்கப்பட்டன: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>எதிர்பாராத பிழை ஏற்பட்டது. நீங்கள் தொடரலாம், ஆனால் ஏதேனும் விசித்திரமாக இருந்தால் Fedia Morge ஐ மீண்டும் தொடங்கவும். விவரங்கள் பதிவில் சேமிக்கப்பட்டன.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>பதிவுக் கோப்புறையைத் திற</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>பதிவு உங்கள் கணினியில் மட்டுமே இருக்கும். அதில் கோப்புப் பெயர்கள் இருக்கலாம், எனவே யாருக்கும் அனுப்பும் முன் சரிபார்க்கவும்.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>ஏதோ தவறு நடந்தது</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>இதற்கு இலவச ffmpeg நிரல் தேவை. அதை "{0}" மூலம் நிறுவி மீண்டும் முயலவும்.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip வசனங்கள்</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>மிக்ஸில் சேர்</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>மிக்ஸை அழி</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>ஒரு வகையைத் தேர்ந்தெடுங்கள்; Fedia Morge உடனே ஒரு புதிய பாடலை இயற்றி, வாசித்து, மிக்ஸ் செய்யும்: மாதிரிகள் இல்லை, இணையம் இல்லை, ஒருபோதும் ஒரே மாதிரி இல்லை. “அடுத்து” அதே வகையில் புதிய பாடலை உருவாக்கும். பல வகைகளைத் தேர்வு செய்து “மிக்ஸை இயக்கு” ஐ அழுத்தினால் அவற்றுக்கிடையே சீரற்ற முறையில் மாறும்.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>புதிய பாடல்</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>மிக்ஸை இயக்கு ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>பாடலைச் சேமி</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>சேமிக்கப்பட்டது: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>சேமிக்கிறது… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>அனைத்தையும் தேர்ந்தெடு</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>ஆச்சரியப்படுத்து</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>அக்கூஸ்டிக்</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>இசைக்குழுக்கள்</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>அமைதியானது</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>திரை இசை</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>மின்னணு</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>ஹிப்-ஹாப்</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>உலக இசை</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>பால்கன்</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>பரோக்</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>கெல்டிக்</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>மேற்கத்திய செவ்வியல்</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>இருண்ட த்ரில்லர்</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>கிழக்கு ஆசிய</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>நாட்டுப்புறம்</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>வீரமிகு</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>இந்திய</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>அணிவகுப்பு</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>இடைக்காலம்</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>தியானம்</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>மத்திய கிழக்கு</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>பியானோ நாக்டர்ன்</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>போல்கா</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>ஸ்டீல் பேண்ட்</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>உண்மையான அளவு (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>சாளரத்திற்குப் பொருத்து</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>பெரிதாக்கு</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>சிறிதாக்கு</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>காப்பகத்திற்குத் திரும்பு</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>சுருக்கு</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>கோப்புகளையும் கோப்புறைகளையும் ஒரு காப்பகமாக்கு</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>மாற்று</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>திறந்த கோப்பை வேறு வடிவத்திற்கு மாற்று (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>படம் அல்லது வீடியோவை இங்கே விடவும்</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM மற்றும் பலவற்றை ஆதரிக்கிறது</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>இசை மற்றும் வானொலி</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>இசை இயக்கி, பிளேலிஸ்ட்கள் மற்றும் இணைய வானொலி</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>திற</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>படம் அல்லது வீடியோவைத் திற (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>அமைப்புகள்</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>மொழி, தீம், Explorer மெனு மற்றும் மொழிபெயர்ப்பு மாதிரிகள்</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>“{0}” ஆதரிக்கப்படும் படம் அல்லது வீடியோ கோப்பு அல்ல.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>கோப்புகளைச் சேர்</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>கோப்புறையைச் சேர்</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>நிலையத்தைச் சேர்</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>ஸ்ட்ரீம் URL ஐச் சேர்</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>சமநிலை</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>இடது, வலது ஸ்பீக்கர் சமநிலை (நடுவில் வைக்க இரட்டை கிளிக் செய்யவும்)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>பிளேலிஸ்ட்டைக் காலி செய்</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>என் இசை</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>பிளேலிஸ்ட்டை நீக்கு</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>“{0}” பிளேலிஸ்ட்டை நீக்கவா? இசைக் கோப்புகள் நீக்கப்படாது.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>நிலையத்தைத் திருத்து</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>இசைக் கோப்புகளை அல்லது கோப்புறைகளை இங்கே விடவும், அல்லது “கோப்புகளைச் சேர்” ஐப் பயன்படுத்தவும்.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>ஏற்றுமதி</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>முழு இயக்கியைத் திற</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>உருவாக்கி</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>இறக்குமதி</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>சிறு இயக்கி</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>மற்ற சாளரங்களுக்கு மேலே இருக்கும் சிறிய இயக்கிக்கு மாறு</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>புதிய பிளேலிஸ்ட்</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>அடுத்து</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>ஒலிபரப்பில்</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>“{0}” ஐ இயக்க முடியவில்லை: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>பிளேலிஸ்ட்</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>பிளேலிஸ்ட் பெயர்</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} பாடல்கள் · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>பிளேலிஸ்ட்</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>முந்தையது</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>கேட்க ஒரு நிலையத்தை இரட்டை கிளிக் செய்யவும். ஸ்ட்ரீம் இணைப்புகளும் (.pls, .m3u) நேரடி Icecast/Shoutcast ஸ்ட்ரீம்களும் இயங்கும்.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>வானொலி</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>தேர்ந்தெடுத்தவற்றை நீக்கு</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>நிலையத்தை நீக்கு</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>“{0}” நிலையத்தை நீக்கவா?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>பிளேலிஸ்ட்டின் பெயரை மாற்று</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>அனைத்தையும் மீண்டும் இயக்கு</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>மீண்டும் இயக்காதே</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>இந்தப் பாடலை மீண்டும் இயக்கு</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>பிளேலிஸ்ட்டில் தேடு</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>கலைத்து இயக்கு</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>விளக்கம்</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>வகை</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>நிலையத்தின் பெயர்</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>ஸ்ட்ரீம் முகவரி (http:// அல்லது https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>தலைப்பு (விருப்பத்திற்குரியது)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>ஆடியோ</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 விநாடிகள் பின்னே (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>முழுத் திரையிலிருந்து வெளியேறு (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 விநாடிகள் முன்னே (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>முழுத் திரை (F11, Enter அல்லது நடு கிளிக்)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>வசனங்கள் ஏற்றப்படுகின்றன…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>{0} → {1} க்கு ஆஃப்லைன் மாதிரி இல்லை. அமைப்புகள் → ஆஃப்லைன் மொழிபெயர்ப்பு இல் பதிவிறக்கவும்.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>ஒலியடக்கு</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>இந்த வீடியோவில் மொழிபெயர்க்கக்கூடிய உரை வசனங்கள் இல்லை.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>இயக்கு / இடைநிறுத்து (Space)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>மொழிபெயர்த்த வசனங்களை .srt ஆகச் சேமி</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>நிலை</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>வேகம்</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>வசனங்கள்</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>முடக்கு</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>தடம் {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>மூல மொழி</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>வசனங்களை மொழிபெயர்</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>நீங்கள் பார்க்கும்போதே வசனங்களை உங்கள் கணினியில் மொழிபெயர்க்கும். இணையத்திற்கு எதுவும் அனுப்பப்படாது.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>முடக்கு</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>வசனங்கள் மொழிபெயர்க்கப்படுகின்றன… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>வசனங்கள் மொழிபெயர்க்கப்பட்டன.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>சேமிக்கப்பட்டது: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>ஒலி அளவு</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} கடந்தது · சுமார் {2} மீதம்</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} கடந்தது · மீதமுள்ள நேரம் கணக்கிடப்படுகிறது…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>{0} இல் இடைநிறுத்தப்பட்டது · {1} கடந்தது</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>அனைத்தையும் ரத்து செய்</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>ரத்து செய்யப்பட்டது</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>எல்லாம் முடிந்ததும் இந்தச் சாளரத்தை மூடு</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>மாற்றத்தைத் தொடர்</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>கோப்புகள் இன்னும் மாற்றப்படுகின்றன: {0}. அவற்றை நிறுத்திச் சாளரத்தை மூடவா?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>நிறுத்தி மூடு</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>மாற்றத்தை நிறுத்தவா?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>{0} ஆகச் சேமிக்கப்பட்டது · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>தோல்வி: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>அனைத்து மாற்றங்களும் முடிந்தன</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} மாற்றப்பட்டன, {1} தோல்வி</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>{1} இல் {0} மாற்றப்படுகிறது</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>கோப்பைத் திற</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — மாற்றுகிறது</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>காத்திருக்கிறது…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>அறிமுகம்</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge என்பது MIT உரிமத்தின் கீழ் வரும் இலவச, திறந்த மூல மென்பொருள்: ஆசிரியரின் பெயரையும் உரிமத்தின் உரையையும் வைத்திருந்தால் இதைப் பயன்படுத்தலாம், ஆராயலாம், மாற்றலாம், பகிரலாம். எந்த உத்தரவாதமும் இல்லை. இது .NET மற்றும் Windows இன் உள்ளமைந்த கூறுகளை மட்டுமே பயன்படுத்துகிறது; ஆஃப்லைன் மொழிபெயர்ப்பு ஹெல்சின்கி பல்கலைக்கழகத்தின் OPUS-MT மாதிரிகளை (CC BY 4.0) பயன்படுத்துகிறது.</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>ஆசிரியர்: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>மாற்றத்தின் இயல்புநிலைகள்</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>மொழிக் குறி இல்லாத வசனங்களின் மொழி</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>பதிவிறக்கு</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>அனைத்து மொழிகளையும் பதிவிறக்கு</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>{0} மாதிரிகளுக்குப் பிறகு ரத்து செய்யப்பட்டது.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>முடிந்தது: {0} மாதிரிகள் பதிவிறக்கப்பட்டன; {1} மொழி ஜோடிகள் OPUS-MT இல் இல்லை.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>அனைத்து மொழி மாதிரிகளும் ஏற்கெனவே நிறுவப்பட்டுள்ளன.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>{0} மொழி மாதிரிகளை, மொத்தம் சுமார் {1} GB, பதிவிறக்கவா? இதற்கு நீண்ட நேரம் ஆகலாம்; எப்போது வேண்டுமானாலும் ரத்து செய்யலாம், பதிவிறக்கியவை அப்படியே இருக்கும்.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>ஆங்கிலத்திற்கும் ஒவ்வொரு மொழிக்கும் இடையே இரு திசை மாதிரிகள்: பின்னர் எந்த இரு மொழிகளுக்கும் இடையே வசனங்களை ஆஃப்லைனில் மொழிபெயர்க்கலாம்</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>பதிவிறக்கம் ரத்து செய்யப்பட்டது.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>மாதிரி {0} → {1} நிறுவப்பட்டது.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>மாதிரியைப் பதிவிறக்கு</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>மாதிரி {0} → {1} பதிவிறக்கப்படுகிறது…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>{1} இல் மாதிரி {0} பதிவிறக்கப்படுகிறது: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>பொது</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>நிறுவப்பட்ட மாதிரிகள்</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>மொழி</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>MIT உரிமம்</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>மூன்றாம் தரப்பு உரிமங்கள்</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>அறிவிப்புப் பகுதிக்குச் சிறிதாக்கு</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>சிறிதாக்கும்போது சாளரம் கடிகாரத்தின் அருகே மறையும்; இசை தொடரும், ஐகானின் மெனுவில் இயக்கு/இடைநிறுத்து, அடுத்து, முந்தையது இருக்கும்.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>மாதிரிகள் கோப்புறை</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>மொழிபெயர்ப்பு மாதிரிகள் இன்னும் நிறுவப்படவில்லை.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>கோப்புறையைத் திற</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>பின்னணியில் ஒரே நேர மாற்றங்கள்</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>காப்பகங்களில் “Fedia Morge இல் திற” மற்றும் “இங்கே பிரித்தெடு”</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>காப்பகங்கள்</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>மெனுவில் ஆடியோ வடிவங்கள்</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>ஒவ்வொரு கோப்பிலும் கோப்புறையிலும் “காப்பகத்தில் சேர்”</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>மெனுவில் பட வடிவங்கள்</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Explorer சூழல் மெனு</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>படங்கள், வீடியோக்கள், இசையின் வலது கிளிக் மெனுவில் “இதற்கு மாற்று”, காப்பகங்களில் “Fedia Morge இல் திற” மற்றும் “இங்கே பிரித்தெடு”, ஒவ்வொரு கோப்பிலும் கோப்புறையிலும் “காப்பகத்தில் சேர்” ஆகியவற்றைச் சேர்க்கும். மாற்றம் பின்னணியில் நடக்கும், புதிய கோப்பு மூலக் கோப்பின் அருகே சேமிக்கப்படும். Windows 11 இல் இவை “Show more options” என்பதன் கீழ் உள்ளன.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>வலது கிளிக் மெனுவில் “இதற்கு மாற்று” ஐக் காட்டு</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>மெனுவில் வீடியோ வடிவங்கள்</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>GitHub இல் மூலக் குறியீடு</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>தீம்</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>அமைப்புகள்</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>ஆஃப்லைன் மொழிபெயர்ப்பு</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge உங்கள் கணினியிலேயே முழுமையாக இயங்கும் தனது சொந்த நியூரல் மொழிபெயர்ப்பு இயந்திரத்தால் வசனங்களை மொழிபெயர்க்கிறது. ஒவ்வொரு மொழி ஜோடிக்கும் ஒரு மாதிரி (சுமார் 300–950 MB) தேவை; அது Hugging Face இலிருந்து ஒருமுறை பதிவிறக்கப்படும். நேரடி மாதிரி இல்லாத ஜோடிகள் ஆங்கிலம் வழியாக மொழிபெயர்க்கப்படும்.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>காப்பகத்தில் சேர் (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>இதற்கு மாற்று</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>இங்கே பிரித்தெடு (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Fedia Morge இல் திற</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>உள்ளமைந்தது</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>உருவாக்கியவர்: {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>எனது சொந்தத்தை உருவாக்கு</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>செயலில் உள்ள தோற்றத்தை நீங்கள் திருத்தக்கூடிய புதிய தோற்றமாக நகலெடுக்கும்</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>தோற்றத்தை நீக்கு</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>“{0}” தோற்றத்தை நீக்கவா? அதன் கோப்புறை அகற்றப்படும்.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>தோற்றம் Fedia Morge இன் முழு வடிவமைப்பையும் மாற்றும்: நிறங்கள், பின்னணி, வடிவங்கள், எழுத்துருக்கள், கட்டுப்பாடுகளின் இடம். மாற, ஒரு தோற்றத்தைக் கிளிக் செய்யவும். உங்கள் தோற்றங்கள் தோற்றக் கோப்புறையில் உள்ளன, ஒவ்வொன்றும் skin.json கொண்ட தனிக் கோப்புறை; திருத்தங்கள் உடனே தெரியும்.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>தோற்றத்தை உருவாக்குவது எப்படி</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>தோற்றத்தை நிறுவு…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>உங்கள் தோற்றத்தின் பெயர்</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>தோற்றக் கோப்புறையைத் திற</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>தோற்றங்கள்</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>இருண்ட</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>வெளிர்</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Windows அமைப்பைப் பயன்படுத்து</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>கணினி அமைப்பைப் பயன்படுத்து</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} கோப்புகள் மாற்றப்பட்டன</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>மாற்றம் முடிந்தது</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>கோப்புறையில் காட்டு</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>வெளியேறு</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Fedia Morge ஐத் திற</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>இடைநிறுத்து</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>இயக்கு</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>மூடு</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>சிறிதாக்கு</value>
+  </data>
+</root>

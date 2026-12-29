@@ -1,0 +1,18 @@
+<Project>
+
+  <!--
+    Shared settings of the libraries with one part for every system and one part for Windows only. On Windows they are
+    built twice, for plain .NET and for Windows; on macOS and Linux only the shared part is built. Each project lists
+    the files that belong to Windows. Still no NuGet packages.
+  -->
+  <Import Project="FediaMorge.Library.props"/>
+
+  <PropertyGroup>
+    <TargetFramework/>
+    <TargetFrameworks>net11.0</TargetFrameworks>
+    <TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('Windows'))">net11.0;net11.0-windows10.0.26100.0</TargetFrameworks>
+    <IsWindowsPart Condition="$(TargetFramework.Contains('-windows'))">true</IsWindowsPart>
+    <SupportedOSPlatformVersion Condition="'$(IsWindowsPart)' == 'true'">10.0.19041.0</SupportedOSPlatformVersion>
+  </PropertyGroup>
+
+</Project>

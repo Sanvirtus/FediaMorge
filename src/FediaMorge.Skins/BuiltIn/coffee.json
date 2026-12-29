@@ -1,0 +1,86 @@
+{
+  "id": "coffee",
+  "name": "Coffee House",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "A cozy café on a rainy evening: espresso browns, warm lamp bokeh and curling steam.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#C89060",
+    "accentText": "#E0AE80",
+    "onAccent": "#1A0E04",
+    "surface": "#B01C120C",
+    "surfaceBorder": "#50C89060",
+    "layer": "#50140C06",
+    "textSecondary": "#B8A08C"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 135,
+    "gradientStops": [
+      "#140C08",
+      "#24160E",
+      "#301C12",
+      "#120A06"
+    ],
+    "glows": [
+      {
+        "color": "#40FFB070",
+        "centerX": 0.15,
+        "centerY": 0.15,
+        "radius": 0.45
+      },
+      {
+        "color": "#30C89060",
+        "centerX": 0.9,
+        "centerY": 0.85,
+        "radius": 0.5
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 14,
+    "controlCornerRadius": 8,
+    "buttonShape": "Round"
+  },
+  "fonts": {
+    "heading": "Georgia"
+  },
+  "layout": {
+    "navigation": "Left",
+    "coverSide": "Right",
+    "transport": "UnderCover",
+    "coverShape": "Circle",
+    "spinCover": true
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Float",
+      "colors": [
+        "#50FFB070",
+        "#40FFD8A0"
+      ],
+      "count": 12,
+      "minSize": 30,
+      "maxSize": 80,
+      "speed": 0.6,
+      "opacity": 0.7
+    },
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Ember",
+      "colors": [
+        "#28FFF0E0",
+        "#20FFFFFF"
+      ],
+      "count": 10,
+      "minSize": 60,
+      "maxSize": 140,
+      "speed": 0.35,
+      "opacity": 0.8
+    }
+  ]
+}

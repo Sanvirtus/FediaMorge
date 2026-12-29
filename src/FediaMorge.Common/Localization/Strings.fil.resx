@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'fil'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Magdagdag ng mga file…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Magdagdag ng folder…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Kinansela.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Hindi mabuksan ang archive na “{0}”: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>I-compress</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>I-compress</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Tapos na: {0}, {1}, sa loob ng {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>I-drop dito ang mga file at folder</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Walang laman ang folder na ito</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Panatilihin ang dalawa (may numero ang mga bagong file)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>May mga file na may parehong pangalan sa folder na ito: {0}. Ano ang gagawin sa mga ito?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Palitan ang mga kasalukuyang file</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Laktawan at panatilihin ang mga kasalukuyang file</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Mayroon nang ilang file</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>I-extract dito</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>I-extract ang lahat sa bagong folder sa tabi ng archive</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>I-extract ang napili…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>I-extract sa…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Na-extract sa {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Nag-e-extract… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} file</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Compression</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Pinakamabilis</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Pinakamataas</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Karaniwan</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Iimbak lang (walang compression)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Mas maliit na archive ang nagagawa ng mas malakas na compression pero mas matagal ito</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Binago</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Pangalan</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>Binubuksan ang {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>I-save bilang</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Naka-compress</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Nagko-compress… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Alisin sa listahan</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Ipakita sa folder</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Buksan ang folder</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Laki</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Mga file at folder</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Pataas</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Mag-browse…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Kanselahin</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Mga audio track</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Kinansela ang conversion.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Tapos na: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Hindi nagtagumpay ang conversion: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Gumamit ng hardware acceleration (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Pinagmulang file</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Panatilihin lahat</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Panatilihin ang napili</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Ipakita sa folder</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Output file</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Awtomatiko: pangalan_converted.ext sa tabi ng orihinal</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>I-pause</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Kopyahin ang mga tugmang stream nang hindi nire-re-encode (mabilis)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Kapag tinatanggap ng target na container ang kasalukuyang codec, kinokopya ang stream nang walang pagbabago sa halip na i-re-encode.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Binabasa ang mga track…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Kalidad</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Alisin lahat</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Ipagpatuloy</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Nagko-convert…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>I-convert</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Mga subtitle track</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>Hindi makapaglaman ng text subtitle ang MP4 at WMV, kaya ang mga pinanatili (at isinaling) subtitle ay sine-save bilang mga .srt file sa tabi ng na-convert na video.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>I-convert sa</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Mag-convert ng media</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Isalin mula sa</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Isalin ang mga subtitle nang offline</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Isalin sa</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>CPU lang ang nag-e-encode ng WMV at maaaring matagal ito para sa malalaking video. Ginagamit ng MP4 (H.264) ang graphics card at karaniwang maraming ulit na mas mabilis.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Nagkaroon ng hindi inaasahang error at kailangang isara ang Fedia Morge. Na-save ang mga detalye sa file na ito: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Nagkaroon ng hindi inaasahang error. Puwede kang magpatuloy, pero kung may kakaibang nangyayari, i-restart ang Fedia Morge. Na-save ang mga detalye sa log.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Buksan ang folder ng log</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Nananatili ang log sa PC mo. Maaaring may mga pangalan ng file ito, kaya suriin muna bago ipadala kaninuman.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>May nangyaring mali</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Kailangan nito ang libreng programang ffmpeg. I-install ito gamit ang "{0}" at subukan muli.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>Mga SubRip subtitle</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Idagdag sa mix</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>I-clear ang mix</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Pumili ng genre at agad na kakatha, tutugtog, at magmi-mix ang Fedia Morge ng orihinal na kanta: walang sample, walang internet, hindi kailanman mauulit. Gumagawa ang “Susunod” ng bagong kanta sa parehong genre. Lagyan ng tsek ang ilang genre at pindutin ang “I-play ang mix” para magpalipat-lipat nang random.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Bagong kanta</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>I-play ang mix ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>I-save ang kanta</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Na-save: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Sine-save… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Piliin lahat</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Sorpresahin ako</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Acoustic</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Mga banda</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Chill</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Pampelikula</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Electronic</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hip-hop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Mundo</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balkan</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Baroque</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Celtic</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Klasiko</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Madilim na thriller</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Silangang Asya</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Folk</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Pambayani</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Indiano</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Martsa</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Medyebal</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Meditasyon</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Gitnang Silangan</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Piano nocturne</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polka</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steel band</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Aktuwal na laki (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Ipagkasya sa window</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Mag-zoom in</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Mag-zoom out</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Bumalik sa archive</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>I-compress</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Pagsamahin ang mga file at folder sa isang archive</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>I-convert</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>I-convert ang nakabukas na file sa ibang format (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>I-drop dito ang larawan o video</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Sinusuportahan ang PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM at iba pa</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Musika at radyo</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Music player, mga playlist, at internet radio</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Buksan</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Magbukas ng larawan o video (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Mga Setting</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Wika, tema, menu ng Explorer, at mga modelo ng pagsasalin</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>Hindi sinusuportahang file ng larawan o video ang “{0}”.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Magdagdag ng mga file</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Magdagdag ng folder</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Magdagdag ng istasyon</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Magdagdag ng stream URL</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Balanse</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Balanse ng kaliwa at kanang speaker (i-double click para igitna)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>I-clear ang playlist</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Musika ko</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>I-delete ang playlist</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>I-delete ang playlist na “{0}”? Hindi made-delete ang mismong mga file ng musika.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>I-edit ang istasyon</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>I-drop dito ang mga file o folder ng musika, o gamitin ang “Magdagdag ng mga file”.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>I-export</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Buksan ang buong player</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Generator</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>I-import</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Mini player</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Lumipat sa maliit na player na nananatili sa ibabaw ng ibang window</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Bagong playlist</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Susunod</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>Nasa ere</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>Hindi ma-play ang “{0}”: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Playlist</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Pangalan ng playlist</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} track · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Playlist</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Nauna</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>I-double click ang istasyon para makinig. Gumagana ang mga stream link (.pls, .m3u) at direktang Icecast/Shoutcast stream.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Radyo</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Alisin ang napili</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Alisin ang istasyon</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Alisin ang istasyong “{0}”?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Palitan ang pangalan ng playlist</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Ulitin lahat</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Walang pag-ulit</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Ulitin ang track na ito</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Maghanap sa playlist</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>I-shuffle</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Paglalarawan</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Pangalan ng istasyon</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Address ng stream (http:// o https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Pamagat (opsyonal)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>Bumalik nang 10 segundo (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Lumabas sa full screen (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>Umabante nang 10 segundo (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Full screen (F11, Enter, o gitnang click)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Nilo-load ang mga subtitle…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Walang offline na modelo para sa {0} → {1}. Mag-download sa Mga Setting → Offline na pagsasalin.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>I-mute</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Walang nababasang text subtitle ang video na ito na maisasalin.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>I-play / i-pause (Space)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>I-save ang isinaling subtitle bilang .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Posisyon</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Bilis</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Mga subtitle</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Naka-off</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Track {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Isalin mula sa</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Isalin ang mga subtitle sa</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Isinasalin ang mga subtitle sa PC mo habang nanonood ka. Walang ipinapadala sa internet.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Naka-off</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Isinasalin ang mga subtitle… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Naisalin na ang mga subtitle.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Na-save: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} na ang lumipas · mga {2} pa</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} na ang lumipas · tinataya ang natitirang oras…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>Naka-pause sa {0} · {1} na ang lumipas</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Kanselahin lahat</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Kinansela</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Isara ang window na ito kapag tapos na ang lahat</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Ituloy ang pag-convert</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>May mga file na kino-convert pa: {0}. Ihinto at isara ang window?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Ihinto at isara</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Ihinto ang pag-convert?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Na-save bilang {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Nabigo: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Tapos na ang lahat ng conversion</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} ang na-convert, {1} ang nabigo</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Kino-convert ang {0} ng {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Buksan ang file</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Nagko-convert</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Naghihintay…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Tungkol dito</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Ang Fedia Morge ay libre at open-source na software sa ilalim ng lisensyang MIT: puwede mo itong gamitin, pag-aralan, baguhin, at ibahagi, basta’t pananatilihin mo ang pangalan ng may-akda at ang teksto ng lisensya. Wala itong anumang garantiya. .NET at mga built-in na bahagi lang ng Windows ang ginagamit nito; gumagamit ang offline na pagsasalin ng mga modelong OPUS-MT ng University of Helsinki (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>May-akda: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Mga default sa conversion</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Wika ng mga subtitle na walang tag ng wika</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>I-download</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>I-download ang lahat ng wika</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Kinansela pagkatapos ng {0} modelo.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Tapos na: {0} modelo ang na-download; {1} pares ng wika ang wala sa OPUS-MT.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Naka-install na ang lahat ng modelo ng wika.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Mag-download ng {0} modelo ng wika, mga {1} GB lahat-lahat? Maaaring matagal ito; puwede kang magkansela anumang oras at mananatili ang mga na-download na.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Mga modelo sa pagitan ng Ingles at bawat wika, parehong direksyon: maisasalin na ang mga subtitle nang offline sa pagitan ng alinmang dalawang wika</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Kinansela ang pag-download.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Na-install ang modelong {0} → {1}.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Mag-download ng modelo</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Dina-download ang modelong {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Dina-download ang modelo {0} ng {1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Pangkalahatan</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Mga naka-install na modelo</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Wika</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>Lisensyang MIT</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Mga lisensya ng third party</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>I-minimize sa notification area</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Kapag na-minimize, nagtatago ang window sa tabi ng orasan; tuloy ang musika at may I-play/I-pause, Susunod, at Nauna sa menu ng icon.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Folder ng mga modelo</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Wala pang naka-install na modelo ng pagsasalin.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Buksan ang folder</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Sabay-sabay na conversion sa background</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>“Buksan sa Fedia Morge” at “I-extract dito” sa mga archive</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Mga archive</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Mga format ng audio sa menu</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>“Idagdag sa archive” sa bawat file at folder</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Mga format ng larawan sa menu</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Context menu ng Explorer</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Nagdaragdag ng “I-convert sa” sa right-click menu ng mga larawan, video, at musika, ng “Buksan sa Fedia Morge” at “I-extract dito” sa mga archive, at ng “Idagdag sa archive” sa bawat file at folder. Tumatakbo sa background ang conversion at sine-save ang bagong file sa tabi ng orihinal. Sa Windows 11, nasa ilalim ng “Show more options” ang mga ito.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Ipakita ang “I-convert sa” sa right-click menu</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Mga format ng video sa menu</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Source code sa GitHub</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Mga Setting</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Offline na pagsasalin</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Isinasalin ng Fedia Morge ang mga subtitle gamit ang sarili nitong neural translation engine na tumatakbo nang buo sa PC mo. Kailangan ng bawat pares ng wika ang isang modelo (mga 300–950 MB) na isang beses dina-download mula sa Hugging Face. Isinasalin sa pamamagitan ng Ingles ang mga pares na walang direktang modelo.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Idagdag sa archive (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>I-convert sa</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>I-extract dito (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Buksan sa Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>built-in</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>ni {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Gumawa ng sarili ko</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Kinokopya ang aktibong skin sa bagong skin na mae-edit mo</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>I-delete ang skin</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>I-delete ang skin na “{0}”? Aalisin ang folder nito.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Binabago ng skin ang buong hitsura ng Fedia Morge: mga kulay, background, hugis, font, at puwesto ng mga kontrol. Mag-click ng skin para lumipat. Nasa folder ng mga skin ang sarili mong mga skin, tig-iisang folder na may skin.json; agad na lumalabas ang mga pagbabago.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Paano gumawa ng skin</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Mag-install ng skin…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Pangalan ng skin mo</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Buksan ang folder ng mga skin</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Mga skin</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Madilim</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Maliwanag</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Gamitin ang setting ng Windows</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Gamitin ang setting ng system</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} file ang na-convert</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Tapos na ang pag-convert</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Ipakita sa folder</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Lumabas</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Buksan ang Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>I-pause</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>I-play</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Isara</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>I-minimize</value>
+  </data>
+</root>

@@ -1,0 +1,45 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+    x:Class="FediaMorge.Desktop.Views.ImageView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    xmlns:viewModels="using:FediaMorge.Desktop.ViewModels"
+    xmlns:views="using:FediaMorge.Desktop.Views"
+    x:DataType="viewModels:ImageViewModel">
+
+    <Grid RowDefinitions="*,Auto" RowSpacing="8">
+        <views:ZoomablePicture x:Name="Picture" Source="{Binding Bitmap}" />
+        <WrapPanel Grid.Row="1" HorizontalAlignment="Center">
+            <Button Classes="tool" Command="{Binding PreviousCommand}" ToolTip.Tip="{helpers:Loc Music_Previous}"
+                    AutomationProperties.Name="{helpers:Loc Music_Previous}">
+                <PathIcon Data="{StaticResource Icon.Previous}" />
+            </Button>
+            <Button Classes="tool" Command="{Binding NextCommand}" ToolTip.Tip="{helpers:Loc Music_Next}"
+                    AutomationProperties.Name="{helpers:Loc Music_Next}">
+                <PathIcon Data="{StaticResource Icon.Next}" />
+            </Button>
+            <Button Classes="tool" Command="{Binding ZoomOutCommand}" ToolTip.Tip="{helpers:Loc Image_ZoomOut}"
+                    AutomationProperties.Name="{helpers:Loc Image_ZoomOut}">
+                <PathIcon Data="{StaticResource Icon.Minus}" />
+            </Button>
+            <TextBlock Width="56" TextAlignment="Center" VerticalAlignment="Center" Text="{Binding ZoomText}" />
+            <Button Classes="tool" Command="{Binding ZoomInCommand}" ToolTip.Tip="{helpers:Loc Image_ZoomIn}"
+                    AutomationProperties.Name="{helpers:Loc Image_ZoomIn}">
+                <PathIcon Data="{StaticResource Icon.Add}" />
+            </Button>
+            <Button Classes="tool" Command="{Binding FitCommand}" ToolTip.Tip="{helpers:Loc Image_Fit}"
+                    AutomationProperties.Name="{helpers:Loc Image_Fit}">
+                <PathIcon Data="{StaticResource Icon.Fit}" />
+            </Button>
+            <Button Classes="tool" Content="1:1" Command="{Binding ActualSizeCommand}"
+                    ToolTip.Tip="{helpers:Loc Image_ActualSize}"
+                    AutomationProperties.Name="{helpers:Loc Image_ActualSize}" />
+            <TextBlock Classes="secondary" Margin="12,0" VerticalAlignment="Center" Text="{Binding Details}" />
+        </WrapPanel>
+    </Grid>
+</UserControl>

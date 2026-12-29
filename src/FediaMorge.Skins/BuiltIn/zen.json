@@ -1,0 +1,91 @@
+{
+  "id": "zen",
+  "name": "Zen Garden",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Quiet and light: rice-paper tones, sage green, slow ripples and falling cherry petals.",
+  "baseTheme": "Light",
+  "colors": {
+    "accent": "#5A8A5A",
+    "accentText": "#3E6E3E",
+    "onAccent": "#FFFFFF",
+    "surface": "#C0FFFFFF",
+    "surfaceBorder": "#405A8A5A",
+    "layer": "#60F4F7F0",
+    "textSecondary": "#6A7468"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 120,
+    "gradientStops": [
+      "#F2F0E6",
+      "#E8EDE0",
+      "#DDE6D6"
+    ],
+    "glows": [
+      {
+        "color": "#60FFFFFF",
+        "centerX": 0.2,
+        "centerY": 0.15,
+        "radius": 0.5
+      },
+      {
+        "color": "#40B8D0A8",
+        "centerX": 0.85,
+        "centerY": 0.9,
+        "radius": 0.5
+      },
+      {
+        "color": "#30FFC8D0",
+        "centerX": 0.9,
+        "centerY": 0.15,
+        "radius": 0.3
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 16,
+    "controlCornerRadius": 8,
+    "buttonShape": "Round"
+  },
+  "fonts": {
+    "heading": "Yu Gothic UI"
+  },
+  "layout": {
+    "navigation": "Top",
+    "coverSide": "Left",
+    "transport": "UnderCover",
+    "coverShape": "Circle"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Ring",
+      "motion": "Float",
+      "colors": [
+        "#505A8A5A",
+        "#40789878"
+      ],
+      "count": 6,
+      "minSize": 40,
+      "maxSize": 120,
+      "speed": 0.6,
+      "opacity": 0.6
+    },
+    {
+      "kind": "Particles",
+      "shape": "Petal",
+      "motion": "Fall",
+      "colors": [
+        "#D0FFB8C8",
+        "#C0FFA0B8",
+        "#D0F8E8EC"
+      ],
+      "count": 20,
+      "minSize": 8,
+      "maxSize": 14,
+      "speed": 0.6,
+      "opacity": 0.9
+    }
+  ]
+}

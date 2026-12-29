@@ -1,0 +1,116 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+    x:Class="FediaMorge.Desktop.Views.PlaylistView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    xmlns:viewModels="using:FediaMorge.Desktop.ViewModels"
+    xmlns:music="using:FediaMorge.Presentation.ViewModels.Music"
+    x:DataType="viewModels:PlaylistViewModel">
+
+    <Grid RowDefinitions="Auto,Auto,*,Auto" RowSpacing="8" Margin="16,12">
+        <Grid ColumnDefinitions="*,Auto,*" ColumnSpacing="12">
+            <ComboBox HorizontalAlignment="Stretch" ItemsSource="{Binding Playlists}"
+                      SelectedItem="{Binding SelectedPlaylist}"
+                      AutomationProperties.Name="{helpers:Loc Music_Playlist}" />
+            <StackPanel Grid.Column="1" Orientation="Horizontal">
+                <Button Classes="tool" Click="OnNewClick" ToolTip.Tip="{helpers:Loc Music_NewPlaylist}"
+                        AutomationProperties.Name="{helpers:Loc Music_NewPlaylist}">
+                    <PathIcon Data="{StaticResource Icon.Add}" />
+                </Button>
+                <Button Classes="tool" Click="OnRenameClick" ToolTip.Tip="{helpers:Loc Music_RenamePlaylist}"
+                        AutomationProperties.Name="{helpers:Loc Music_RenamePlaylist}">
+                    <PathIcon Data="{StaticResource Icon.Edit}" />
+                </Button>
+                <Button Classes="tool" Click="OnDeleteClick" ToolTip.Tip="{helpers:Loc Music_DeletePlaylist}"
+                        AutomationProperties.Name="{helpers:Loc Music_DeletePlaylist}">
+                    <PathIcon Data="{StaticResource Icon.Remove}" />
+                </Button>
+                <Button Classes="tool" Click="OnImportClick" ToolTip.Tip="{helpers:Loc Music_Import}"
+                        AutomationProperties.Name="{helpers:Loc Music_Import}">
+                    <PathIcon Data="{StaticResource Icon.Open}" />
+                </Button>
+                <Button Classes="tool" Click="OnExportClick" ToolTip.Tip="{helpers:Loc Music_Export}"
+                        AutomationProperties.Name="{helpers:Loc Music_Export}">
+                    <PathIcon Data="{StaticResource Icon.Save}" />
+                </Button>
+            </StackPanel>
+            <TextBox Grid.Column="2" PlaceholderText="{helpers:Loc Music_Search}" Text="{Binding SearchText}" />
+        </Grid>
+
+        <WrapPanel Grid.Row="1">
+            <Button Classes="tool" Click="OnAddFilesClick">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Add}" />
+                    <TextBlock Text="{helpers:Loc Music_AddFiles}" />
+                </StackPanel>
+            </Button>
+            <Button Classes="tool" Click="OnAddFolderClick">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Folder}" />
+                    <TextBlock Text="{helpers:Loc Music_AddFolder}" />
+                </StackPanel>
+            </Button>
+            <Button Classes="tool" Click="OnAddStreamClick">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Radio}" />
+                    <TextBlock Text="{helpers:Loc Music_AddStream}" />
+                </StackPanel>
+            </Button>
+            <Button Classes="tool" Click="OnRemoveClick">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Close}" />
+                    <TextBlock Text="{helpers:Loc Music_RemoveSelected}" />
+                </StackPanel>
+            </Button>
+            <Button Classes="tool" Command="{Binding ClearCommand}">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Remove}" />
+                    <TextBlock Text="{helpers:Loc Music_ClearPlaylist}" />
+                </StackPanel>
+            </Button>
+            <ToggleButton Classes="tool" IsChecked="{Binding IsShuffleEnabled}">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Shuffle}" />
+                    <TextBlock Text="{helpers:Loc Music_Shuffle}" />
+                </StackPanel>
+            </ToggleButton>
+            <Button Classes="tool" Command="{Binding RepeatCommand}">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Repeat}" />
+                    <TextBlock Text="{Binding RepeatText}" />
+                </StackPanel>
+            </Button>
+        </WrapPanel>
+
+        <Panel Grid.Row="2">
+            <ListBox x:Name="TrackList" SelectionMode="Multiple" Background="Transparent"
+                     ItemsSource="{Binding DisplayedTracks}"
+                     DoubleTapped="OnTrackDoubleTapped" KeyDown="OnTracksKeyDown">
+                <ListBox.ItemTemplate>
+                    <DataTemplate x:DataType="music:PlaylistEntryViewModel">
+                        <Grid ColumnDefinitions="18,*,Auto" ColumnSpacing="12">
+                            <PathIcon Width="14" Height="14" Foreground="{DynamicResource SkinAccentTextBrush}"
+                                      Data="{StaticResource Icon.Play}" IsVisible="{Binding IsCurrent}" />
+                            <StackPanel Grid.Column="1" Spacing="2">
+                                <TextBlock TextTrimming="CharacterEllipsis" Text="{Binding Title}" />
+                                <TextBlock Classes="secondary" FontSize="12" TextTrimming="CharacterEllipsis"
+                                           Text="{Binding Details}" />
+                            </StackPanel>
+                            <TextBlock Grid.Column="2" Classes="secondary" VerticalAlignment="Center"
+                                       Text="{Binding DurationText}" />
+                        </Grid>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+            <TextBlock Classes="secondary" HorizontalAlignment="Center" VerticalAlignment="Center" TextWrapping="Wrap"
+                       Text="{helpers:Loc Music_EmptyPlaylist}" IsVisible="{Binding IsEmpty}" />
+        </Panel>
+
+        <TextBlock Grid.Row="3" Classes="secondary" FontSize="12" Text="{Binding Summary}" />
+    </Grid>
+</UserControl>

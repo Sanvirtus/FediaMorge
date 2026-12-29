@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- SRT, VTT and ASS subtitles, and the MKV/MP4 readers that pull embedded subtitle tracks. -->
+  <Import Project="..\FediaMorge.Library.props"/>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Subtitles.Enums"/>
+    <Using Include="FediaMorge.Subtitles.Models"/>
+    <Using Include="FediaMorge.Subtitles.Interfaces"/>
+  </ItemGroup>
+
+</Project>

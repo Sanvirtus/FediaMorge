@@ -1,0 +1,75 @@
+{
+  "id": "matrix",
+  "name": "Digital Rain",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Green code falling through the dark, monospaced type and not a single rounded corner.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#00FF66",
+    "accentText": "#33FF85",
+    "onAccent": "#001A0A",
+    "surface": "#C0010A04",
+    "surfaceBorder": "#4000FF66",
+    "layer": "#60000600",
+    "textSecondary": "#5FAF7A"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 90,
+    "gradientStops": [
+      "#000000",
+      "#010A04",
+      "#000301"
+    ],
+    "gridColor": "#0A00FF66",
+    "gridSpacing": 22
+  },
+  "shape": {
+    "cornerRadius": 0,
+    "controlCornerRadius": 0,
+    "buttonShape": "Square"
+  },
+  "fonts": {
+    "text": "Consolas",
+    "heading": "Consolas",
+    "numbers": "Consolas"
+  },
+  "layout": {
+    "navigation": "Left",
+    "coverSide": "Right",
+    "transport": "BottomBar",
+    "coverShape": "Square"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Line",
+      "motion": "Rain",
+      "colors": [
+        "#E000FF66",
+        "#A033FF85",
+        "#6000C850"
+      ],
+      "count": 70,
+      "minSize": 30,
+      "maxSize": 120,
+      "speed": 0.45,
+      "opacity": 0.85
+    },
+    {
+      "kind": "Particles",
+      "shape": "Square",
+      "motion": "Twinkle",
+      "colors": [
+        "#C000FF66",
+        "#80B0FFC8"
+      ],
+      "count": 50,
+      "minSize": 2,
+      "maxSize": 4,
+      "speed": 1.5,
+      "opacity": 0.8
+    }
+  ]
+}

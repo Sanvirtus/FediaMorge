@@ -1,0 +1,99 @@
+{
+  "id": "royal",
+  "name": "Royal Velvet",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Purple velvet and gold: glittering gems, sparkles and a slow fall of gold dust.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#E8C55A",
+    "accentText": "#F5D87A",
+    "onAccent": "#1A1200",
+    "surface": "#B0180A26",
+    "surfaceBorder": "#60E8C55A",
+    "layer": "#50100618",
+    "textSecondary": "#B8A8C8"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 135,
+    "gradientStops": [
+      "#0C0414",
+      "#1E0A30",
+      "#2C0E44",
+      "#12061E"
+    ],
+    "glows": [
+      {
+        "color": "#40E8C55A",
+        "centerX": 0.5,
+        "centerY": 0,
+        "radius": 0.5
+      },
+      {
+        "color": "#406A1FA0",
+        "centerX": 0.1,
+        "centerY": 0.9,
+        "radius": 0.5
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 8,
+    "controlCornerRadius": 4,
+    "buttonShape": "Soft"
+  },
+  "fonts": {
+    "text": "Palatino Linotype",
+    "heading": "Palatino Linotype"
+  },
+  "layout": {
+    "navigation": "Left",
+    "coverSide": "Left",
+    "transport": "UnderCover",
+    "coverShape": "Rounded"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Circle",
+      "motion": "Fall",
+      "colors": [
+        "#C0E8C55A"
+      ],
+      "count": 40,
+      "minSize": 1,
+      "maxSize": 2.5,
+      "speed": 0.6,
+      "opacity": 0.8
+    },
+    {
+      "kind": "Particles",
+      "shape": "Diamond",
+      "motion": "Twinkle",
+      "colors": [
+        "#FFF5D87A",
+        "#E0FFFFFF",
+        "#C0E8C55A"
+      ],
+      "count": 30,
+      "minSize": 6,
+      "maxSize": 12,
+      "speed": 0.9,
+      "opacity": 0.9
+    },
+    {
+      "kind": "Particles",
+      "shape": "Star",
+      "motion": "Twinkle",
+      "colors": [
+        "#FFFFF0C0"
+      ],
+      "count": 14,
+      "minSize": 8,
+      "maxSize": 16,
+      "speed": 0.7,
+      "opacity": 0.9
+    }
+  ]
+}

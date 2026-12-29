@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'fi'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Lisää tiedostoja…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Lisää kansio…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Peruutettu.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Arkistoa ”{0}” ei voi avata: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Pakkaa</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Pakkaa</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Valmis: {0}, {1}, ajassa {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Pudota tiedostot ja kansiot tähän</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Tämä kansio on tyhjä</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Säilytä molemmat (uudet tiedostot numeroidaan)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>Kansiossa on jo samannimisiä tiedostoja: {0}. Mitä niille tehdään?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Korvaa olemassa olevat tiedostot</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Ohita ja säilytä olemassa olevat tiedostot</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Osa tiedostoista on jo olemassa</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Pura tähän</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Pura kaikki uuteen kansioon arkiston viereen</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Pura valitut…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Pura kohteeseen…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Purettu kohteeseen {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Puretaan… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} tiedostoa</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Muoto</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Pakkaus</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Nopein</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Suurin</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Normaali</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Tallenna (ei pakkausta)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Tehokkaampi pakkaus tekee pienempiä arkistoja mutta kestää kauemmin</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Muokattu</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Nimi</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>Avataan {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Tallenna nimellä</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Pakattuna</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Pakataan… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Poista luettelosta</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Näytä kansiossa</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Avaa kansio</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Koko</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Tiedostot ja kansiot</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Ylös</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Selaa…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Peruuta</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Ääniraidat</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Muunnos peruutettu.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Valmis: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Muunnos epäonnistui: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Käytä laitteistokiihdytystä (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Lähdetiedosto</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Säilytä kaikki</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Säilytä valitut</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Näytä kansiossa</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Kohdetiedosto</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Automaattinen: nimi_converted.ext alkuperäisen viereen</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Keskeytä</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Kopioi yhteensopivat virrat koodaamatta uudelleen (nopea)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Jos kohdesäiliö tukee nykyistä koodekkia, virta kopioidaan sellaisenaan eikä sitä koodata uudelleen.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Luetaan raitoja…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Laatu</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Poista kaikki</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Jatka</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Muunnetaan…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Muunna</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Tekstitysraidat</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 ja WMV eivät voi sisältää tekstimuotoisia tekstityksiä, joten säilytetyt (ja käännetyt) tekstitykset tallennetaan .srt-tiedostoina muunnetun videon viereen.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Muunna muotoon</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Muunna media</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Käännä kielestä</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Käännä tekstitykset offline-tilassa</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Käännä kielelle</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV koodataan vain suorittimella, mikä voi kestää kauan suurilla videoilla. MP4 (H.264) käyttää näytönohjainta ja on yleensä moninkertaisesti nopeampi.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Tapahtui odottamaton virhe, ja Fedia Morge on suljettava. Tiedot tallennettiin tähän tiedostoon: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Tapahtui odottamaton virhe. Voit jatkaa, mutta jos jokin toimii oudosti, käynnistä Fedia Morge uudelleen. Tiedot tallennettiin lokiin.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Avaa lokikansio</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Loki pysyy tietokoneellasi. Siinä voi olla tiedostojen nimiä, joten tarkista se ennen kuin lähetät sen kenellekään.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Jokin meni vikaan</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Tähän tarvitaan ilmainen ffmpeg-ohjelma. Asenna se komennolla "{0}" ja yritä uudelleen.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip-tekstitykset</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Lisää miksiin</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Tyhjennä miksi</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Valitse genre, niin Fedia Morge säveltää, soittaa ja miksaa heti oman kappaleen: ei sampleja, ei internetiä, ei koskaan samaa kahdesti. ”Seuraava” tekee uuden kappaleen samassa genressä. Valitse useita genrejä ja paina ”Soita miksi”, niin genre vaihtuu satunnaisesti.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Uusi kappale</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Soita miksi ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Tallenna kappale</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Tallennettu: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Tallennetaan… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Valitse kaikki</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Yllätä minut</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Akustinen</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Yhtyeet</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Rento</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Elokuvamusiikki</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Elektroninen</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hiphop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Maailma</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balkanilainen</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Barokki</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Kelttiläinen</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Klassinen</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Synkkä trilleri</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Itäaasialainen</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Folk</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Sankarillinen</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Intialainen</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Marssi</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Keskiaikainen</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Meditaatio</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Lähi-itä</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Pianonokturno</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polkka</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steelband</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Todellinen koko (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Sovita ikkunaan</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Lähennä</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Loitonna</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Takaisin arkistoon</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Pakkaa</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Pakkaa tiedostoja ja kansioita arkistoon</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Muunna</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Muunna avoin tiedosto toiseen muotoon (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Pudota kuva tai video tähän</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Tukee muotoja PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM ja muita</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Musiikki ja radio</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Musiikkisoitin, soittolistat ja nettiradio</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Avaa</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Avaa kuva tai video (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Asetukset</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Kieli, teema, Resurssienhallinnan valikko ja käännösmallit</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>”{0}” ei ole tuettu kuva- tai videotiedosto.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Lisää tiedostoja</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Lisää kansio</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Lisää asema</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Lisää virran URL-osoite</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Tasapaino</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Vasemman ja oikean kaiuttimen tasapaino (keskitä kaksoisnapsauttamalla)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Tyhjennä soittolista</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Oma musiikki</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Poista soittolista</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>Poistetaanko soittolista ”{0}”? Itse musiikkitiedostoja ei poisteta.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Muokkaa asemaa</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Pudota musiikkitiedostoja tai kansioita tähän tai käytä toimintoa ”Lisää tiedostoja”.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Vie</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Avaa koko soitin</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Generaattori</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Tuo</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Minisoitin</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Vaihda pieneen soittimeen, joka pysyy muiden ikkunoiden päällä</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Uusi soittolista</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Seuraava</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>Lähetyksessä</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>Kohdetta ”{0}” ei voi toistaa: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Soittolista</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Soittolistan nimi</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} kappaletta · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Soittolista</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Edellinen</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Kuuntele asemaa kaksoisnapsauttamalla sitä. Virtalinkit (.pls, .m3u) ja suorat Icecast/Shoutcast-virrat toimivat.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Radio</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Poista valitut</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Poista asema</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Poistetaanko asema ”{0}”?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Nimeä soittolista uudelleen</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Toista kaikki uudelleen</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Ei uudelleentoistoa</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Toista tämä kappale uudelleen</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Hae soittolistasta</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Satunnaistoisto</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Kuvaus</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Aseman nimi</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Virran osoite (http:// tai https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Nimi (valinnainen)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Ääni</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 sekuntia taaksepäin (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Poistu koko näytöstä (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 sekuntia eteenpäin (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Koko näyttö (F11, Enter tai hiiren keskipainike)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Ladataan tekstityksiä…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Suunnalle {0} → {1} ei ole offline-mallia. Lataa malli kohdassa Asetukset → Offline-käännös.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Mykistä</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Tässä videossa ei ole luettavia tekstityksiä käännettäväksi.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Toista / keskeytä (Välilyönti)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Tallenna käännetyt tekstitykset .srt-tiedostoon</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Sijainti</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Nopeus</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Tekstitykset</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Pois</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Raita {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Käännä kielestä</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Käännä tekstitykset kielelle</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Kääntää tekstitykset tietokoneellasi katselun aikana. Mitään ei lähetetä internetiin.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Pois</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Käännetään tekstityksiä… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Tekstitykset käännetty.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Tallennettu: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Äänenvoimakkuus</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · kulunut {1} · jäljellä noin {2}</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · kulunut {1} · arvioidaan jäljellä olevaa aikaa…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>Keskeytetty kohdassa {0} · kulunut {1}</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Peruuta kaikki</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Peruutettu</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Sulje tämä ikkuna, kun kaikki on valmista</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Jatka muuntamista</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Tiedostoja muunnetaan yhä: {0}. Lopetetaanko ja suljetaanko ikkuna?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Lopeta ja sulje</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Lopetetaanko muuntaminen?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Tallennettu nimellä {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Epäonnistui: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Kaikki muunnokset valmiit</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} muunnettu, {1} epäonnistui</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Muunnetaan {0}/{1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Avaa tiedosto</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Muunnetaan</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Odotetaan…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Tietoja</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge on vapaa avoimen lähdekoodin ohjelma, jonka lisenssi on MIT: saat käyttää, tutkia, muuttaa ja jakaa sitä, kunhan säilytät tekijän nimen ja lisenssitekstin. Ohjelmalla ei ole mitään takuuta. Se käyttää vain .NETiä ja Windowsin omia osia; offline-käännös käyttää Helsingin yliopiston OPUS-MT-malleja (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Tekijä: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Muunnoksen oletukset</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Kieli tekstityksille, joilla ei ole kielimerkintää</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Lataa</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Lataa kaikki kielet</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Peruutettu {0} mallin jälkeen.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Valmis: {0} mallia ladattu; {1} kieliparia ei ole saatavilla OPUS-MT:ssä.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Kaikki kielimallit on jo asennettu.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Ladataanko {0} kielimallia, yhteensä noin {1} Gt? Se voi kestää kauan; voit peruuttaa milloin tahansa ja säilyttää jo ladatut.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Mallit englannin ja jokaisen kielen välille molempiin suuntiin: tekstitykset voi silloin kääntää offline-tilassa minkä tahansa kahden kielen välillä</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Lataus peruutettu.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Malli {0} → {1} asennettu.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Lataa malli</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Ladataan mallia {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Ladataan mallia {0}/{1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Yleiset</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Asennetut mallit</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Kieli</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>MIT-lisenssi</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Kolmansien osapuolten lisenssit</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Pienennä ilmoitusalueelle</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Pienennetty ikkuna piiloutuu kellon viereen; musiikki jatkuu, ja kuvakkeen valikossa on Toista/Keskeytä, Seuraava ja Edellinen.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Mallikansio</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Käännösmalleja ei ole vielä asennettu.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Avaa kansio</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Samanaikaiset taustamuunnokset</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>”Avaa Fedia Morge -ohjelmassa” ja ”Pura tähän” arkistoille</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Arkistot</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Äänimuodot valikossa</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>”Lisää arkistoon” kaikille tiedostoille ja kansioille</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Kuvamuodot valikossa</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Resurssienhallinnan pikavalikko</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Lisää kohdan ”Muunna muotoon” kuvien, videoiden ja musiikin hiiren kakkospainikkeen valikkoon, ”Avaa Fedia Morge -ohjelmassa” ja ”Pura tähän” arkistoihin sekä ”Lisää arkistoon” kaikkiin tiedostoihin ja kansioihin. Muunnokset tehdään taustalla, ja uusi tiedosto tallennetaan alkuperäisen viereen. Windows 11:ssä kohdat ovat valikossa ”Näytä lisää asetuksia”.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Näytä ”Muunna muotoon” hiiren kakkospainikkeen valikossa</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Videomuodot valikossa</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Lähdekoodi GitHubissa</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Teema</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Asetukset</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Offline-käännös</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge kääntää tekstitykset omalla neuroverkkomoottorillaan, joka toimii kokonaan tietokoneellasi. Jokainen kielipari tarvitsee mallin (noin 300–950 Mt), joka ladataan kerran Hugging Facesta. Parit, joille ei ole suoraa mallia, käännetään englannin kautta.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Lisää arkistoon (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Muunna muotoon</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Pura tähän (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Avaa Fedia Morge -ohjelmassa</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>sisäänrakennettu</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>tekijä {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Luo oma</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Kopioi käytössä olevan ulkoasun uudeksi, jota voit muokata</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Poista ulkoasu</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>Poistetaanko ulkoasu ”{0}”? Sen kansio poistetaan.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Ulkoasu muuttaa koko Fedia Morge -ohjelman ilmeen: värit, taustan, muodot, fontit ja säätimien paikat. Vaihda napsauttamalla ulkoasua. Omat ulkoasusi ovat ulkoasukansiossa, kukin omassa kansiossaan skin.json-tiedoston kanssa; muutokset näkyvät heti.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Näin teet ulkoasun</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Asenna ulkoasu…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Ulkoasusi nimi</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Avaa ulkoasukansio</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Ulkoasut</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Tumma</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Vaalea</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Käytä Windowsin asetusta</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Käytä järjestelmän asetusta</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} tiedostoa muunnettu</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Muunnos valmis</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Näytä kansiossa</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Lopeta</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Avaa Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Keskeytä</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Toista</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Sulje</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Pienennä</value>
+  </data>
+</root>

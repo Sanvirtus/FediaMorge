@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The offline Marian (OPUS-MT) translation engine, its model downloads and subtitle translation. -->
+  <Import Project="..\FediaMorge.Library.props"/>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Subtitles\FediaMorge.Subtitles.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Common.Models"/>
+    <Using Include="FediaMorge.Common.Interfaces"/>
+    <Using Include="FediaMorge.Subtitles.Models"/>
+    <Using Include="FediaMorge.Translation.Enums"/>
+    <Using Include="FediaMorge.Translation.Models"/>
+    <Using Include="FediaMorge.Translation.Interfaces"/>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,153 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<Window
+  x:Class="FediaMorge.App.Views.Conversion.ConversionWindow"
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:helpers="using:FediaMorge.App.Helpers"
+  xmlns:viewModels="using:FediaMorge.Presentation.ViewModels.Conversion">
+
+  <Grid>
+    <Grid.Resources>
+      <DataTemplate x:Key="TrackCheckBoxTemplate" x:DataType="viewModels:SelectableTrackViewModel">
+        <CheckBox Content="{x:Bind Label}" IsChecked="{x:Bind IsSelected, Mode=TwoWay}" />
+      </DataTemplate>
+    </Grid.Resources>
+    <Grid.RowDefinitions>
+      <RowDefinition Height="40" />
+      <RowDefinition Height="*" />
+      <RowDefinition Height="Auto" />
+    </Grid.RowDefinitions>
+
+    <TextBlock x:Name="WindowTitleBar" Margin="16,0" VerticalAlignment="Center"
+               Style="{StaticResource CaptionTextBlockStyle}" Text="{helpers:Loc Key=Convert_Title}" />
+
+    <ScrollViewer Grid.Row="1" Padding="24,8,24,8">
+      <StackPanel Spacing="16" MaxWidth="760">
+        <!-- Source and target -->
+        <StackPanel Spacing="8" Padding="16" CornerRadius="8"
+                    Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+          <Grid ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <TextBox Header="{helpers:Loc Key=Convert_Input}" IsReadOnly="True"
+                     Text="{x:Bind ViewModel.InputPath, Mode=OneWay}" />
+            <Button Grid.Column="1" VerticalAlignment="Bottom" Click="OnBrowseInput"
+                    Content="{helpers:Loc Key=Common_Browse}" />
+          </Grid>
+          <ComboBox MinWidth="280" Header="{helpers:Loc Key=Convert_TargetFormat}"
+                    ItemsSource="{x:Bind ViewModel.Targets, Mode=OneWay}"
+                    SelectedIndex="{x:Bind ViewModel.SelectedTargetIndex, Mode=TwoWay}" />
+          <Grid ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <TextBox Header="{helpers:Loc Key=Convert_Output}" IsReadOnly="True"
+                     PlaceholderText="{helpers:Loc Key=Convert_OutputAutomatic}"
+                     Text="{x:Bind ViewModel.OutputPath, Mode=OneWay}" />
+            <Button Grid.Column="1" VerticalAlignment="Bottom" Click="OnBrowseOutput"
+                    Content="{helpers:Loc Key=Common_Browse}" />
+          </Grid>
+        </StackPanel>
+
+        <!-- Image options -->
+        <StackPanel Spacing="8" Padding="16" CornerRadius="8"
+                    Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                    Visibility="{x:Bind ViewModel.IsImage, Mode=OneWay}">
+          <Slider Header="{helpers:Loc Key=Convert_Quality}" Minimum="1" Maximum="100" StepFrequency="1"
+                  Value="{x:Bind ViewModel.Quality, Mode=TwoWay}" />
+        </StackPanel>
+
+        <!-- Video options -->
+        <StackPanel Spacing="16" Visibility="{x:Bind ViewModel.IsVideo, Mode=OneWay}">
+          <StackPanel Spacing="8" Padding="16" CornerRadius="8"
+                      Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+            <RadioButtons x:Name="AudioModes" Header="{helpers:Loc Key=Convert_AudioTracks}" MaxColumns="3"
+                          SelectedIndex="{x:Bind ViewModel.AudioSection.ModeIndex, Mode=TwoWay}" />
+            <ContentControl HorizontalContentAlignment="Stretch"
+                            IsEnabled="{x:Bind ViewModel.AudioSection.IsTrackListEnabled, Mode=OneWay}">
+              <ItemsRepeater ItemsSource="{x:Bind ViewModel.AudioSection.Tracks}"
+                             ItemTemplate="{StaticResource TrackCheckBoxTemplate}" />
+            </ContentControl>
+          </StackPanel>
+
+          <StackPanel Spacing="8" Padding="16" CornerRadius="8"
+                      Background="{ThemeResource CardBackgroundFillColorDefaultBrush}"
+                      Visibility="{x:Bind ViewModel.SubtitleSection.HasTracks, Mode=OneWay}">
+            <RadioButtons x:Name="SubtitleModes" Header="{helpers:Loc Key=Convert_SubtitleTracks}" MaxColumns="3"
+                          SelectedIndex="{x:Bind ViewModel.SubtitleSection.ModeIndex, Mode=TwoWay}" />
+            <ContentControl HorizontalContentAlignment="Stretch"
+                            IsEnabled="{x:Bind ViewModel.SubtitleSection.IsTrackListEnabled, Mode=OneWay}">
+              <ItemsRepeater ItemsSource="{x:Bind ViewModel.SubtitleSection.Tracks}"
+                             ItemTemplate="{StaticResource TrackCheckBoxTemplate}" />
+            </ContentControl>
+            <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap"
+                       Text="{helpers:Loc Key=Convert_SubtitlesNote}" />
+
+            <ToggleSwitch OnContent="" OffContent="" Header="{helpers:Loc Key=Convert_TranslateSubtitles}"
+                          IsOn="{x:Bind ViewModel.IsTranslationEnabled, Mode=TwoWay}" />
+            <StackPanel Orientation="Horizontal" Spacing="8"
+                        Visibility="{x:Bind ViewModel.IsTranslationEnabled, Mode=OneWay}">
+              <ComboBox MinWidth="220" Header="{helpers:Loc Key=Convert_TranslateFrom}"
+                        ItemsSource="{x:Bind ViewModel.SubtitleTracks, Mode=OneWay}"
+                        SelectedIndex="{x:Bind ViewModel.TranslationSourceIndex, Mode=TwoWay}" />
+              <ComboBox MinWidth="220" Header="{helpers:Loc Key=Convert_TranslateTo}"
+                        ItemsSource="{x:Bind ViewModel.TranslationLanguages}"
+                        SelectedIndex="{x:Bind ViewModel.TranslationTargetIndex, Mode=TwoWay}" />
+            </StackPanel>
+          </StackPanel>
+
+          <StackPanel Spacing="4" Padding="16" CornerRadius="8"
+                      Background="{ThemeResource CardBackgroundFillColorDefaultBrush}">
+            <ToggleSwitch OnContent="" OffContent="" Header="{helpers:Loc Key=Convert_PreferCopy}"
+                          ToolTipService.ToolTip="{helpers:Loc Key=Convert_PreferCopy_Tooltip}"
+                          IsOn="{x:Bind ViewModel.PreferStreamCopy, Mode=TwoWay}" />
+            <ToggleSwitch OnContent="" OffContent="" Header="{helpers:Loc Key=Convert_Hardware}"
+                          IsOn="{x:Bind ViewModel.UseHardwareAcceleration, Mode=TwoWay}" />
+          </StackPanel>
+        </StackPanel>
+
+        <!-- Format hint and warnings (live progress sits in the fixed footer below) -->
+        <StackPanel Spacing="6">
+          <InfoBar IsOpen="{x:Bind HasText(ViewModel.FormatHint), Mode=OneWay}" IsClosable="False"
+                   Severity="Informational"
+                   Message="{x:Bind ViewModel.FormatHint, Mode=OneWay}" />
+          <TextBlock TextWrapping="Wrap" Foreground="{ThemeResource SystemFillColorCautionBrush}"
+                     Text="{x:Bind ViewModel.Warnings, Mode=OneWay}" />
+        </StackPanel>
+      </StackPanel>
+    </ScrollViewer>
+
+    <!-- Fixed footer: progress stays visible however far the options are scrolled. -->
+    <StackPanel Grid.Row="2" Spacing="6" Padding="24,8,24,12">
+      <ProgressBar Height="6" Maximum="100" Value="{x:Bind ViewModel.ProgressValue, Mode=OneWay}"
+                   ShowPaused="{x:Bind ViewModel.IsPaused, Mode=OneWay}" />
+      <Grid ColumnSpacing="12">
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+        <TextBlock VerticalAlignment="Center" FontFamily="Segoe UI Variable Text"
+                   Style="{StaticResource BodyStrongTextBlockStyle}"
+                   Text="{x:Bind ViewModel.ProgressText, Mode=OneWay}" />
+        <Button Grid.Column="1" Command="{x:Bind ViewModel.PauseResumeCommand}"
+                Visibility="{x:Bind ViewModel.IsRunning, Mode=OneWay}">
+          <StackPanel Orientation="Horizontal" Spacing="8">
+            <FontIcon FontSize="14" Glyph="{x:Bind ViewModel.PauseResumeGlyph, Mode=OneWay}" />
+            <TextBlock Text="{x:Bind ViewModel.PauseResumeLabel, Mode=OneWay}" />
+          </StackPanel>
+        </Button>
+      </Grid>
+      <TextBlock TextWrapping="Wrap" Text="{x:Bind ViewModel.StatusText, Mode=OneWay}" />
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8" Margin="0,6,0,0">
+        <Button Command="{x:Bind ViewModel.OpenFolderCommand}" Content="{helpers:Loc Key=Convert_OpenFolder}" />
+        <Button Command="{x:Bind ViewModel.CancelCommand}" Content="{helpers:Loc Key=Common_Cancel}" />
+        <Button Style="{StaticResource AccentButtonStyle}" Command="{x:Bind ViewModel.StartCommand}"
+                Content="{helpers:Loc Key=Convert_Start}" />
+      </StackPanel>
+    </StackPanel>
+  </Grid>
+</Window>

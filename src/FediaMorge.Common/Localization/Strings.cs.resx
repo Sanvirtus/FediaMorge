@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'cs'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Přidat soubory…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Přidat složku…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Zrušeno.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Archiv „{0}“ nelze otevřít: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Komprimovat</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Komprimovat</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Hotovo: {0}, {1}, za {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Sem přetáhněte soubory a složky</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Tato složka je prázdná</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Ponechat oba (nové soubory dostanou číslo)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>V této složce už jsou soubory se stejnými názvy: {0}. Co s nimi udělat?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Nahradit existující soubory</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Přeskočit a ponechat existující soubory</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Některé soubory už existují</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Rozbalit sem</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Rozbalit vše do nové složky vedle archivu</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Rozbalit vybrané…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Rozbalit do…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Rozbaleno do {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Rozbalování… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>Soubory: {0}</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Formát</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Komprese</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Nejrychlejší</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Maximální</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Normální</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Uložit (bez komprese)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Silnější komprese vytváří menší archivy, ale trvá déle</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Změněno</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Název</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>Otevírání {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Uložit jako</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Po zabalení</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Balení… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Odebrat ze seznamu</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Zobrazit ve složce</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Otevřít složku</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Velikost</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Soubory a složky</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Nahoru</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Procházet…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Zrušit</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Zvukové stopy</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Převod byl zrušen.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Hotovo: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Převod se nezdařil: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Použít hardwarovou akceleraci (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Zdrojový soubor</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Ponechat vše</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Ponechat vybrané</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Zobrazit ve složce</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Výstupní soubor</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Automaticky: název_converted.ext vedle originálu</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Pozastavit</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Kopírovat kompatibilní proudy bez překódování (rychlé)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Pokud cílový kontejner podporuje stávající kodek, proud se zkopíruje beze změny místo překódování.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Načítání stop…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Kvalita</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Odebrat vše</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Pokračovat</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Převádění…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Převést</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Stopy titulků</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 a WMV neumějí uložit textové titulky, proto se ponechané (a přeložené) titulky ukládají jako soubory .srt vedle převedeného videa.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Převést na</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Převést média</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Přeložit z</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Přeložit titulky offline</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Přeložit do</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV se kóduje jen na procesoru a u velkých videí to může trvat dlouho. MP4 (H.264) využívá grafickou kartu a bývá mnohonásobně rychlejší.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Došlo k neočekávané chybě a Fedia Morge se musí ukončit. Podrobnosti byly uloženy do tohoto souboru: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Došlo k neočekávané chybě. Můžete pokračovat, ale pokud se něco chová divně, restartujte Fedia Morge. Podrobnosti byly uloženy do protokolu.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Otevřít složku protokolu</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Protokol zůstává ve vašem počítači. Může obsahovat názvy souborů, proto si jej před odesláním projděte.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Něco se pokazilo</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>K tomu je potřeba bezplatný program ffmpeg. Nainstalujte ho příkazem „{0}“ a zkuste to znovu.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>Titulky SubRip</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Přidat do mixu</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Vymazat mix</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Vyberte žánr a Fedia Morge hned složí, zahraje a smíchá původní skladbu: bez samplů, bez internetu a pokaždé jinou. „Další“ napíše novou skladbu ve stejném žánru. Zaškrtněte více žánrů a stiskněte „Přehrát mix“, abyste mezi nimi náhodně přecházeli.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Nová skladba</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Přehrát mix ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Uložit skladbu</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Uloženo: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Ukládání… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Vybrat vše</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Překvap mě</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Akustická</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Kapely</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Pohodová</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Filmová</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Elektronická</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hip-hop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Svět</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balkánská</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Baroko</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Keltská</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Klasická</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Temný thriller</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Východní Asie</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Folk</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Hrdinská</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Indická</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Pochod</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Středověká</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Meditace</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Blízký východ</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Klavírní nokturno</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polka</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steel band</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Skutečná velikost (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Přizpůsobit oknu</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Přiblížit</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Oddálit</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Zpět do archivu</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Komprimovat</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Zabalit soubory a složky do archivu</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Převést</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Převést otevřený soubor do jiného formátu (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Sem přetáhněte obrázek nebo video</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Podporuje PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM a další</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Hudba a rádio</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Přehrávač hudby, playlisty a internetové rádio</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Otevřít</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Otevřít obrázek nebo video (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Nastavení</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Jazyk, motiv, nabídka Průzkumníka a překladové modely</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>„{0}“ není podporovaný soubor obrázku ani videa.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Přidat soubory</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Přidat složku</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Přidat stanici</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Přidat adresu URL streamu</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Vyvážení</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Vyvážení levého a pravého reproduktoru (dvojklikem vystředíte)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Vymazat playlist</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Moje hudba</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Odstranit playlist</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>Odstranit playlist „{0}“? Samotné hudební soubory se neodstraní.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Upravit stanici</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Přetáhněte sem hudební soubory nebo složky, případně použijte „Přidat soubory“.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Exportovat</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Otevřít celý přehrávač</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Generátor</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Importovat</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Minipřehrávač</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Přepnout na malý přehrávač, který zůstává nad ostatními okny</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Nový playlist</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Další</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>Ve vysílání</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>„{0}“ nelze přehrát: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Playlist</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Název playlistu</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>Skladby: {0} · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Playlist</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Předchozí</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Dvojklikem na stanici začnete poslouchat. Fungují odkazy na streamy (.pls, .m3u) i přímé streamy Icecast/Shoutcast.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Rádio</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Odebrat vybrané</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Odebrat stanici</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Odebrat stanici „{0}“?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Přejmenovat playlist</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Opakovat vše</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Bez opakování</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Opakovat tuto skladbu</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Hledat v playlistu</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Náhodně</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Popis</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Žánr</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Název stanice</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Adresa streamu (http:// nebo https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Název (nepovinný)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Zvuk</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>O 10 sekund zpět (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Ukončit celou obrazovku (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>O 10 sekund vpřed (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Celá obrazovka (F11, Enter nebo prostřední tlačítko)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Načítání titulků…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Pro {0} → {1} není offline model. Stáhněte jej v části Nastavení → Offline překlad.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Ztlumit</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Toto video nemá čitelné textové titulky k překladu.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Přehrát / pozastavit (Mezerník)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Uložit přeložené titulky jako .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Pozice</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Rychlost</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Titulky</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Stopa {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Přeložit z</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Přeložit titulky do</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Překládá titulky ve vašem počítači při sledování. Na internet se nic neodesílá.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Vypnuto</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Překládání titulků… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Titulky přeloženy.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Uloženo: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Hlasitost</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · uplynulo {1} · zbývá asi {2}</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · uplynulo {1} · odhaduje se zbývající čas…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>Pozastaveno na {0} · uplynulo {1}</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Zrušit vše</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Zrušeno</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Zavřít toto okno, až bude vše hotovo</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Pokračovat v převodu</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Soubory se stále převádějí: {0}. Zastavit a zavřít okno?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Zastavit a zavřít</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Zastavit převod?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Uloženo jako {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Nezdařilo se: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Všechny převody dokončeny</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>Převedeno: {0}, nezdařilo se: {1}</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Převádění {0} z {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Otevřít soubor</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Převádění</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Čekání…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>O aplikaci</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge je svobodný software s otevřeným zdrojovým kódem pod licencí MIT: smíte jej používat, zkoumat, měnit a sdílet, pokud zachováte uvedení autora a text licence. Je poskytován bez jakékoli záruky. Používá jen .NET a vestavěné součásti Windows; offline překlad používá modely OPUS-MT Helsinské univerzity (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Autor: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Výchozí nastavení převodu</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Jazyk titulků bez označení jazyka</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Stáhnout</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Stáhnout všechny jazyky</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Zrušeno, stažené modely: {0}.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Hotovo. Stažené modely: {0}; jazykové páry, které OPUS-MT nenabízí: {1}.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Všechny jazykové modely jsou už nainstalovány.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Stáhnout jazykové modely ({0}, celkem asi {1} GB)? Může to trvat dlouho; kdykoli můžete akci zrušit a ponechat si, co už je staženo.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Modely mezi angličtinou a každým jazykem, oběma směry: titulky pak lze offline překládat mezi libovolnými dvěma jazyky</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Stahování zrušeno.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Model {0} → {1} nainstalován.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Stáhnout model</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Stahování modelu {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Stahování modelu {0} z {1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Obecné</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Nainstalované modely</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Jazyk</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>Licence MIT</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Licence třetích stran</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Minimalizovat do oznamovací oblasti</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Po minimalizaci se okno skryje vedle hodin; hudba hraje dál a nabídka ikony obsahuje Přehrát/Pozastavit, Další a Předchozí.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Složka modelů</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Zatím nejsou nainstalovány žádné překladové modely.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Otevřít složku</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Souběžné převody na pozadí</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>„Otevřít ve Fedia Morge“ a „Rozbalit sem“ u archivů</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Archivy</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Formáty zvuku v nabídce</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>„Přidat do archivu“ u každého souboru a složky</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Formáty obrázků v nabídce</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Místní nabídka Průzkumníka</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Přidá „Převést na“ do nabídky pravého tlačítka u obrázků, videí a hudby, „Otevřít ve Fedia Morge“ a „Rozbalit sem“ k archivům a „Přidat do archivu“ ke každému souboru a složce. Převody běží na pozadí a nový soubor se uloží vedle originálu. Ve Windows 11 jsou položky pod „Zobrazit další možnosti“.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Zobrazit „Převést na“ v nabídce pravého tlačítka</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Formáty videa v nabídce</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Zdrojový kód na GitHubu</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Motiv</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Nastavení</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Offline překlad</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge překládá titulky vlastním neuronovým překladačem, který běží zcela ve vašem počítači. Každý jazykový pár potřebuje model (asi 300–950 MB), který se jednou stáhne z Hugging Face. Páry bez přímého modelu se překládají přes angličtinu.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Přidat do archivu (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Převést na</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Rozbalit sem (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Otevřít ve Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>vestavěný</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>autor: {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Vytvořit vlastní</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Zkopíruje aktivní vzhled do nového, který můžete upravovat</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Odstranit vzhled</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>Odstranit vzhled „{0}“? Jeho složka bude smazána.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Vzhled mění celou podobu Fedia Morge: barvy, pozadí, tvary, písma i umístění ovládacích prvků. Kliknutím na vzhled jej použijete. Vaše vlastní vzhledy jsou ve složce vzhledů, každý ve své složce se souborem skin.json; změny se projeví okamžitě.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Jak vytvořit vzhled</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Nainstalovat vzhled…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Název vašeho vzhledu</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Otevřít složku vzhledů</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Vzhledy</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Tmavý</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Světlý</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Podle nastavení Windows</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Podle nastavení systému</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>Převedené soubory: {0}</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Převod dokončen</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Zobrazit ve složce</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Ukončit</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Otevřít Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Pozastavit</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Přehrát</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Zavřít</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Minimalizovat</value>
+  </data>
+</root>

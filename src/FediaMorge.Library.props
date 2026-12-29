@@ -1,0 +1,19 @@
+<Project>
+
+  <!--
+    Shared settings of the feature libraries (FediaMorge.Common, .Compression, .Archives, ...). Each one has ZERO NuGet
+    dependencies. They target plain .NET, so they build and run on Windows, macOS and Linux; the ones that call Windows
+    itself import FediaMorge.WindowsLibrary.props instead.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- Internal helpers are documented where useful; don't force XML docs on every private member. -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="FediaMorge.SelfTest" />
+  </ItemGroup>
+
+</Project>

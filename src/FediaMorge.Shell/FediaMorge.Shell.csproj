@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The Explorer context menu (Convert to, Open, Extract here, Add to archive). -->
+  <Import Project="..\FediaMorge.WindowsLibrary.props"/>
+
+  <PropertyGroup>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Archives\FediaMorge.Archives.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Common.Models"/>
+    <Using Include="FediaMorge.Shell.Models"/>
+    <Using Include="FediaMorge.Shell.Interfaces"/>
+  </ItemGroup>
+
+</Project>

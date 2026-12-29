@@ -1,0 +1,60 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+    x:Class="FediaMorge.Desktop.Views.TranslationModelsView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    xmlns:settings="using:FediaMorge.Presentation.ViewModels.Settings"
+    x:DataType="settings:TranslationModelsViewModel">
+
+    <StackPanel Spacing="10">
+        <TextBlock FontWeight="SemiBold" Text="{helpers:Loc Settings_InstalledModels}" />
+        <TextBlock Classes="secondary" Text="{helpers:Loc Settings_NoModels}" IsVisible="{Binding HasNoModels}" />
+        <ItemsControl ItemsSource="{Binding InstalledModels}">
+            <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="settings:InstalledModelViewModel">
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                        <TextBlock VerticalAlignment="Center" Text="{Binding Label}" />
+                        <Button Grid.Column="1" Classes="tool" Command="{Binding DeleteCommand}">
+                            <PathIcon Data="{StaticResource Icon.Remove}" />
+                        </Button>
+                    </Grid>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+
+        <TextBlock Text="{helpers:Loc Settings_ModelsFolder}" />
+        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+            <TextBox IsReadOnly="True" Text="{Binding ModelsDirectory, Mode=OneWay}" />
+            <Button Grid.Column="1" Content="{helpers:Loc Settings_OpenFolder}" Click="OnOpenFolderClick" />
+        </Grid>
+
+        <TextBlock FontWeight="SemiBold" Text="{helpers:Loc Settings_DownloadModel}" />
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="8">
+            <StackPanel Spacing="4">
+                <TextBlock Text="{helpers:Loc Convert_TranslateFrom}" />
+                <ComboBox HorizontalAlignment="Stretch" ItemsSource="{Binding Languages}"
+                          SelectedIndex="{Binding DownloadSourceIndex}" />
+            </StackPanel>
+            <StackPanel Grid.Column="1" Spacing="4">
+                <TextBlock Text="{helpers:Loc Convert_TranslateTo}" />
+                <ComboBox HorizontalAlignment="Stretch" ItemsSource="{Binding Languages}"
+                          SelectedIndex="{Binding DownloadTargetIndex}" />
+            </StackPanel>
+        </Grid>
+        <WrapPanel ItemSpacing="8" LineSpacing="8">
+            <Button Classes="accent" Content="{helpers:Loc Settings_Download}" Command="{Binding DownloadCommand}" />
+            <Button Content="{helpers:Loc Settings_DownloadAll}"
+                    ToolTip.Tip="{helpers:Loc Settings_DownloadAll_Tooltip}"
+                    IsEnabled="{Binding CanDownload}" Click="OnDownloadAllClick" />
+            <Button Content="{helpers:Loc Common_Cancel}" Command="{Binding CancelDownloadCommand}"
+                    IsVisible="{Binding IsDownloading}" />
+        </WrapPanel>
+        <ProgressBar Maximum="100" Value="{Binding DownloadProgress}" IsVisible="{Binding IsDownloading}" />
+        <TextBlock TextWrapping="Wrap" Text="{Binding StatusText}" />
+    </StackPanel>
+</UserControl>

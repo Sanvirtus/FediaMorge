@@ -1,0 +1,61 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+    x:Class="FediaMorge.Desktop.Views.RadioView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    xmlns:viewModels="using:FediaMorge.Desktop.ViewModels"
+    xmlns:music="using:FediaMorge.Presentation.ViewModels.Music"
+    x:DataType="viewModels:RadioViewModel">
+
+    <Grid RowDefinitions="Auto,*,Auto" RowSpacing="8" Margin="16,12">
+        <WrapPanel>
+            <Button Classes="tool" Click="OnAddClick">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Add}" />
+                    <TextBlock Text="{helpers:Loc Music_AddStation}" />
+                </StackPanel>
+            </Button>
+            <Button Classes="tool" Click="OnEditClick">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Edit}" />
+                    <TextBlock Text="{helpers:Loc Music_EditStation}" />
+                </StackPanel>
+            </Button>
+            <Button Classes="tool" Click="OnRemoveClick">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Remove}" />
+                    <TextBlock Text="{helpers:Loc Music_RemoveStation}" />
+                </StackPanel>
+            </Button>
+        </WrapPanel>
+
+        <ListBox x:Name="StationList" Grid.Row="1" Background="Transparent" ItemsSource="{Binding Stations}"
+                 DoubleTapped="OnStationDoubleTapped" KeyDown="OnStationsKeyDown">
+            <ListBox.ItemTemplate>
+                <DataTemplate x:DataType="music:RadioStationViewModel">
+                    <Grid ColumnDefinitions="22,*" ColumnSpacing="12">
+                        <Panel VerticalAlignment="Center">
+                            <PathIcon Width="16" Height="16" Data="{StaticResource Icon.Radio}"
+                                      IsVisible="{Binding !IsCurrent}" />
+                            <PathIcon Width="16" Height="16" Foreground="{DynamicResource SkinAccentTextBrush}"
+                                      Data="{StaticResource Icon.Play}" IsVisible="{Binding IsCurrent}" />
+                        </Panel>
+                        <StackPanel Grid.Column="1" Spacing="2">
+                            <TextBlock TextTrimming="CharacterEllipsis" Text="{Binding Name}" />
+                            <TextBlock Classes="secondary" FontSize="12" TextTrimming="CharacterEllipsis"
+                                       Text="{Binding Details}" />
+                        </StackPanel>
+                    </Grid>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+
+        <TextBlock Grid.Row="2" Classes="secondary" FontSize="12" TextWrapping="Wrap"
+                   Text="{helpers:Loc Music_RadioHint}" />
+    </Grid>
+</UserControl>

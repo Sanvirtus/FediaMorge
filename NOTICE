@@ -1,0 +1,35 @@
+Fedia Morge
+Copyright (c) 2026 Sanvirtus
+https://github.com/Sanvirtus/FediaMorge
+
+Fedia Morge's own code, documentation and assets are released under the MIT License (see the LICENSE file).
+
+
+THIRD-PARTY COMPONENTS
+
+This repository contains no third-party source code.
+
+WINDOWS. The published FediaMorge.exe also contains these Microsoft components. They are not covered by the license of Fedia Morge; each keeps its own:
+
+- .NET runtime: MIT License. (c) .NET Foundation and Contributors.
+- Windows App SDK, including WinUI: Microsoft Software License Terms, Microsoft Windows App SDK.
+- WebView2 loader and API, a part WinUI requires: BSD-style license. (c) Microsoft Corporation.
+- .NET projection of the Windows SDK: Windows SDK license terms, https://aka.ms/WinSDKLicenseURL
+
+By using or redistributing the published app you accept these terms for the Microsoft components in it. The license
+texts and third-party notices that come with the first three are inside the app: Settings > About > Third-party licenses.
+
+MACOS AND LINUX. The published app contains these components instead:
+
+- Avalonia, with MicroCom and Tmds.DBus.Protocol: MIT License.
+- SkiaSharp and HarfBuzzSharp: MIT License, with Skia (BSD-3-Clause), HarfBuzz (MIT) and the libraries they use.
+- .NET runtime: MIT License. (c) .NET Foundation and Contributors.
+
+Their license texts and notices are inside the app: Settings > About > Third-party licenses. In the repository they are
+in src/FediaMorge.Desktop/Assets/ThirdPartyLicenses.txt.
+
+The macOS and Linux app can start ffmpeg (https://ffmpeg.org) when you have installed it. It is a separate program with
+a license of its own and is neither part of this repository nor of the app.
+
+OPUS-MT translation models by the University of Helsinki (CC BY 4.0) are not part of this repository or of the app; they
+are downloaded only when you choose to.

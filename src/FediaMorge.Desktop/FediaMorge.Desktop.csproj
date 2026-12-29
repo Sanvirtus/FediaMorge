@@ -1,0 +1,82 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Fedia Morge for macOS and Linux (it also runs on Windows, for development). Avalonia draws the window; it is the
+    only third-party dependency of the repository, and only this project uses it.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>FediaMorge.Desktop</RootNamespace>
+    <AssemblyName>FediaMorge</AssemblyName>
+    <ApplicationIcon>..\FediaMorge.App\Assets\FediaMorge.ico</ApplicationIcon>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    <JsonSerializerIsReflectionEnabledByDefault>true</JsonSerializerIsReflectionEnabledByDefault>
+  </PropertyGroup>
+
+  <!-- "dotnet publish -r linux-x64" (or linux-arm64, osx-arm64, osx-x64) makes one self-contained executable. -->
+  <PropertyGroup Condition="'$(RuntimeIdentifier)' != ''" Label="Single-file publish">
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <!-- Compiled ahead of time, so the window opens faster. -->
+    <PublishReadyToRun>true</PublishReadyToRun>
+    <PublishTrimmed>true</PublishTrimmed>
+    <TrimMode>partial</TrimMode>
+    <!-- The trim analyzer flags reflection-based JSON; it only touches Fedia Morge's own types, which stay complete. -->
+    <SuppressTrimAnalysisWarnings>true</SuppressTrimAnalysisWarnings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.2"/>
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.2"/>
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.2"/>
+    <!-- Comes with Avalonia and only reports builds to its makers; nothing of it is needed. -->
+    <PackageReference Include="Avalonia.BuildServices" Version="12.0.0" ExcludeAssets="all" PrivateAssets="all"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Archives\FediaMorge.Archives.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Audio\FediaMorge.Audio.csproj"/>
+    <ProjectReference Include="..\FediaMorge.FFmpeg\FediaMorge.FFmpeg.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Imaging\FediaMorge.Imaging.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Media\FediaMorge.Media.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Music\FediaMorge.Music.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Presentation\FediaMorge.Presentation.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Skins\FediaMorge.Skins.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Subtitles\FediaMorge.Subtitles.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Translation\FediaMorge.Translation.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Common.Enums"/>
+    <Using Include="FediaMorge.Common.Interfaces"/>
+    <Using Include="FediaMorge.Common.Models"/>
+    <Using Include="FediaMorge.Archives.Interfaces"/>
+    <Using Include="FediaMorge.Archives.Models"/>
+    <Using Include="FediaMorge.Audio.Interfaces"/>
+    <Using Include="FediaMorge.Audio.Models"/>
+    <Using Include="FediaMorge.Music.Interfaces"/>
+    <Using Include="FediaMorge.Music.Models.Generation"/>
+    <Using Include="FediaMorge.Presentation.Enums"/>
+    <Using Include="FediaMorge.Presentation.Interfaces"/>
+    <Using Include="FediaMorge.Presentation.Models"/>
+    <Using Include="FediaMorge.Presentation.ViewModels"/>
+    <Using Include="FediaMorge.Presentation.ViewModels.Archives"/>
+    <Using Include="FediaMorge.Presentation.ViewModels.Conversion"/>
+    <Using Include="FediaMorge.Presentation.ViewModels.Music"/>
+    <Using Include="FediaMorge.Presentation.ViewModels.Settings"/>
+    <Using Include="FediaMorge.Presentation.ViewModels.VideoPlayer"/>
+    <Using Include="FediaMorge.Skins.Enums"/>
+    <Using Include="FediaMorge.Skins.Interfaces"/>
+    <Using Include="FediaMorge.Skins.Models"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="..\FediaMorge.App\Assets\FediaMorge.png" Link="Assets\FediaMorge.png"/>
+    <AvaloniaResource Include="Assets\ThirdPartyLicenses.txt"/>
+  </ItemGroup>
+
+</Project>

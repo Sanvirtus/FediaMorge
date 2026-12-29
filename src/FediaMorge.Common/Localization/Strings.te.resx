@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'te'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>ఫైల్‌లను జోడించు…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>ఫోల్డర్‌ను జోడించు…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>రద్దు చేయబడింది.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>ఆర్కైవ్ “{0}” తెరవడం సాధ్యం కాలేదు: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>కుదించు</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>కుదించు</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>పూర్తయింది: {0}, {1}, {2} లో</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>ఫైల్‌లు, ఫోల్డర్‌లను ఇక్కడ వదలండి</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>ఈ ఫోల్డర్ ఖాళీగా ఉంది</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>రెండింటినీ ఉంచు (కొత్త ఫైల్‌లకు సంఖ్య వస్తుంది)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>ఇవే పేర్లతో ఫైల్‌లు ఈ ఫోల్డర్‌లో ఇప్పటికే ఉన్నాయి: {0}. వాటిని ఏమి చేయాలి?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>ఉన్న ఫైల్‌లను భర్తీ చేయి</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>దాటవేసి, ఉన్న ఫైల్‌లను ఉంచు</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>కొన్ని ఫైల్‌లు ఇప్పటికే ఉన్నాయి</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>ఇక్కడ వెలికితీయి</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>అన్నింటినీ ఆర్కైవ్ పక్కన కొత్త ఫోల్డర్‌లోకి వెలికితీయి</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>ఎంచుకున్నవి వెలికితీయి…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>ఎక్కడికి వెలికితీయాలి…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>{0} లోకి వెలికితీయబడింది</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>వెలికితీస్తోంది… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} ఫైల్‌లు</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>ఫార్మాట్</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>కుదింపు</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>అత్యంత వేగం</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>గరిష్ఠం</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>సాధారణం</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>నిల్వ మాత్రమే (కుదింపు లేదు)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>ఎక్కువ కుదింపుతో ఆర్కైవ్ చిన్నదవుతుంది, కానీ ఎక్కువ సమయం పడుతుంది</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>అల్ట్రా</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>సవరించిన తేదీ</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>పేరు</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>{0} తెరుస్తోంది…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>ఇలా సేవ్ చేయి</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>కుదించబడింది</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>ప్యాక్ చేస్తోంది… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>జాబితా నుండి తీసివేయి</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>ఫోల్డర్‌లో చూపు</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>ఫోల్డర్‌ను తెరువు</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>పరిమాణం</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>ఫైల్‌లు మరియు ఫోల్డర్‌లు</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>పైకి</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>బ్రౌజ్ చేయండి…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>రద్దు చేయండి</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>ఆడియో ట్రాక్‌లు</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>మార్పిడి రద్దు చేయబడింది.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>పూర్తయింది: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>మార్పిడి విఫలమైంది: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>హార్డ్‌వేర్ త్వరణం ఉపయోగించు (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>మూల ఫైల్</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>అన్నీ ఉంచు</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>ఎంచుకున్నవి ఉంచు</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>ఫోల్డర్‌లో చూపు</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>అవుట్‌పుట్ ఫైల్</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>ఆటోమేటిక్: మూల ఫైల్ పక్కన పేరు_converted.ext</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>పాజ్ చేయి</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>అనుకూల స్ట్రీమ్‌లను మళ్లీ ఎన్‌కోడ్ చేయకుండా కాపీ చేయి (వేగం)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>లక్ష్య కంటైనర్ ప్రస్తుత కోడెక్‌ను అంగీకరిస్తే, స్ట్రీమ్ మళ్లీ ఎన్‌కోడ్ కాకుండా ఉన్నది ఉన్నట్లుగా కాపీ అవుతుంది.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>ట్రాక్‌లను చదువుతోంది…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>నాణ్యత</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>అన్నీ తీసివేయి</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>కొనసాగించు</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>మారుస్తోంది…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>మార్చండి</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>ఉపశీర్షిక ట్రాక్‌లు</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4, WMV వచన ఉపశీర్షికలను నిల్వ చేయలేవు, కాబట్టి ఉంచిన (మరియు అనువదించిన) ఉపశీర్షికలు మార్చిన వీడియో పక్కన .srt ఫైల్‌లుగా సేవ్ అవుతాయి.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>దీనికి మార్చండి</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>మీడియాను మార్చు</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>ఈ భాష నుండి</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>ఉపశీర్షికలను ఆఫ్‌లైన్‌లో అనువదించు</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>ఈ భాషలోకి</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV కేవలం CPU తో ఎన్‌కోడ్ అవుతుంది, పెద్ద వీడియోలకు చాలా సమయం పట్టవచ్చు. MP4 (H.264) గ్రాఫిక్స్ కార్డ్‌ను ఉపయోగిస్తుంది, సాధారణంగా ఎన్నో రెట్లు వేగంగా ఉంటుంది.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>ఊహించని లోపం ఏర్పడింది, Fedia Morge మూసివేయాలి. వివరాలు ఈ ఫైల్‌లో సేవ్ అయ్యాయి: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>ఊహించని లోపం ఏర్పడింది. మీరు పని కొనసాగించవచ్చు, కానీ ఏదైనా వింతగా ఉంటే Fedia Morge ను మళ్లీ ప్రారంభించండి. వివరాలు లాగ్‌లో సేవ్ అయ్యాయి.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>లాగ్ ఫోల్డర్‌ను తెరువు</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>లాగ్ మీ PC లోనే ఉంటుంది. అందులో ఫైల్ పేర్లు ఉండవచ్చు, కాబట్టి ఎవరికైనా పంపే ముందు చూసుకోండి.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>ఏదో తప్పు జరిగింది</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>దీనికి ఉచిత ffmpeg ప్రోగ్రామ్ అవసరం. దాన్ని "{0}" తో ఇన్‌స్టాల్ చేసి మళ్లీ ప్రయత్నించండి.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip ఉపశీర్షికలు</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>మిక్స్‌కు జోడించు</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>మిక్స్‌ను ఖాళీ చేయి</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>ఒక శైలిని ఎంచుకోండి, Fedia Morge వెంటనే ఒక కొత్త పాటను కూర్చి, వాయించి, మిక్స్ చేస్తుంది: శాంపిల్స్ లేవు, ఇంటర్నెట్ లేదు, ఎప్పుడూ ఒకేలా ఉండదు. “తదుపరి” అదే శైలిలో కొత్త పాటను రాస్తుంది. అనేక శైలులను టిక్ చేసి “మిక్స్‌ను ప్లే చేయి” నొక్కితే వాటి మధ్య యాదృచ్ఛికంగా మారుతుంది.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>కొత్త పాట</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>మిక్స్‌ను ప్లే చేయి ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>పాటను సేవ్ చేయి</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>సేవ్ అయింది: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>సేవ్ చేస్తోంది… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>అన్నీ ఎంచుకోండి</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>నన్ను ఆశ్చర్యపరచు</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>అకౌస్టిక్</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>బ్యాండ్‌లు</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>ప్రశాంతం</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>సినిమా సంగీతం</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>ఎలక్ట్రానిక్</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>హిప్-హాప్</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>ప్రపంచం</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>బాల్కన్</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>బరోక్</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>కెల్టిక్</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>పాశ్చాత్య శాస్త్రీయం</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>డార్క్ థ్రిల్లర్</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>తూర్పు ఆసియా</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>జానపదం</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>వీరోచితం</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>భారతీయ</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>మార్చ్</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>మధ్యయుగం</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>ధ్యానం</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>మధ్యప్రాచ్యం</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>పియానో నాక్టర్న్</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>పోల్కా</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>స్టీల్ బ్యాండ్</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>అసలు పరిమాణం (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>విండోకు సరిపోల్చు</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>పెద్దది చేయి</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>చిన్నది చేయి</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>ఆర్కైవ్‌కు తిరిగి వెళ్లు</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>కుదించు</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>ఫైల్‌లు, ఫోల్డర్‌లను ఒక ఆర్కైవ్‌లో ప్యాక్ చేయండి</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>మార్చండి</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>తెరిచిన ఫైల్‌ను మరో ఫార్మాట్‌కు మార్చు (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>చిత్రం లేదా వీడియోను ఇక్కడ వదలండి</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM మరియు మరిన్నింటికి మద్దతు</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>సంగీతం మరియు రేడియో</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>మ్యూజిక్ ప్లేయర్, ప్లేలిస్ట్‌లు మరియు ఇంటర్నెట్ రేడియో</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>తెరవండి</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>చిత్రం లేదా వీడియోను తెరువు (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>సెట్టింగ్‌లు</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>భాష, థీమ్, Explorer మెనూ మరియు అనువాద మోడల్‌లు</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>“{0}” మద్దతు ఉన్న చిత్రం లేదా వీడియో ఫైల్ కాదు.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>ఫైల్‌లను జోడించు</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>ఫోల్డర్‌ను జోడించు</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>స్టేషన్‌ను జోడించు</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>స్ట్రీమ్ URL జోడించు</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>బ్యాలెన్స్</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>ఎడమ, కుడి స్పీకర్ల బ్యాలెన్స్ (మధ్యకు తేవడానికి డబుల్-క్లిక్ చేయండి)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>ప్లేలిస్ట్‌ను ఖాళీ చేయి</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>నా సంగీతం</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>ప్లేలిస్ట్‌ను తొలగించు</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>ప్లేలిస్ట్ “{0}” తొలగించాలా? సంగీత ఫైల్‌లు తొలగించబడవు.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>స్టేషన్‌ను సవరించు</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>సంగీత ఫైల్‌లు లేదా ఫోల్డర్‌లను ఇక్కడ వదలండి, లేదా “ఫైల్‌లను జోడించు” ఉపయోగించండి.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>ఎగుమతి</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>పూర్తి ప్లేయర్‌ను తెరువు</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>జనరేటర్</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>దిగుమతి</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>మినీ ప్లేయర్</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>ఇతర విండోల పైన ఉండే చిన్న ప్లేయర్‌కు మారు</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>కొత్త ప్లేలిస్ట్</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>తదుపరి</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>ప్రసారంలో</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>“{0}” ప్లే చేయడం సాధ్యం కాలేదు: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>ప్లేలిస్ట్</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>ప్లేలిస్ట్ పేరు</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} ట్రాక్‌లు · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>ప్లేలిస్ట్</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>మునుపటి</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>వినడానికి స్టేషన్‌పై డబుల్-క్లిక్ చేయండి. స్ట్రీమ్ లింక్‌లు (.pls, .m3u), నేరుగా Icecast/Shoutcast స్ట్రీమ్‌లు పనిచేస్తాయి.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>రేడియో</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>ఎంచుకున్నవి తీసివేయి</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>స్టేషన్‌ను తీసివేయి</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>స్టేషన్ “{0}” తీసివేయాలా?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>ప్లేలిస్ట్ పేరు మార్చు</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>అన్నీ పునరావృతం</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>పునరావృతం లేదు</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>ఈ ట్రాక్ పునరావృతం</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>ప్లేలిస్ట్‌లో వెతుకు</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>షఫుల్</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>వివరణ</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>శైలి</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>స్టేషన్ పేరు</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>స్ట్రీమ్ చిరునామా (http:// లేదా https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>శీర్షిక (ఐచ్ఛికం)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>ఆడియో</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 సెకన్లు వెనక్కి (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>పూర్తి స్క్రీన్ నుండి నిష్క్రమించు (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 సెకన్లు ముందుకు (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>పూర్తి స్క్రీన్ (F11, Enter లేదా మధ్య క్లిక్)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>ఉపశీర్షికలు లోడ్ అవుతున్నాయి…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>{0} → {1} కోసం ఆఫ్‌లైన్ మోడల్ లేదు. సెట్టింగ్‌లు → ఆఫ్‌లైన్ అనువాదం లో డౌన్‌లోడ్ చేయండి.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>మ్యూట్</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>ఈ వీడియోలో అనువదించగల వచన ఉపశీర్షికలు లేవు.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>ప్లే / పాజ్ (Space)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>అనువదించిన ఉపశీర్షికలను .srt గా సేవ్ చేయి</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>స్థానం</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>వేగం</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>ఉపశీర్షికలు</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>ఆఫ్</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>ట్రాక్ {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>ఈ భాష నుండి</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>ఉపశీర్షికలను అనువదించండి</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>మీరు చూస్తుండగా ఉపశీర్షికలను మీ PC లోనే అనువదిస్తుంది. ఇంటర్నెట్‌కు ఏదీ పంపబడదు.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>ఆఫ్</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>ఉపశీర్షికలను అనువదిస్తోంది… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>ఉపశీర్షికలు అనువదించబడ్డాయి.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>సేవ్ అయింది: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>వాల్యూమ్</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} గడిచింది · సుమారు {2} మిగిలింది</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} గడిచింది · మిగిలిన సమయాన్ని అంచనా వేస్తోంది…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>{0} వద్ద పాజ్ చేయబడింది · {1} గడిచింది</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>అన్నీ రద్దు చేయి</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>రద్దు చేయబడింది</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>అన్నీ పూర్తయ్యాక ఈ విండోను మూసివేయి</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>మార్పిడి కొనసాగించు</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>ఫైల్‌లు ఇంకా మారుతున్నాయి: {0}. వాటిని ఆపి విండోను మూసివేయాలా?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>ఆపి మూసివేయి</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>మార్పిడిని ఆపాలా?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>{0} గా సేవ్ అయింది · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>విఫలమైంది: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>అన్ని మార్పిడులు పూర్తయ్యాయి</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} మార్చబడ్డాయి, {1} విఫలమయ్యాయి</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>{1} లో {0} మారుస్తోంది</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>ఫైల్‌ను తెరువు</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — మారుస్తోంది</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>వేచి ఉంది…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>పరిచయం</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge అనేది MIT లైసెన్స్ కింద ఉన్న ఉచిత, ఓపెన్-సోర్స్ సాఫ్ట్‌వేర్: రచయిత పేరును, లైసెన్స్ పాఠాన్ని ఉంచినంత వరకు మీరు దీన్ని ఉపయోగించవచ్చు, అధ్యయనం చేయవచ్చు, మార్చవచ్చు, పంచుకోవచ్చు. ఎటువంటి హామీ లేదు. ఇది .NET, Windows అంతర్నిర్మిత భాగాలను మాత్రమే ఉపయోగిస్తుంది; ఆఫ్‌లైన్ అనువాదం హెల్సింకి విశ్వవిద్యాలయపు OPUS-MT మోడల్‌లను (CC BY 4.0) ఉపయోగిస్తుంది.</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>రచయిత: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>మార్పిడి డిఫాల్ట్‌లు</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>భాషా ట్యాగ్ లేని ఉపశీర్షికల భాష</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>డౌన్‌లోడ్ చేయి</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>అన్ని భాషలను డౌన్‌లోడ్ చేయి</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>{0} మోడల్‌ల తర్వాత రద్దు చేయబడింది.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>పూర్తయింది: {0} మోడల్‌లు డౌన్‌లోడ్ అయ్యాయి; {1} భాషా జతలు OPUS-MT లో లేవు.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>అన్ని భాషా మోడల్‌లు ఇప్పటికే ఇన్‌స్టాల్ అయ్యాయి.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>{0} భాషా మోడల్‌లను, మొత్తం సుమారు {1} GB, డౌన్‌లోడ్ చేయాలా? దీనికి చాలా సమయం పట్టవచ్చు; ఎప్పుడైనా రద్దు చేయవచ్చు, డౌన్‌లోడ్ అయినవి అలాగే ఉంటాయి.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>ఇంగ్లీష్‌కు, ప్రతి భాషకు మధ్య రెండు దిశల మోడల్‌లు: తర్వాత ఏ రెండు భాషల మధ్యనైనా ఉపశీర్షికలను ఆఫ్‌లైన్‌లో అనువదించవచ్చు</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>డౌన్‌లోడ్ రద్దు చేయబడింది.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>మోడల్ {0} → {1} ఇన్‌స్టాల్ అయింది.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>మోడల్‌ను డౌన్‌లోడ్ చేయి</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>మోడల్ {0} → {1} డౌన్‌లోడ్ అవుతోంది…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>{1} లో మోడల్ {0} డౌన్‌లోడ్ అవుతోంది: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>సాధారణం</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>ఇన్‌స్టాల్ చేసిన మోడల్‌లు</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>భాష</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>MIT లైసెన్స్</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>మూడవ పక్షం లైసెన్స్‌లు</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>నోటిఫికేషన్ ప్రాంతానికి కుదించు</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>కుదించినప్పుడు విండో గడియారం పక్కన దాగుతుంది; సంగీతం కొనసాగుతుంది, చిహ్నం మెనూలో ప్లే/పాజ్, తదుపరి, మునుపటి ఉంటాయి.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>మోడల్‌ల ఫోల్డర్</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>ఇంకా ఏ అనువాద మోడల్ ఇన్‌స్టాల్ కాలేదు.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>ఫోల్డర్‌ను తెరువు</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>నేపథ్యంలో ఏకకాల మార్పిడులు</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>ఆర్కైవ్‌లపై “Fedia Morge లో తెరువు” మరియు “ఇక్కడ వెలికితీయి”</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>ఆర్కైవ్‌లు</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>మెనూలో ఆడియో ఫార్మాట్‌లు</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>ప్రతి ఫైల్, ఫోల్డర్‌పై “ఆర్కైవ్‌కు జోడించు”</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>మెనూలో చిత్ర ఫార్మాట్‌లు</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Explorer సందర్భ మెనూ</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>చిత్రాలు, వీడియోలు, సంగీతం యొక్క రైట్-క్లిక్ మెనూకు “దీనికి మార్చండి”, ఆర్కైవ్‌లకు “Fedia Morge లో తెరువు” మరియు “ఇక్కడ వెలికితీయి”, ప్రతి ఫైల్, ఫోల్డర్‌కు “ఆర్కైవ్‌కు జోడించు” జోడిస్తుంది. మార్పిడి నేపథ్యంలో జరుగుతుంది, కొత్త ఫైల్ అసలు ఫైల్ పక్కన సేవ్ అవుతుంది. Windows 11 లో ఇవి “Show more options” కింద ఉంటాయి.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>రైట్-క్లిక్ మెనూలో “దీనికి మార్చండి” చూపు</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>మెనూలో వీడియో ఫార్మాట్‌లు</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>GitHub లో సోర్స్ కోడ్</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>థీమ్</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>సెట్టింగ్‌లు</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>ఆఫ్‌లైన్ అనువాదం</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge పూర్తిగా మీ PC లోనే నడిచే సొంత న్యూరల్ అనువాద ఇంజిన్‌తో ఉపశీర్షికలను అనువదిస్తుంది. ప్రతి భాషా జతకు ఒక మోడల్ (సుమారు 300–950 MB) అవసరం, అది Hugging Face నుండి ఒకసారి డౌన్‌లోడ్ అవుతుంది. నేరుగా మోడల్ లేని జతలు ఇంగ్లీష్ ద్వారా అనువదించబడతాయి.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>ఆర్కైవ్‌కు జోడించు (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>దీనికి మార్చండి</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>ఇక్కడ వెలికితీయి (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Fedia Morge లో తెరువు</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>అంతర్నిర్మితం</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>రూపకర్త: {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>నా సొంతది సృష్టించు</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>ప్రస్తుత స్కిన్‌ను మీరు సవరించగల కొత్త స్కిన్‌గా కాపీ చేస్తుంది</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>స్కిన్‌ను తొలగించు</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>స్కిన్ “{0}” తొలగించాలా? దాని ఫోల్డర్ తీసివేయబడుతుంది.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>స్కిన్ Fedia Morge మొత్తం రూపాన్ని మారుస్తుంది: రంగులు, నేపథ్యం, ఆకారాలు, ఫాంట్‌లు, నియంత్రణల స్థానం. మారడానికి స్కిన్‌పై క్లిక్ చేయండి. మీ స్కిన్‌లు స్కిన్‌ల ఫోల్డర్‌లో ఉంటాయి, ఒక్కొక్కటి skin.json ఉన్న సొంత ఫోల్డర్; మార్పులు వెంటనే కనిపిస్తాయి.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>స్కిన్‌ను ఎలా తయారు చేయాలి</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>స్కిన్‌ను ఇన్‌స్టాల్ చేయి…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>మీ స్కిన్ పేరు</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>స్కిన్‌ల ఫోల్డర్‌ను తెరువు</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>స్కిన్‌లు</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>ముదురు</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>లేత</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Windows సెట్టింగ్‌ను ఉపయోగించండి</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>సిస్టమ్ సెట్టింగ్‌ను ఉపయోగించండి</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} ఫైల్‌లు మార్చబడ్డాయి</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>మార్పిడి పూర్తయింది</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>ఫోల్డర్‌లో చూపు</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>నిష్క్రమించు</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Fedia Morge తెరువు</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>పాజ్ చేయి</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>ప్లే చేయి</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>మూసివేయి</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>కుదించు</value>
+  </data>
+</root>

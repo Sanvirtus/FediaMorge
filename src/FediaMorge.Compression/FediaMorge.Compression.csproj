@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- LZMA and LZMA2 coders, the BCJ filters and CRC-32, written from the published specifications. -->
+  <Import Project="..\FediaMorge.Library.props"/>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Compression.Enums"/>
+    <Using Include="FediaMorge.Compression.Models"/>
+    <Using Include="FediaMorge.Compression.Interfaces"/>
+  </ItemGroup>
+
+</Project>

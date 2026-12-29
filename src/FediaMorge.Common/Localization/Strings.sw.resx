@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'sw'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Ongeza faili…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Ongeza folda…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Imeghairiwa.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Haiwezi kufungua kumbukumbu “{0}”: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Bana</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Bana</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Imekamilika: {0}, {1}, kwa {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Dondosha faili na folda hapa</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Folda hii ni tupu</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Weka zote mbili (faili mpya hupewa nambari)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>Faili zenye majina sawa tayari zipo kwenye folda hii: {0}. Zifanyiwe nini?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Badilisha faili zilizopo</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Ruka na ubakize faili zilizopo</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Baadhi ya faili tayari zipo</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Fungulia hapa</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Fungulia kila kitu kwenye folda mpya kando ya kumbukumbu</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Fungulia zilizochaguliwa…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Fungulia kwenye…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Imefunguliwa kwenye {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Inafungulia… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>Faili {0}</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Muundo</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Mbano</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Haraka zaidi</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Juu zaidi</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Kawaida</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Hifadhi (bila kubana)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Mbano mkali hutoa kumbukumbu ndogo lakini huchukua muda mrefu</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Ilibadilishwa</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Jina</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>Inafungua {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Hifadhi kama</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Iliyobanwa</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Inapakia… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Ondoa kwenye orodha</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Onyesha kwenye folda</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Fungua folda</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Ukubwa</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Faili na folda</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Juu</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Vinjari…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Ghairi</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Nyimbo za sauti</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Ubadilishaji umeghairiwa.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Imekamilika: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Ubadilishaji umeshindikana: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Tumia uharakishaji wa maunzi (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Faili chanzo</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Bakiza zote</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Bakiza zilizochaguliwa</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Onyesha kwenye folda</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Faili tokeo</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Kiotomatiki: jina_converted.ext kando ya chanzo</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Sitisha</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Nakili mitiririko inayolingana bila kusimba upya (haraka)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Muundo lengwa ukikubali kodeki iliyopo, mtiririko hunakiliwa bila mabadiliko badala ya kusimbwa upya.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Inasoma nyimbo…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Ubora</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Ondoa zote</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Endelea</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Inabadilisha…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Badilisha</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Nyimbo za manukuu</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 na WMV haziwezi kuhifadhi manukuu ya maandishi, kwa hiyo manukuu yaliyobakizwa (na kutafsiriwa) huhifadhiwa kama faili za .srt kando ya video iliyobadilishwa.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Badilisha kuwa</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Badilisha media</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Tafsiri kutoka</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Tafsiri manukuu nje ya mtandao</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Tafsiri kwenda</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV husimbwa na CPU pekee na inaweza kuchukua muda mrefu kwa video kubwa. MP4 (H.264) hutumia kadi ya michoro na kwa kawaida ni haraka mara nyingi zaidi.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Hitilafu isiyotarajiwa imetokea na Fedia Morge lazima ifungwe. Maelezo yamehifadhiwa kwenye faili hii: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Hitilafu isiyotarajiwa imetokea. Unaweza kuendelea, lakini kitu kikifanya kazi kwa njia isiyo ya kawaida, anzisha upya Fedia Morge. Maelezo yamehifadhiwa kwenye kumbukumbu ya matukio.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Fungua folda ya matukio</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Kumbukumbu ya matukio hubaki kwenye PC yako. Inaweza kuwa na majina ya faili, kwa hiyo ikague kabla ya kumtumia mtu yeyote.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Hitilafu imetokea</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Hii inahitaji programu ya bure ya ffmpeg. Isakinishe kwa "{0}" kisha ujaribu tena.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>Manukuu ya SubRip</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Ongeza kwenye mchanganyiko</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Futa mchanganyiko</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Chagua aina ya muziki na Fedia Morge itatunga, kupiga na kuchanganya wimbo halisi mara moja: bila sampuli, bila intaneti, na kamwe haufanani. “Inayofuata” huandika wimbo mpya wa aina ileile. Weka alama kwenye aina kadhaa na ubonyeze “Cheza mchanganyiko” ili kubadilisha kati yake bila mpangilio.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Wimbo mpya</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Cheza mchanganyiko ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Hifadhi wimbo</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Imehifadhiwa: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Inahifadhi… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Chagua zote</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Nishangaze</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Akustika</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Bendi</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Tulivu</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Ya filamu</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Elektroniki</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hip-hop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Dunia</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balkan</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Baroque</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Celtic</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Klasiki</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Msisimko wa giza</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Asia Mashariki</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Folk</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Ya kishujaa</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Kihindi</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Gwaride</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Enzi za Kati</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Tafakari</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Mashariki ya Kati</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Nocturne ya piano</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polka</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steel band</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Ukubwa halisi (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Tosheleza dirisha</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Kuza</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Punguza</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Rudi kwenye kumbukumbu</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Bana</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Pakia faili na folda kwenye kumbukumbu</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Badilisha</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Badilisha faili iliyofunguliwa kuwa muundo mwingine (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Dondosha picha au video hapa</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Inatumia PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM na zaidi</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Muziki na redio</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Kicheza muziki, orodha za nyimbo na redio ya intaneti</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Fungua</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Fungua picha au video (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Mipangilio</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Lugha, mandhari, menyu ya Explorer na miundo ya tafsiri</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>“{0}” si faili ya picha au video inayotumika.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Ongeza faili</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Ongeza folda</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Ongeza kituo</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Ongeza URL ya mtiririko</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Uwiano</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Uwiano kati ya spika ya kushoto na ya kulia (bofya mara mbili ili kuweka katikati)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Futa orodha yote</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Muziki wangu</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Futa orodha ya nyimbo</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>Futa orodha ya nyimbo “{0}”? Faili zenyewe za muziki hazifutwi.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Hariri kituo</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Dondosha faili au folda za muziki hapa, au tumia “Ongeza faili”.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Hamisha nje</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Fungua kichezaji kamili</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Kitunzi</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Leta</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Kichezaji kidogo</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Badili kwenda kichezaji kidogo kinachobaki juu ya madirisha mengine</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Orodha mpya</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Inayofuata</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>Hewani</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>Haiwezi kucheza “{0}”: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Orodha ya nyimbo</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Jina la orodha</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>Nyimbo {0} · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Orodha ya nyimbo</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Iliyotangulia</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Bofya kituo mara mbili ili kusikiliza. Viungo vya mtiririko (.pls, .m3u) na mitiririko ya moja kwa moja ya Icecast/Shoutcast hufanya kazi.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Redio</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Ondoa zilizochaguliwa</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Ondoa kituo</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Ondoa kituo “{0}”?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Badilisha jina la orodha</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Rudia zote</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Bila kurudia</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Rudia wimbo huu</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Tafuta kwenye orodha</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Changanya</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Maelezo</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Aina</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Jina la kituo</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Anwani ya mtiririko (http:// au https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Kichwa (si lazima)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Sauti</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>Rudi nyuma sekunde 10 (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Ondoka kwenye skrini nzima (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>Nenda mbele sekunde 10 (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Skrini nzima (F11, Enter au bofyo la kati)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Inapakia manukuu…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Hakuna muundo wa nje ya mtandao wa {0} → {1}. Pakua kwenye Mipangilio → Tafsiri ya nje ya mtandao.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Zima sauti</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Video hii haina manukuu ya maandishi yanayosomeka ya kutafsiri.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Cheza / sitisha (Nafasi)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Hifadhi manukuu yaliyotafsiriwa kama .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Mahali</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Kasi</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Manukuu</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Zima</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Wimbo {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Tafsiri kutoka</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Tafsiri manukuu kwa</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Hutafsiri manukuu kwenye PC yako unapotazama. Hakuna kinachotumwa kwenye intaneti.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Zima</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Inatafsiri manukuu… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Manukuu yametafsiriwa.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Imehifadhiwa: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Sauti</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} zimepita · takriban {2} zimebaki</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} zimepita · inakadiria muda uliobaki…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>Imesitishwa kwenye {0} · {1} zimepita</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Ghairi zote</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Imeghairiwa</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Funga dirisha hili kila kitu kikikamilika</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Endelea kubadilisha</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Faili bado zinabadilishwa: {0}. Zisimamishwe na dirisha lifungwe?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Simamisha na ufunge</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Simamisha ubadilishaji?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Imehifadhiwa kama {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Imeshindikana: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Ubadilishaji wote umekamilika</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} zimebadilishwa, {1} zimeshindikana</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Inabadilisha {0} kati ya {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Fungua faili</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Inabadilisha</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Inasubiri…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Kuhusu</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge ni programu huria yenye msimbo wazi chini ya leseni ya MIT: unaweza kuitumia, kuichunguza, kuibadilisha na kuishiriki, mradi uhifadhi jina la mwandishi na maandishi ya leseni. Haina dhamana yoyote. Hutumia .NET na vipengele vya ndani vya Windows pekee; tafsiri ya nje ya mtandao hutumia miundo ya OPUS-MT ya Chuo Kikuu cha Helsinki (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Mwandishi: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Chaguo-msingi za ubadilishaji</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Lugha ya manukuu yasiyo na lebo ya lugha</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Pakua</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Pakua lugha zote</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Imeghairiwa baada ya miundo {0}.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Imekamilika: miundo {0} imepakuliwa; jozi {1} za lugha hazitolewi na OPUS-MT.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Miundo yote ya lugha tayari imesakinishwa.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Pakua miundo {0} ya lugha, jumla ya takriban GB {1}? Inaweza kuchukua muda mrefu; unaweza kughairi wakati wowote na kubakiza iliyokwisha kupakuliwa.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Miundo kati ya Kiingereza na kila lugha, pande zote mbili: manukuu yanaweza kutafsiriwa nje ya mtandao kati ya lugha zozote mbili</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Upakuaji umeghairiwa.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Muundo {0} → {1} umesakinishwa.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Pakua muundo</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Inapakua muundo {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Inapakua muundo {0} kati ya {1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Jumla</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Miundo iliyosakinishwa</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Lugha</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>Leseni ya MIT</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Leseni za wahusika wengine</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Punguza hadi eneo la arifa</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Dirisha likipunguzwa hujificha kando ya saa; muziki unaendelea na menyu ya ikoni ina Cheza/Sitisha, Inayofuata na Iliyotangulia.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Folda ya miundo</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Hakuna muundo wa tafsiri uliosakinishwa bado.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Fungua folda</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Ubadilishaji wa wakati mmoja chinichini</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>“Fungua kwenye Fedia Morge” na “Fungulia hapa” kwenye kumbukumbu</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Kumbukumbu</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Miundo ya sauti kwenye menyu</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>“Ongeza kwenye kumbukumbu” kwenye kila faili na folda</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Miundo ya picha kwenye menyu</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Menyu ya muktadha ya Explorer</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Huongeza “Badilisha kuwa” kwenye menyu ya kubofya kulia ya picha, video na muziki, “Fungua kwenye Fedia Morge” na “Fungulia hapa” kwenye kumbukumbu, na “Ongeza kwenye kumbukumbu” kwenye kila faili na folda. Ubadilishaji hufanyika chinichini na faili mpya huhifadhiwa kando ya ile ya awali. Kwenye Windows 11, vipengee hivi viko chini ya “Onyesha chaguo zaidi”.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Onyesha “Badilisha kuwa” kwenye menyu ya kubofya kulia</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Miundo ya video kwenye menyu</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Msimbo chanzo kwenye GitHub</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Mandhari</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Mipangilio</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Tafsiri ya nje ya mtandao</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge hutafsiri manukuu kwa injini yake ya neva inayofanya kazi kikamilifu kwenye PC yako. Kila jozi ya lugha inahitaji muundo (takriban MB 300–950), unaopakuliwa mara moja kutoka Hugging Face. Jozi zisizo na muundo wa moja kwa moja hutafsiriwa kupitia Kiingereza.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Ongeza kwenye kumbukumbu (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Badilisha kuwa</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Fungulia hapa (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Fungua kwenye Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>ya ndani</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>na {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Tengeneza yangu</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Hunakili mwonekano unaotumika kuwa mpya unaoweza kuhariri</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Futa mwonekano</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>Futa mwonekano “{0}”? Folda yake itaondolewa.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Mwonekano hubadilisha sura yote ya Fedia Morge: rangi, mandharinyuma, maumbo, fonti na mahali pa vidhibiti. Bofya mwonekano ili kubadili. Mionekano yako iko kwenye folda ya mionekano, kila mmoja na folda yake yenye skin.json; mabadiliko huonekana mara moja.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Jinsi ya kutengeneza mwonekano</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Sakinisha mwonekano…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Jina la mwonekano wako</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Fungua folda ya mionekano</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Mionekano</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Giza</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Angavu</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Tumia mpangilio wa Windows</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Tumia mpangilio wa mfumo</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>Faili {0} zimebadilishwa</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Ubadilishaji umekamilika</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Onyesha kwenye folda</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Ondoka</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Fungua Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Sitisha</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Cheza</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Funga</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Punguza</value>
+  </data>
+</root>

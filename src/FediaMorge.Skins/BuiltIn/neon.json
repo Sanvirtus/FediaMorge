@@ -1,0 +1,95 @@
+{
+  "id": "neon",
+  "name": "Neon Grid",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Techno at 3 a.m.: a cyan and magenta neon grid, sharp edges and rising pixels.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#00E5FF",
+    "accentText": "#45F0FF",
+    "onAccent": "#00141A",
+    "surface": "#B80A0E1E",
+    "surfaceBorder": "#6000E5FF",
+    "layer": "#700A0C18",
+    "textSecondary": "#7FA8CC"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 125,
+    "gradientStops": [
+      "#04040A",
+      "#080D22",
+      "#14051F"
+    ],
+    "glows": [
+      {
+        "color": "#5500E5FF",
+        "centerX": 0.92,
+        "centerY": 0.04,
+        "radius": 0.55
+      },
+      {
+        "color": "#50FF1FCF",
+        "centerX": 0.04,
+        "centerY": 0.98,
+        "radius": 0.6
+      },
+      {
+        "color": "#228A2BE2",
+        "centerX": 0.5,
+        "centerY": 0.5,
+        "radius": 0.45
+      }
+    ],
+    "gridColor": "#1400E5FF",
+    "gridSpacing": 36
+  },
+  "shape": {
+    "cornerRadius": 2,
+    "controlCornerRadius": 0,
+    "buttonShape": "Square"
+  },
+  "fonts": {
+    "text": "Bahnschrift",
+    "heading": "Bahnschrift",
+    "numbers": "Consolas"
+  },
+  "layout": {
+    "navigation": "Left",
+    "coverSide": "Right",
+    "transport": "BottomBar",
+    "coverShape": "Square"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Square",
+      "motion": "Rise",
+      "colors": [
+        "#D000E5FF",
+        "#C0FF1FCF",
+        "#9050FF9A"
+      ],
+      "count": 46,
+      "minSize": 2,
+      "maxSize": 4,
+      "speed": 1.4,
+      "opacity": 0.85
+    },
+    {
+      "kind": "Particles",
+      "shape": "Line",
+      "motion": "Streak",
+      "colors": [
+        "#7000E5FF",
+        "#60FF1FCF"
+      ],
+      "count": 6,
+      "minSize": 60,
+      "maxSize": 140,
+      "speed": 2.2,
+      "opacity": 0.6
+    }
+  ]
+}

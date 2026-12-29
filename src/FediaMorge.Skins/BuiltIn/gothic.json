@@ -1,0 +1,107 @@
+{
+  "id": "gothic",
+  "name": "Gothic Cathedral",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Candlelight in a cathedral at midnight: crimson stained glass, drifting embers and bats in the vaults.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#B3122E",
+    "accentText": "#E0445E",
+    "onAccent": "#FFF0F0",
+    "surface": "#C0100A0E",
+    "surfaceBorder": "#50B3122E",
+    "layer": "#60080406",
+    "textSecondary": "#A89098"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 100,
+    "gradientStops": [
+      "#050304",
+      "#12070B",
+      "#1A0812",
+      "#070305"
+    ],
+    "glows": [
+      {
+        "color": "#90A0102A",
+        "centerX": 0.5,
+        "centerY": -0.05,
+        "radius": 0.65
+      },
+      {
+        "color": "#60501070",
+        "centerX": 0.05,
+        "centerY": 0.9,
+        "radius": 0.5
+      },
+      {
+        "color": "#50B3122E",
+        "centerX": 0.95,
+        "centerY": 0.85,
+        "radius": 0.45
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 2,
+    "controlCornerRadius": 0,
+    "buttonShape": "Square"
+  },
+  "fonts": {
+    "text": "Constantia",
+    "heading": "Palatino Linotype"
+  },
+  "layout": {
+    "navigation": "Left",
+    "coverSide": "Right",
+    "transport": "UnderCover",
+    "coverShape": "Square"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Float",
+      "colors": [
+        "#70802040",
+        "#60502060"
+      ],
+      "count": 5,
+      "minSize": 300,
+      "maxSize": 520,
+      "speed": 0.6,
+      "opacity": 0.7
+    },
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Ember",
+      "colors": [
+        "#FFFF6A2A",
+        "#FFFFA040",
+        "#FFE0445E"
+      ],
+      "count": 34,
+      "minSize": 4,
+      "maxSize": 9,
+      "speed": 0.8,
+      "opacity": 0.95
+    },
+    {
+      "kind": "Particles",
+      "shape": "Bat",
+      "motion": "Wander",
+      "colors": [
+        "#FF0A0408",
+        "#FF140810"
+      ],
+      "count": 10,
+      "minSize": 26,
+      "maxSize": 44,
+      "speed": 1.3,
+      "opacity": 0.95
+    }
+  ]
+}

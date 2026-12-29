@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FediaMorge.App/FediaMorge.App.csproj">
+      <Platform Project="x64"/>
+    </Project>
+    <Project Path="src/FediaMorge.Desktop/FediaMorge.Desktop.csproj"/>
+    <Project Path="src/FediaMorge.Common/FediaMorge.Common.csproj"/>
+    <Project Path="src/FediaMorge.Compression/FediaMorge.Compression.csproj"/>
+    <Project Path="src/FediaMorge.Audio/FediaMorge.Audio.csproj"/>
+    <Project Path="src/FediaMorge.Archives/FediaMorge.Archives.csproj"/>
+    <Project Path="src/FediaMorge.Imaging/FediaMorge.Imaging.csproj"/>
+    <Project Path="src/FediaMorge.Subtitles/FediaMorge.Subtitles.csproj"/>
+    <Project Path="src/FediaMorge.Translation/FediaMorge.Translation.csproj"/>
+    <Project Path="src/FediaMorge.Media/FediaMorge.Media.csproj"/>
+    <Project Path="src/FediaMorge.FFmpeg/FediaMorge.FFmpeg.csproj"/>
+    <Project Path="src/FediaMorge.Music/FediaMorge.Music.csproj"/>
+    <Project Path="src/FediaMorge.Skins/FediaMorge.Skins.csproj"/>
+    <Project Path="src/FediaMorge.Presentation/FediaMorge.Presentation.csproj"/>
+    <Project Path="src/FediaMorge.Shell/FediaMorge.Shell.csproj"/>
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FediaMorge.SelfTest/FediaMorge.SelfTest.csproj"/>
+  </Folder>
+</Solution>

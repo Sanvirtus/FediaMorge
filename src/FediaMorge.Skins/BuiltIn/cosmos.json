@@ -1,0 +1,94 @@
+{
+  "id": "cosmos",
+  "name": "Cosmos",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Deep space: violet and cyan nebulae, twinkling stars, shooting stars and a planet-like spinning cover.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#9B7BFF",
+    "accentText": "#BBA6FF",
+    "onAccent": "#0B0620",
+    "surface": "#A00C0A22",
+    "surfaceBorder": "#409B7BFF",
+    "layer": "#4006051A",
+    "textSecondary": "#9C99C8"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 115,
+    "gradientStops": [
+      "#020208",
+      "#090A22",
+      "#13092C",
+      "#030309"
+    ],
+    "glows": [
+      {
+        "color": "#665B2EFF",
+        "centerX": 0.78,
+        "centerY": 0.22,
+        "radius": 0.5
+      },
+      {
+        "color": "#4400C2FF",
+        "centerX": 0.18,
+        "centerY": 0.78,
+        "radius": 0.45
+      },
+      {
+        "color": "#38FF4FD8",
+        "centerX": 0.95,
+        "centerY": 0.95,
+        "radius": 0.38
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 14,
+    "controlCornerRadius": 8,
+    "buttonShape": "Round"
+  },
+  "fonts": {
+    "heading": "Segoe UI Variable Display"
+  },
+  "layout": {
+    "navigation": "Left",
+    "coverSide": "Left",
+    "transport": "BottomBar",
+    "coverShape": "Circle",
+    "spinCover": true
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Circle",
+      "motion": "Twinkle",
+      "colors": [
+        "#FFFFFFFF",
+        "#D0BBA6FF",
+        "#D0A6E8FF",
+        "#C0FFE6B0"
+      ],
+      "count": 140,
+      "minSize": 1,
+      "maxSize": 3,
+      "speed": 1,
+      "opacity": 0.95
+    },
+    {
+      "kind": "Particles",
+      "shape": "Line",
+      "motion": "Streak",
+      "colors": [
+        "#C0FFFFFF",
+        "#A0BBA6FF"
+      ],
+      "count": 3,
+      "minSize": 80,
+      "maxSize": 160,
+      "speed": 1.6,
+      "opacity": 0.8
+    }
+  ]
+}

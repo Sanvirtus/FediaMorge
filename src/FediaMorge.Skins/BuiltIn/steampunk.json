@@ -1,0 +1,90 @@
+{
+  "id": "steampunk",
+  "name": "Brass & Steam",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "A Victorian engine room: polished brass, puffs of steam, sparks and a turning cover like a gear.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#D4A04A",
+    "accentText": "#E8BC6A",
+    "onAccent": "#1A1004",
+    "surface": "#B0201408",
+    "surfaceBorder": "#60D4A04A",
+    "layer": "#50140C04",
+    "textSecondary": "#B8A080"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 120,
+    "gradientStops": [
+      "#120A04",
+      "#24160A",
+      "#3A2410",
+      "#160C05"
+    ],
+    "glows": [
+      {
+        "color": "#40D4A04A",
+        "centerX": 0.85,
+        "centerY": 0.15,
+        "radius": 0.45
+      },
+      {
+        "color": "#30B05020",
+        "centerX": 0.1,
+        "centerY": 0.9,
+        "radius": 0.5
+      }
+    ],
+    "gridColor": "#0CD4A04A",
+    "gridSpacing": 48
+  },
+  "shape": {
+    "cornerRadius": 6,
+    "controlCornerRadius": 3,
+    "buttonShape": "Soft"
+  },
+  "fonts": {
+    "text": "Cambria",
+    "heading": "Cambria",
+    "numbers": "Consolas"
+  },
+  "layout": {
+    "navigation": "Left",
+    "coverSide": "Right",
+    "transport": "UnderCover",
+    "coverShape": "Circle",
+    "spinCover": true
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Ember",
+      "colors": [
+        "#60E8DCC8",
+        "#50FFFFFF"
+      ],
+      "count": 14,
+      "minSize": 90,
+      "maxSize": 200,
+      "speed": 0.5,
+      "opacity": 0.8
+    },
+    {
+      "kind": "Particles",
+      "shape": "Circle",
+      "motion": "Ember",
+      "colors": [
+        "#FFFFC060",
+        "#FFD4A04A"
+      ],
+      "count": 24,
+      "minSize": 1.5,
+      "maxSize": 3,
+      "speed": 1.5,
+      "opacity": 0.9
+    }
+  ]
+}

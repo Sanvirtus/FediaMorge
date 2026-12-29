@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'bg'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Добавяне на файлове…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Добавяне на папка…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Отменено.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Архивът „{0}“ не може да се отвори: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Компресиране</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Компресиране</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Готово: {0}, {1}, за {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Пуснете файлове и папки тук</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Тази папка е празна</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Запазване и на двата (новите файлове получават номер)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>В тази папка вече има файлове със същите имена: {0}. Какво да се направи с тях?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Замяна на съществуващите файлове</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Пропускане и запазване на съществуващите файлове</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Някои файлове вече съществуват</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Извличане тук</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Извличане на всичко в нова папка до архива</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Извличане на избраните…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Извличане в…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Извлечено в {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Извличане… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>Файлове: {0}</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Формат</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Компресия</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Най-бърза</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Максимална</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Нормална</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Без компресия</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>По-силната компресия дава по-малки архиви, но отнема повече време</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ултра</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Променен</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Име</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>Отваряне на {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Записване като</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Компресиран размер</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Пакетиране… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Премахване от списъка</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Показване в папката</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Отваряне на папката</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Размер</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Файлове и папки</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Нагоре</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Преглед…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Отказ</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Аудиопътеки</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Преобразуването е отменено.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Готово: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Преобразуването е неуспешно: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Използване на хардуерно ускорение (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Изходен файл</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Запазване на всички</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Запазване на избраните</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Показване в папката</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Краен файл</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Автоматично: име_converted.ext до оригинала</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Пауза</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Копиране на съвместимите потоци без прекодиране (бързо)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Когато целевият контейнер поддържа наличния кодек, потокът се копира без промяна, вместо да се прекодира.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Четене на пътеките…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Качество</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Премахване на всички</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Продължаване</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Преобразуване…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Конвертиране</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Пътеки със субтитри</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 и WMV не могат да съхраняват текстови субтитри, затова запазените (и преведени) субтитри се записват като .srt файлове до преобразуваното видео.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Конвертиране в</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Преобразуване на медия</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Превод от</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Превод на субтитрите офлайн</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Превод на</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV се кодира само от процесора и при големи видеоклипове може да отнеме много време. MP4 (H.264) използва видеокартата и обикновено е в пъти по-бърз.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Възникна неочаквана грешка и Fedia Morge трябва да се затвори. Подробностите са записани в този файл: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Възникна неочаквана грешка. Можете да продължите, но ако нещо се държи странно, рестартирайте Fedia Morge. Подробностите са записани в дневника.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Отваряне на папката с дневника</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Дневникът остава на вашия компютър. Може да съдържа имена на файлове, затова го прегледайте, преди да го изпратите на някого.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Нещо се обърка</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>За това е нужна безплатната програма ffmpeg. Инсталирайте я с „{0}“ и опитайте отново.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>Субтитри SubRip</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Добавяне към микса</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Изчистване на микса</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Изберете жанр и Fedia Morge веднага композира, свири и миксира оригинална песен: без семпли, без интернет и никога една и съща. „Следваща“ създава нова песен в същия жанр. Отметнете няколко жанра и натиснете „Пускане на микса“, за да преминавате случайно между тях.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Нова песен</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Пускане на микса ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Запазване на песента</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Записано: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Запазване… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Избиране на всички</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Изненадай ме</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Акустична</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Групи</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Спокойна</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Филмова</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Електронна</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Хип-хоп</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Свят</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Балканска</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Барок</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Келтска</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Класическа</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Мрачен трилър</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Източноазиатска</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Фолк</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Героична</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Индийска</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Марш</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Средновековна</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Медитация</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Близък изток</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Ноктюрно за пиано</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Полка</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Стийл бенд</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Действителен размер (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Побиране в прозореца</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Увеличаване</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Намаляване</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Обратно към архива</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Компресиране</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Пакетиране на файлове и папки в архив</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Конвертиране</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Преобразуване на отворения файл в друг формат (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Пуснете тук изображение или видео</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Поддържа PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM и други</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Музика и радио</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Музикален плейър, плейлисти и интернет радио</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Отваряне</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Отваряне на изображение или видео (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Език, тема, меню на Explorer и модели за превод</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>„{0}“ не е поддържан файл с изображение или видео.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Добавяне на файлове</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Добавяне на папка</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Добавяне на станция</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Добавяне на URL на поток</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Баланс</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Баланс между лявата и дясната колонка (двукратно щракване за центриране)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Изчистване на плейлиста</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Моята музика</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Изтриване на плейлиста</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>Да се изтрие ли плейлистът „{0}“? Самите музикални файлове не се изтриват.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Редактиране на станцията</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Пуснете тук музикални файлове или папки или използвайте „Добавяне на файлове“.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Експортиране</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Отваряне на пълния плейър</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Генератор</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Импортиране</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Мини плейър</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Превключване към малък плейър, който остава над другите прозорци</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Нов плейлист</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Следваща</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>В ефир</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>„{0}“ не може да се възпроизведе: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Плейлист</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Име на плейлиста</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>Песни: {0} · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Плейлист</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Предишна</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Щракнете двукратно върху станция, за да я слушате. Работят връзки към потоци (.pls, .m3u) и директни потоци Icecast/Shoutcast.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Радио</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Премахване на избраните</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Премахване на станцията</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Да се премахне ли станцията „{0}“?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Преименуване на плейлиста</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Повтаряне на всички</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Без повторение</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Повтаряне на тази песен</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Търсене в плейлиста</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Разбъркване</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Описание</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Жанр</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Име на станцията</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Адрес на потока (http:// или https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Заглавие (по избор)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Аудио</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 секунди назад (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Изход от цял екран (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 секунди напред (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Цял екран (F11, Enter или среден бутон)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Зареждане на субтитрите…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Няма офлайн модел за {0} → {1}. Изтеглете го от Настройки → Офлайн превод.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Без звук</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Това видео няма четими текстови субтитри за превод.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Пускане / пауза (Интервал)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Запазване на преведените субтитри като .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Позиция</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Скорост</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Субтитри</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Изкл.</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Пътека {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Превод от</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Превод на субтитрите на</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Превежда субтитрите на вашия компютър, докато гледате. Нищо не се изпраща в интернет.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Изкл.</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Превод на субтитрите… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Субтитрите са преведени.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Записано: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Сила на звука</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · изминали {1} · остават около {2}</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · изминали {1} · изчисляване на оставащото време…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>На пауза при {0} · изминали {1}</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Отмяна на всички</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Отменено</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Затваряне на прозореца, когато всичко е готово</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Продължаване на преобразуването</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Все още се преобразуват файлове: {0}. Да се спрат ли и да се затвори ли прозорецът?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Спиране и затваряне</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Да се спре ли преобразуването?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Записано като {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Неуспешно: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Всички преобразувания са завършени</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>Преобразувани: {0}, неуспешни: {1}</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Преобразуване на {0} от {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Отваряне на файла</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Преобразуване</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Изчакване…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Относно</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge е свободен софтуер с отворен код под лиценза MIT: можете да го използвате, изучавате, променяте и споделяте, стига да запазите името на автора и текста на лиценза. Предоставя се без никаква гаранция. Използва само .NET и вградени компоненти на Windows; офлайн преводът използва моделите OPUS-MT на Хелзинкския университет (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Автор: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Настройки за преобразуване</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Език на субтитрите без езиков етикет</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Изтегляне</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Изтегляне на всички езици</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Отменено, изтеглени модели: {0}.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Готово. Изтеглени модели: {0}; езикови двойки, които OPUS-MT не предлага: {1}.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Всички езикови модели вече са инсталирани.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Да се изтеглят ли езиковите модели ({0}, общо около {1} GB)? Може да отнеме много време; можете да отмените по всяко време и да запазите вече изтегленото.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Модели между английски и всеки език в двете посоки: така субтитрите могат да се превеждат офлайн между произволни два езика</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Изтеглянето е отменено.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Моделът {0} → {1} е инсталиран.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Изтегляне на модел</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Изтегляне на модела {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Изтегляне на модел {0} от {1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Общи</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Инсталирани модели</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Език</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>Лиценз MIT</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Лицензи на трети страни</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Минимизиране в областта за уведомяване</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>При минимизиране прозорецът се скрива до часовника; музиката продължава, а менюто на иконата предлага Пускане/Пауза, Следваща и Предишна.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Папка с модели</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Все още няма инсталирани модели за превод.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Отваряне на папката</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Едновременни преобразувания на заден план</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>„Отваряне във Fedia Morge“ и „Извличане тук“ за архиви</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Архиви</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Аудиоформати в менюто</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>„Добавяне към архив“ за всеки файл и папка</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Формати на изображения в менюто</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Контекстно меню на Explorer</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Добавя „Конвертиране в“ в менюто на десния бутон за изображения, видео и музика, „Отваряне във Fedia Morge“ и „Извличане тук“ за архиви и „Добавяне към архив“ за всеки файл и папка. Преобразуването става на заден план, а новият файл се записва до оригинала. В Windows 11 командите са в „Показване на още опции“.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Показване на „Конвертиране в“ в менюто на десния бутон</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Видеоформати в менюто</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Изходен код в GitHub</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Тема</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Настройки</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Офлайн превод</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge превежда субтитри със собствена невронна система, която работи изцяло на вашия компютър. За всяка езикова двойка е нужен модел (около 300–950 MB), който се изтегля еднократно от Hugging Face. Двойките без пряк модел се превеждат през английски.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Добавяне към архив (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Конвертиране в</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Извличане тук (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Отваряне във Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>вграден</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>от {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Създаване на собствен</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Копира активния скин в нов, който можете да редактирате</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Изтриване на скина</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>Да се изтрие ли скинът „{0}“? Папката му ще бъде премахната.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Скинът променя целия вид на Fedia Morge: цветове, фон, форми, шрифтове и разположение на бутоните. Щракнете върху скин, за да го включите. Вашите скинове са в папката със скинове, всеки в своя папка с файл skin.json; промените се виждат веднага.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Как се прави скин</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Инсталиране на скин…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Име на вашия скин</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Отваряне на папката със скинове</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Скинове</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Тъмна</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Светла</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Използване на настройката на Windows</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Използване на настройката на системата</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>Преобразувани файлове: {0}</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Конвертирането завърши</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Показване в папката</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Изход</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Отваряне на Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Пауза</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Пускане</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Затваряне</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Минимизиране</value>
+  </data>
+</root>

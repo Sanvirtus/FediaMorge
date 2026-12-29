@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'am'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>ፋይሎች ጨምር…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>አቃፊ ጨምር…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>ተሰርዟል።</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>ማህደሩን “{0}” መክፈት አልተቻለም: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>ጨምቅ</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>ጨምቅ</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>ተጠናቋል: {0}፣ {1}፣ በ{2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>ፋይሎችን እና አቃፊዎችን እዚህ ጣል</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>ይህ አቃፊ ባዶ ነው</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>ሁለቱንም አቆይ (አዲስ ፋይሎች ቁጥር ይሰጣቸዋል)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>ተመሳሳይ ስም ያላቸው ፋይሎች በዚህ አቃፊ ውስጥ አስቀድመው አሉ: {0}። ምን ይደረግ?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>ያሉትን ፋይሎች ተካ</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>ዝለል እና ያሉትን ፋይሎች አቆይ</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>አንዳንድ ፋይሎች አስቀድመው አሉ</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>እዚህ አውጣ</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>ሁሉንም ከማህደሩ አጠገብ ወዳለ አዲስ አቃፊ አውጣ</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>የተመረጡትን አውጣ…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>ወደ… አውጣ</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>ወደ {0} ወጥቷል</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>በማውጣት ላይ… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} ፋይሎች</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>ቅርጸት</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>መጨመቅ</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>በጣም ፈጣን</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>ከፍተኛ</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>መደበኛ</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>ማከማቸት ብቻ (ያለ መጨመቅ)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>ጠንካራ መጨመቅ ትንሽ ማህደር ይፈጥራል ግን ብዙ ጊዜ ይወስዳል</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>እጅግ ከፍተኛ</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>የተሻሻለበት</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>ስም</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>{0} በመክፈት ላይ…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>አስቀምጥ እንደ</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>የተጨመቀ</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>በማሸግ ላይ… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>ከዝርዝሩ አስወግድ</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>በአቃፊ ውስጥ አሳይ</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>አቃፊ ክፈት</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>መጠን</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>ፋይሎች እና አቃፊዎች</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>ወደ ላይ</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>አስስ…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>ሰርዝ</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>የድምፅ ትራኮች</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>ልወጣው ተሰርዟል።</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>ተጠናቋል: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>ልወጣው አልተሳካም: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>የሃርድዌር ማፋጠን ተጠቀም (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>ምንጭ ፋይል</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>ሁሉንም አቆይ</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>የተመረጡትን አቆይ</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>በአቃፊ ውስጥ አሳይ</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>የውጤት ፋይል</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>ራስ-ሰር: ከምንጩ አጠገብ ስም_converted.ext</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>ለአፍታ አቁም</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>ተኳሃኝ ዥረቶችን ዳግም ሳትመሰጥር ቅዳ (ፈጣን)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>መድረሻው ቅርጸት ያለውን ኮዴክ የሚቀበል ከሆነ ዥረቱ ዳግም ከመመስጠር ይልቅ እንዳለ ይቀዳል።</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>ትራኮችን በማንበብ ላይ…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>ጥራት</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>ሁሉንም አስወግድ</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>ቀጥል</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>በመቀየር ላይ…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>ቀይር</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>የንዑስ ርዕስ ትራኮች</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 እና WMV የጽሑፍ ንዑስ ርዕሶችን መያዝ አይችሉም፣ ስለዚህ የቆዩት (እና የተተረጎሙት) ንዑስ ርዕሶች ከተቀየረው ቪዲዮ አጠገብ እንደ .srt ፋይሎች ይቀመጣሉ።</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>ቀይር ወደ</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>ሚዲያ ቀይር</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>ከዚህ ቋንቋ ተርጉም</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>ንዑስ ርዕሶችን ከመስመር ውጭ ተርጉም</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>ወደዚህ ቋንቋ ተርጉም</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV የሚመሰጠረው በCPU ብቻ ነው፤ ለትላልቅ ቪዲዮዎች ረጅም ጊዜ ሊወስድ ይችላል። MP4 (H.264) የግራፊክስ ካርዱን ይጠቀማል፤ አብዛኛውን ጊዜ በብዙ እጥፍ ፈጣን ነው።</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>ያልተጠበቀ ስህተት ተከስቷል፤ Fedia Morge መዘጋት አለበት። ዝርዝሩ በዚህ ፋይል ተቀምጧል: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>ያልተጠበቀ ስህተት ተከስቷል። መቀጠል ይችላሉ፣ ግን እንግዳ ነገር ካዩ Fedia Morge ን ዳግም ያስጀምሩ። ዝርዝሩ በምዝግብ ማስታወሻው ተቀምጧል።</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>የምዝግብ ማስታወሻ አቃፊ ክፈት</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>ምዝግብ ማስታወሻው በእርስዎ PC ላይ ብቻ ይቆያል። የፋይል ስሞች ሊኖሩት ስለሚችል ለማንም ከመላክዎ በፊት ይመልከቱት።</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>የሆነ ችግር ተፈጥሯል</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>ይህ ነፃውን ffmpeg ፕሮግራም ይፈልጋል። በ"{0}" ይጫኑትና እንደገና ይሞክሩ።</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>የSubRip ንዑስ ርዕሶች</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>ወደ ድብልቁ ጨምር</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>ድብልቁን አጽዳ</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>ዘውግ ይምረጡ፤ Fedia Morge ወዲያውኑ አዲስ ዘፈን ይደርሳል፣ ይጫወታል እና ያቀላቅላል: ያለ ናሙና፣ ያለ በይነመረብ፣ በፍጹም አይደገምም። “ቀጣይ” በተመሳሳይ ዘውግ አዲስ ዘፈን ይጽፋል። ብዙ ዘውጎችን ምልክት አድርገው “ድብልቁን አጫውት” ን ሲጫኑ በዘፈቀደ ይቀያየራል።</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>አዲስ ዘፈን</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>ድብልቁን አጫውት ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>ዘፈኑን አስቀምጥ</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>ተቀምጧል: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>በማስቀመጥ ላይ… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>ሁሉንም ምረጥ</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>አስገርመኝ</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>አኮስቲክ</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>ባንዶች</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>ዘና የሚያደርግ</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>የፊልም ሙዚቃ</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>ኤሌክትሮኒክ</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>ሂፕ-ሆፕ</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>ዓለም</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>ባልካን</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>ባሮክ</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>ኬልቲክ</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>የምዕራባውያን ክላሲካል</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>ጨለማ ትሪለር</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>ምሥራቅ እስያ</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>የህዝብ ሙዚቃ</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>ጀግናዊ</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>የህንድ</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>ማርሽ</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>የመካከለኛው ዘመን</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>ማሰላሰል</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>መካከለኛው ምሥራቅ</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>የፒያኖ ኖክተርን</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>ፖልካ</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>ስቲል ባንድ</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>ትክክለኛ መጠን (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>ከመስኮቱ ጋር አስማማ</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>አጉላ</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>አሳንስ</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>ወደ ማህደሩ ተመለስ</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>ጨምቅ</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>ፋይሎችን እና አቃፊዎችን ወደ ማህደር አሽግ</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>ቀይር</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>የተከፈተውን ፋይል ወደ ሌላ ቅርጸት ቀይር (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>ምስል ወይም ቪዲዮ እዚህ ይጣሉ</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM እና ሌሎችን ይደግፋል</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>ሙዚቃ እና ሬዲዮ</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>የሙዚቃ ማጫወቻ፣ አጫዋች ዝርዝሮች እና የበይነመረብ ሬዲዮ</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>ክፈት</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>ምስል ወይም ቪዲዮ ክፈት (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>ቅንብሮች</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>ቋንቋ፣ ገጽታ፣ የExplorer ምናሌ እና የትርጉም ሞዴሎች</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>“{0}” የሚደገፍ የምስል ወይም የቪዲዮ ፋይል አይደለም።</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>ፋይሎች ጨምር</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>አቃፊ ጨምር</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>ጣቢያ ጨምር</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>የዥረት URL ጨምር</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>ሚዛን</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>የግራ እና ቀኝ ድምፅ ማጉያ ሚዛን (መሃል ለማድረግ ሁለቴ ጠቅ ያድርጉ)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>አጫዋች ዝርዝሩን ባዶ አድርግ</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>የእኔ ሙዚቃ</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>አጫዋች ዝርዝር ሰርዝ</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>አጫዋች ዝርዝሩ “{0}” ይሰረዝ? የሙዚቃ ፋይሎቹ አይሰረዙም።</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>ጣቢያ አርትዕ</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>የሙዚቃ ፋይሎችን ወይም አቃፊዎችን እዚህ ጣል፣ ወይም “ፋይሎች ጨምር” ን ተጠቀም።</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>ወደ ውጭ ላክ</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>ሙሉ ማጫወቻውን ክፈት</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>አመንጪ</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>አስመጣ</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>ትንሽ ማጫወቻ</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>ከሌሎች መስኮቶች በላይ ወደሚቆይ ትንሽ ማጫወቻ ቀይር</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>አዲስ አጫዋች ዝርዝር</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>ቀጣይ</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>በስርጭት ላይ</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>“{0}” ን ማጫወት አልተቻለም: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>አጫዋች ዝርዝር</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>የአጫዋች ዝርዝር ስም</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} ትራኮች · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>አጫዋች ዝርዝር</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>ቀዳሚ</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>ለማዳመጥ ጣቢያውን ሁለቴ ጠቅ ያድርጉ። የዥረት አገናኞች (.pls, .m3u) እና ቀጥተኛ የIcecast/Shoutcast ዥረቶች ይሰራሉ።</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>ሬዲዮ</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>የተመረጡትን አስወግድ</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>ጣቢያ አስወግድ</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>ጣቢያው “{0}” ይወገድ?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>አጫዋች ዝርዝሩን ዳግም ሰይም</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>ሁሉንም ድገም</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>አትድገም</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>ይህን ትራክ ድገም</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>በአጫዋች ዝርዝሩ ፈልግ</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>በውዝ</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>መግለጫ</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>ዘውግ</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>የጣቢያ ስም</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>የዥረት አድራሻ (http:// ወይም https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>ርዕስ (አማራጭ)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>ድምፅ</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 ሰከንድ ወደ ኋላ (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>ከሙሉ ማያ ገጽ ውጣ (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 ሰከንድ ወደ ፊት (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>ሙሉ ማያ ገጽ (F11, Enter ወይም የመሃል ጠቅታ)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>ንዑስ ርዕሶችን በመጫን ላይ…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>ለ{0} → {1} ከመስመር ውጭ ሞዴል የለም። በቅንብሮች → ከመስመር ውጭ ትርጉም ያውርዱ።</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>ድምፅ አጥፋ</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>ይህ ቪዲዮ ሊተረጎም የሚችል የጽሑፍ ንዑስ ርዕስ የለውም።</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>አጫውት / ለአፍታ አቁም (Space)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>የተተረጎሙትን ንዑስ ርዕሶች እንደ .srt አስቀምጥ</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>ቦታ</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>ፍጥነት</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>ንዑስ ርዕሶች</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>ጠፍቷል</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>ትራክ {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>ከዚህ ቋንቋ ተርጉም</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>ንዑስ ርዕሶችን ተርጉም ወደ</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>እየተመለከቱ ሳለ ንዑስ ርዕሶችን በእርስዎ PC ላይ ይተረጉማል። ወደ በይነመረብ ምንም አይላክም።</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>ጠፍቷል</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>ንዑስ ርዕሶችን በመተርጎም ላይ… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>ንዑስ ርዕሶች ተተርጉመዋል።</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>ተቀምጧል: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>የድምፅ መጠን</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} አልፏል · ወደ {2} ገደማ ቀርቷል</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} አልፏል · የቀረውን ጊዜ በመገመት ላይ…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>በ{0} ላይ ቆሟል · {1} አልፏል</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>ሁሉንም ሰርዝ</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>ተሰርዟል</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>ሁሉም ሲጠናቀቅ ይህን መስኮት ዝጋ</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>መቀየሩን ቀጥል</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>ፋይሎች አሁንም በመቀየር ላይ ናቸው: {0}። ይቁሙና መስኮቱ ይዘጋ?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>አቁም እና ዝጋ</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>መቀየሩ ይቁም?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>እንደ {0} ተቀምጧል · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>አልተሳካም: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>ሁሉም ልወጣዎች ተጠናቀዋል</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} ተቀይረዋል፣ {1} አልተሳኩም</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>ከ{1} ውስጥ {0} በመቀየር ላይ</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>ፋይል ክፈት</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — በመቀየር ላይ</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>በመጠበቅ ላይ…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>ስለ</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge በMIT ፈቃድ ስር ያለ ነፃ ክፍት ምንጭ ሶፍትዌር ነው: የደራሲውን ስም እና የፈቃዱን ጽሑፍ እስከጠበቁ ድረስ ሊጠቀሙበት፣ ሊያጠኑት፣ ሊቀይሩት እና ሊያጋሩት ይችላሉ። ምንም ዋስትና የለውም። .NET እና አብሮ የተሰሩ የWindows ክፍሎችን ብቻ ይጠቀማል፤ ከመስመር ውጭ ትርጉም የሄልሲንኪ ዩኒቨርሲቲ OPUS-MT ሞዴሎችን (CC BY 4.0) ይጠቀማል።</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>ደራሲ: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>የልወጣ ነባሪዎች</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>የቋንቋ መለያ የሌላቸው ንዑስ ርዕሶች ቋንቋ</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>አውርድ</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>ሁሉንም ቋንቋዎች አውርድ</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>ከ{0} ሞዴሎች በኋላ ተሰርዟል።</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>ተጠናቋል: {0} ሞዴሎች ወርደዋል፤ {1} የቋንቋ ጥንዶች በOPUS-MT አይገኙም።</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>ሁሉም የቋንቋ ሞዴሎች አስቀድመው ተጭነዋል።</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>{0} የቋንቋ ሞዴሎች፣ በአጠቃላይ ወደ {1} GB ገደማ፣ ይውረዱ? ረጅም ጊዜ ሊወስድ ይችላል፤ በማንኛውም ጊዜ መሰረዝ ይችላሉ፣ የወረደው ይቆያል።</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>በእንግሊዝኛ እና በእያንዳንዱ ቋንቋ መካከል በሁለቱም አቅጣጫ ያሉ ሞዴሎች: ከዚያ በማንኛውም ሁለት ቋንቋዎች መካከል ንዑስ ርዕሶችን ከመስመር ውጭ መተርጎም ይቻላል</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>ማውረዱ ተሰርዟል።</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>ሞዴሉ {0} → {1} ተጭኗል።</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>ሞዴል አውርድ</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>ሞዴሉን {0} → {1} በማውረድ ላይ…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>ከ{1} ውስጥ ሞዴል {0} በማውረድ ላይ: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>አጠቃላይ</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>የተጫኑ ሞዴሎች</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>ቋንቋ</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>የMIT ፈቃድ</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>የሶስተኛ ወገን ፈቃዶች</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>ወደ ማሳወቂያ አካባቢ አሳንስ</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>ሲያንስ መስኮቱ ከሰዓቱ አጠገብ ይደበቃል፤ ሙዚቃው ይቀጥላል፣ የአዶው ምናሌም አጫውት/ለአፍታ አቁም፣ ቀጣይ እና ቀዳሚ አለው።</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>የሞዴሎች አቃፊ</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>እስካሁን ምንም የትርጉም ሞዴል አልተጫነም።</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>አቃፊ ክፈት</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>በዳራ በአንድ ጊዜ የሚደረጉ ልወጣዎች</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>“በFedia Morge ክፈት” እና “እዚህ አውጣ” በማህደሮች ላይ</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>ማህደሮች</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>በምናሌው ውስጥ የድምፅ ቅርጸቶች</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>“ወደ ማህደር ጨምር” በእያንዳንዱ ፋይል እና አቃፊ ላይ</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>በምናሌው ውስጥ የምስል ቅርጸቶች</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>የExplorer አውድ ምናሌ</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>በምስሎች፣ ቪዲዮዎች እና ሙዚቃ የቀኝ ጠቅታ ምናሌ ላይ “ቀይር ወደ”፣ በማህደሮች ላይ “በFedia Morge ክፈት” እና “እዚህ አውጣ”፣ በእያንዳንዱ ፋይል እና አቃፊ ላይ “ወደ ማህደር ጨምር” ይጨምራል። ልወጣው በዳራ ይሰራል፤ አዲሱ ፋይል ከዋናው አጠገብ ይቀመጣል። በWindows 11 እነዚህ “Show more options” ስር ይገኛሉ።</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>“ቀይር ወደ” ን በቀኝ ጠቅታ ምናሌ አሳይ</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>በምናሌው ውስጥ የቪዲዮ ቅርጸቶች</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>የምንጭ ኮድ በGitHub</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>ገጽታ</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>ቅንብሮች</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>ከመስመር ውጭ ትርጉም</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge ሙሉ በሙሉ በእርስዎ PC ላይ በሚሰራ በራሱ የነርቭ ትርጉም ሞተር ንዑስ ርዕሶችን ይተረጉማል። እያንዳንዱ የቋንቋ ጥንድ ከHugging Face አንድ ጊዜ የሚወርድ ሞዴል (ወደ 300–950 MB ገደማ) ያስፈልገዋል። ቀጥተኛ ሞዴል የሌላቸው ጥንዶች በእንግሊዝኛ በኩል ይተረጎማሉ።</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>ወደ ማህደር ጨምር (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>ቀይር ወደ</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>እዚህ አውጣ (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>በFedia Morge ክፈት</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>አብሮ የተሰራ</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>በ{0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>የራሴን ፍጠር</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>ገባሪውን ገጽታ ሊያርትዑት ወደሚችሉት አዲስ ገጽታ ይቀዳል</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>ገጽታ ሰርዝ</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>ገጽታው “{0}” ይሰረዝ? አቃፊው ይወገዳል።</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>ገጽታ የFedia Morge ን አጠቃላይ መልክ ይቀይራል: ቀለሞች፣ ዳራ፣ ቅርጾች፣ ቅርጸ-ቁምፊዎች እና የመቆጣጠሪያዎች ቦታ። ለመቀየር ገጽታውን ጠቅ ያድርጉ። የራስዎ ገጽታዎች በገጽታዎች አቃፊ ውስጥ ናቸው፣ እያንዳንዱ skin.json ያለው የራሱ አቃፊ አለው፤ ለውጦች ወዲያውኑ ይታያሉ።</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>ገጽታ እንዴት እንደሚሰራ</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>ገጽታ ጫን…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>የገጽታዎ ስም</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>የገጽታዎች አቃፊ ክፈት</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>ገጽታዎች</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>ጨለማ</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>ብሩህ</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>የWindows ቅንብርን ተጠቀም</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>የስርዓቱን ቅንብር ተጠቀም</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} ፋይሎች ተቀይረዋል</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>መቀየር ተጠናቋል</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>በአቃፊ ውስጥ አሳይ</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>ውጣ</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Fedia Morge ን ክፈት</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>ለአፍታ አቁም</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>አጫውት</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>ዝጋ</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>አሳንስ</value>
+  </data>
+</root>

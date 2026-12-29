@@ -1,0 +1,22 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<Window
+    x:Class="FediaMorge.Desktop.Views.PromptWindow"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    Width="460" SizeToContent="Height" CanResize="False" ShowInTaskbar="False" WindowStartupLocation="CenterOwner">
+
+    <StackPanel Margin="20" Spacing="12">
+        <TextBlock x:Name="Message" TextWrapping="Wrap" />
+        <StackPanel x:Name="Fields" Spacing="10" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+            <Button x:Name="Accept" Classes="accent" IsDefault="True" Content="{helpers:Loc Common_OK}"
+                    Click="OnAcceptClick" />
+            <Button IsCancel="True" Content="{helpers:Loc Common_Cancel}" Click="OnCancelClick" />
+        </StackPanel>
+    </StackPanel>
+</Window>

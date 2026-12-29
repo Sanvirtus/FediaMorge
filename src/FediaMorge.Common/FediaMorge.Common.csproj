@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Shared by every feature: settings, localization, application paths, the format catalog and conversion results. -->
+  <Import Project="..\FediaMorge.Library.props"/>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Common.Enums"/>
+    <Using Include="FediaMorge.Common.Models"/>
+    <Using Include="FediaMorge.Common.Interfaces"/>
+  </ItemGroup>
+
+</Project>

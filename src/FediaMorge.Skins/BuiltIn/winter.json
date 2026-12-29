@@ -1,0 +1,96 @@
+{
+  "id": "winter",
+  "name": "Winter Frost",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "A bright frosty morning: pale ice blue, snowflakes tumbling down and the odd sparkle.",
+  "baseTheme": "Light",
+  "colors": {
+    "accent": "#2A7FD4",
+    "accentText": "#1C63AE",
+    "onAccent": "#FFFFFF",
+    "surface": "#B8FFFFFF",
+    "surfaceBorder": "#402A7FD4",
+    "layer": "#60F4F9FF",
+    "textSecondary": "#4E6A85"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 90,
+    "gradientStops": [
+      "#E8F2FC",
+      "#D6E8F8",
+      "#C4DAF0"
+    ],
+    "glows": [
+      {
+        "color": "#80FFFFFF",
+        "centerX": 0.2,
+        "centerY": 0.1,
+        "radius": 0.5
+      },
+      {
+        "color": "#3088B8F0",
+        "centerX": 0.85,
+        "centerY": 0.9,
+        "radius": 0.5
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 10,
+    "controlCornerRadius": 6,
+    "buttonShape": "Round"
+  },
+  "layout": {
+    "navigation": "Top",
+    "coverSide": "Left",
+    "transport": "UnderCover",
+    "coverShape": "Rounded"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Snowflake",
+      "motion": "Fall",
+      "colors": [
+        "#E07FB0E0",
+        "#D09CC4EC",
+        "#F0FFFFFF"
+      ],
+      "count": 36,
+      "minSize": 8,
+      "maxSize": 20,
+      "speed": 0.8,
+      "opacity": 0.9
+    },
+    {
+      "kind": "Particles",
+      "shape": "Circle",
+      "motion": "Fall",
+      "colors": [
+        "#C08FB8E0",
+        "#E0FFFFFF"
+      ],
+      "count": 80,
+      "minSize": 2,
+      "maxSize": 5,
+      "speed": 1,
+      "opacity": 0.85
+    },
+    {
+      "kind": "Particles",
+      "shape": "Star",
+      "motion": "Twinkle",
+      "colors": [
+        "#C02A7FD4",
+        "#E0FFFFFF"
+      ],
+      "count": 12,
+      "minSize": 6,
+      "maxSize": 12,
+      "speed": 0.8,
+      "opacity": 0.8
+    }
+  ]
+}

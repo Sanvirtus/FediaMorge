@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'zh-Hant'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>新增檔案…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>新增資料夾…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>已取消。</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>無法開啟壓縮檔「{0}」：{1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>壓縮</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>壓縮</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>完成：{0}，{1}，耗時 {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>將檔案和資料夾拖放到這裡</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>此資料夾是空的</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>保留兩者（新檔案會加上編號）</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>此資料夾中已有同名檔案：{0}。要如何處理？</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>取代現有檔案</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>略過並保留現有檔案</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>部分檔案已存在</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>解壓縮到這裡</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>將全部內容解壓縮到壓縮檔旁的新資料夾</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>解壓縮選取項目…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>解壓縮到…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>已解壓縮到 {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>正在解壓縮… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} 個檔案</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>格式</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>壓縮</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>最快</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>最大</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>標準</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>僅儲存（不壓縮）</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>壓縮越強，壓縮檔越小，但需要更久時間</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>極致</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>修改時間</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>名稱</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>正在開啟 {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>另存新檔</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>壓縮後</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>正在壓縮… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>從清單移除</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>在資料夾中顯示</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>開啟資料夾</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>檔案和資料夾</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>向上</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>瀏覽…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>音軌</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>轉換已取消。</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>完成：{0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>轉換失敗：{0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>使用硬體加速（GPU）</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>來源檔案</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>全部保留</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>保留選取項目</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>在資料夾中顯示</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>輸出檔案</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>自動：在來源檔案旁產生 名稱_converted.ext</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>暫停</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>直接複製相容的串流，不重新編碼（快速）</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>如果目標容器支援現有編解碼器，會原樣複製該串流，而不重新編碼。</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>正在讀取軌道…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>品質</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>全部移除</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>繼續</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>正在轉換…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>轉換</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>字幕軌</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 和 WMV 無法儲存文字字幕，因此保留（和翻譯）的字幕會以 .srt 檔案儲存在轉換後的影片旁。</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>轉換為</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>轉換媒體</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>來源語言</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>離線翻譯字幕</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>目標語言</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV 只能以 CPU 編碼，大型影片可能需要很久。MP4 (H.264) 使用顯示卡，通常快上許多倍。</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>發生未預期的錯誤，Fedia Morge 必須關閉。詳細資料已儲存到此檔案：{0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>發生未預期的錯誤。您可以繼續使用，但若有異常，請重新啟動 Fedia Morge。詳細資料已儲存到記錄檔。</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>開啟記錄檔資料夾</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>記錄檔只保存在您的電腦上。其中可能包含檔案名稱，傳送給他人前請先檢查。</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>發生問題</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>此功能需要免費程式 ffmpeg。請使用「{0}」安裝後再試一次。</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip 字幕</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>加入混音</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>清空混音</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>選擇一種曲風，Fedia Morge 就會立即創作、演奏並混音一首原創歌曲：不用取樣，不需網路，絕不重複。「下一首」會以相同曲風創作新歌。勾選多種曲風並按「播放混音」，即可在它們之間隨機切換。</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>新歌曲</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>播放混音 ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>儲存歌曲</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>已儲存：{0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>正在儲存… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>全選</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>給我驚喜</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>原聲</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>樂團</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>放鬆</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>電影配樂</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>電子</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>嘻哈</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>世界</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>巴爾幹</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>巴洛克</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>凱爾特</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>古典</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>黑暗驚悚</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>東亞</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>民謠</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>英雄史詩</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>印度</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>進行曲</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>中世紀</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>冥想</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>中東</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>鋼琴夜曲</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>波爾卡</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>鋼鼓樂隊</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>實際大小（100 %）</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>符合視窗大小</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>放大</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>縮小</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>返回壓縮檔</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>壓縮</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>將檔案和資料夾打包成壓縮檔</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>轉換</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>將開啟的檔案轉換為其他格式 (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>將圖片或影片拖放到這裡</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>支援 PNG、JPEG、WebP、HEIC、AVIF、GIF、TIFF、MP4、MKV、MOV、AVI、WMV、WebM 等格式</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>音樂與電台</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>音樂播放器、播放清單和網路電台</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>開啟</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>開啟圖片或影片 (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>語言、佈景主題、檔案總管選單和翻譯模型</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>「{0}」不是支援的圖片或影片檔案。</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>新增檔案</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>新增資料夾</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>新增電台</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>新增串流網址</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>平衡</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>左右喇叭平衡（按兩下置中）</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>清空播放清單</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>我的音樂</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>刪除播放清單</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>要刪除播放清單「{0}」嗎？音樂檔案本身不會被刪除。</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>編輯電台</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>將音樂檔案或資料夾拖放到這裡，或使用「新增檔案」。</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>匯出</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>開啟完整播放器</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>產生器</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>匯入</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>迷你播放器</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>切換到保持在其他視窗上方的小型播放器</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>新增播放清單</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>下一首</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>播出中</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>無法播放「{0}」：{1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>播放清單</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>播放清單名稱</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} 首 · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>播放清單</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>上一首</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>按兩下電台即可收聽。支援串流連結（.pls、.m3u）和 Icecast/Shoutcast 直接串流。</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>電台</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>移除選取項目</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>移除電台</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>要移除電台「{0}」嗎？</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>重新命名播放清單</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>全部重複</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>不重複</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>重複此曲目</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>搜尋播放清單</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>隨機播放</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>說明</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>曲風</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>電台名稱</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>串流位址（http:// 或 https://）</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>標題（選填）</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>音訊</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>倒退 10 秒 (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>結束全螢幕 (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>快轉 10 秒 (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>全螢幕（F11、Enter 或滑鼠中鍵）</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>正在載入字幕…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>沒有 {0} → {1} 的離線模型。請在 設定 → 離線翻譯 中下載。</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>靜音</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>此影片沒有可翻譯的文字字幕。</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>播放 / 暫停（空白鍵）</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>將翻譯後的字幕儲存為 .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>字幕</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>關閉</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>軌道 {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>來源語言</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>將字幕翻譯為</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>在您觀看時於本機翻譯字幕，不會傳送任何內容到網際網路。</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>關閉</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>正在翻譯字幕… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>字幕已翻譯。</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>已儲存：{0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>音量</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · 已過 {1} · 約剩 {2}</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · 已過 {1} · 正在估算剩餘時間…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>已暫停於 {0} · 已過 {1}</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>全部取消</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>已取消</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>全部完成後關閉此視窗</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>繼續轉換</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>仍有檔案正在轉換：{0}。要停止並關閉視窗嗎？</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>停止並關閉</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>要停止轉換嗎？</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>已儲存為 {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>失敗：{0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>所有轉換均已完成</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} 個已轉換，{1} 個失敗</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>正在轉換 {0} / {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>開啟檔案</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — 正在轉換</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>正在等待…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>關於</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge 是自由開放原始碼軟體，採用 MIT 授權：只要保留作者姓名和授權條款文字，您就可以使用、研究、修改和分享它。本軟體不提供任何擔保。它只使用 .NET 和 Windows 內建元件；離線翻譯使用赫爾辛基大學的 OPUS-MT 模型 (CC BY 4.0)。</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>作者：{0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>轉換預設值</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>無語言標記字幕的語言</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>下載</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>下載所有語言</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>已在 {0} 個模型後取消。</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>完成：已下載 {0} 個模型；OPUS-MT 未提供 {1} 組語言。</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>所有語言模型均已安裝。</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>要下載 {0} 個語言模型（共約 {1} GB）嗎？這可能需要很久；您可以隨時取消，已下載的內容會保留。</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>英語與每種語言之間的雙向模型：之後即可在任兩種語言之間離線翻譯字幕</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>下載已取消。</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>模型 {0} → {1} 已安裝。</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>下載模型</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>正在下載模型 {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>正在下載模型 {0} / {1}：{2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>一般</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>已安裝的模型</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>語言</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>MIT 授權</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>第三方授權</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>最小化到通知區域</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>視窗最小化後會隱藏到時鐘旁；音樂繼續播放，圖示選單提供播放/暫停、下一首和上一首。</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>模型資料夾</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>尚未安裝翻譯模型。</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>開啟資料夾</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>同時進行的背景轉換數</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>在壓縮檔上顯示「用 Fedia Morge 開啟」和「解壓縮到這裡」</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>壓縮檔</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>選單中的音訊格式</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>在所有檔案和資料夾上顯示「加入壓縮檔」</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>選單中的圖片格式</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>檔案總管右鍵選單</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>在圖片、影片和音樂的右鍵選單加入「轉換為」，在壓縮檔加入「用 Fedia Morge 開啟」和「解壓縮到這裡」，在所有檔案和資料夾加入「加入壓縮檔」。轉換在背景執行，新檔案儲存在原始檔案旁。在 Windows 11 中，這些命令位於「顯示其他選項」下。</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>在右鍵選單中顯示「轉換為」</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>選單中的影片格式</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>GitHub 上的原始碼</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>主題</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>離線翻譯</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge 使用自有的神經翻譯引擎翻譯字幕，完全在您的電腦上執行。每組語言需要一個模型（約 300–950 MB），只需從 Hugging Face 下載一次。沒有直接模型的語言組合會透過英語翻譯。</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>加入壓縮檔 (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>轉換為</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>解壓縮到這裡 (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>用 Fedia Morge 開啟</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>內建</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>作者：{0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>建立我的面板</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>將目前的面板複製為可編輯的新面板</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>刪除面板</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>要刪除面板「{0}」嗎？其資料夾將被移除。</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>面板會改變 Fedia Morge 的整體外觀：色彩、背景、形狀、字型和控制項位置。按一下面板即可切換。您自己的面板存放在面板資料夾中，每個面板一個資料夾，內含 skin.json；修改會立即生效。</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>如何製作面板</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>安裝面板…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>面板名稱</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>開啟面板資料夾</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>面板</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>淺色</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>使用 Windows 設定</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>使用系統設定</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>已轉換 {0} 個檔案</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>轉換完成</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>在資料夾中顯示</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>結束</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>開啟 Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>暫停</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>播放</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>關閉</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>最小化</value>
+  </data>
+</root>

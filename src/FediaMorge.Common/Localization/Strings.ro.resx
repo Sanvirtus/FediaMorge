@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'ro'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Adaugă fișiere…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Adaugă folder…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Anulat.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Arhiva „{0}” nu poate fi deschisă: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Comprimă</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Comprimă</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Gata: {0}, {1}, în {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Trageți aici fișiere și foldere</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Acest folder este gol</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Păstrează ambele (fișierele noi primesc un număr)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>În acest folder există deja fișiere cu aceleași nume: {0}. Ce se întâmplă cu ele?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Înlocuiește fișierele existente</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Omite și păstrează fișierele existente</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Unele fișiere există deja</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Extrage aici</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Extrage totul într-un folder nou lângă arhivă</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Extrage selecția…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Extrage în…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Extras în {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Se extrage… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} fișiere</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Comprimare</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Cea mai rapidă</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Maximă</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Normală</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Stocare (fără comprimare)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>O comprimare mai puternică creează arhive mai mici, dar durează mai mult</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Modificat</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Nume</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>Se deschide {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Salvare ca</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Împachetat</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Se împachetează… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Elimină din listă</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Afișează în folder</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Deschide folderul</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Dimensiune</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Fișiere și foldere</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Sus</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Răsfoiește…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Anulează</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Piste audio</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Conversia a fost anulată.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Gata: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Conversia a eșuat: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Folosește accelerarea hardware (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Fișier sursă</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Păstrează toate</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Păstrează selecția</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Afișează în folder</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Fișier rezultat</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Automat: nume_converted.ext lângă original</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Pauză</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Copiază fluxurile compatibile fără recodare (rapid)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Când containerul țintă acceptă codecul existent, fluxul este copiat neschimbat în loc să fie recodat.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Se citesc pistele…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Calitate</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Elimină toate</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Continuă</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Se convertește…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Convertește</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Piste de subtitrare</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 și WMV nu pot stoca subtitrări text, așa că subtitrările păstrate (și traduse) se salvează ca fișiere .srt lângă videoclipul convertit.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Convertește în</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Convertește media</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Tradu din</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Tradu subtitrările offline</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Tradu în</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV este codat doar de procesor și poate dura mult pentru videoclipuri mari. MP4 (H.264) folosește placa grafică și este de obicei de multe ori mai rapid.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>A apărut o eroare neașteptată și Fedia Morge trebuie să se închidă. Detaliile au fost salvate în acest fișier: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>A apărut o eroare neașteptată. Puteți continua, dar dacă ceva se comportă ciudat, reporniți Fedia Morge. Detaliile au fost salvate în jurnal.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Deschide folderul jurnalului</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Jurnalul rămâne pe PC-ul dvs. Poate conține nume de fișiere, așa că verificați-l înainte de a-l trimite cuiva.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Ceva nu a mers bine</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Pentru aceasta este necesar programul gratuit ffmpeg. Instalați-l cu „{0}” și încercați din nou.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>Subtitrări SubRip</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Adaugă la mix</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Golește mixul</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Alegeți un gen și Fedia Morge compune, cântă și mixează imediat o melodie originală: fără mostre, fără internet, niciodată la fel. „Următoarea” scrie o melodie nouă în același gen. Bifați mai multe genuri și apăsați „Redă mixul” pentru a trece aleatoriu de la unul la altul.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Melodie nouă</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Redă mixul ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Salvează melodia</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Salvat: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Se salvează… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Selectează tot</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Surprinde-mă</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Acustică</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Trupe</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Relaxantă</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Cinematografică</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Electronică</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hip-hop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Lume</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balcanică</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Baroc</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Celtică</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Clasică</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Thriller sumbru</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Asia de Est</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Folk</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Eroică</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Indiană</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Marș</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Medievală</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Meditație</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Orientul Mijlociu</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Nocturnă pentru pian</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polcă</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steel band</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Dimensiune reală (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Potrivește în fereastră</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Mărește</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Micșorează</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Înapoi la arhivă</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Comprimă</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Împachetează fișiere și foldere într-o arhivă</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Convertește</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Convertește fișierul deschis în alt format (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Plasați aici o imagine sau un videoclip</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Acceptă PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM și altele</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Muzică și radio</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Player muzical, liste de redare și radio prin internet</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Deschide</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Deschide o imagine sau un videoclip (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Setări</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Limbă, temă, meniul Explorer și modele de traducere</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>„{0}” nu este un fișier imagine sau video acceptat.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Adaugă fișiere</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Adaugă folder</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Adaugă post</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Adaugă URL de flux</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Balans</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Balansul dintre difuzorul stâng și cel drept (dublu clic pentru centrare)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Golește lista</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Muzica mea</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Șterge lista</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>Ștergeți lista de redare „{0}”? Fișierele muzicale nu se șterg.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Editează postul</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Trageți aici fișiere sau foldere cu muzică ori folosiți „Adaugă fișiere”.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Exportă</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Deschide playerul complet</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Generator</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Importă</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Mini-player</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Comută la un player compact care rămâne deasupra celorlalte ferestre</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Listă nouă</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Următoarea</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>În direct</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>„{0}” nu poate fi redat: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Listă de redare</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Numele listei</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} piese · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Listă de redare</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Anterioara</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Faceți dublu clic pe un post pentru a-l asculta. Funcționează linkurile (.pls, .m3u) și fluxurile directe Icecast/Shoutcast.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Radio</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Elimină selecția</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Elimină postul</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Eliminați postul „{0}”?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Redenumește lista</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Repetă tot</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Fără repetare</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Repetă această piesă</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Caută în listă</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Aleatoriu</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Descriere</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Gen</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Numele postului</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Adresa fluxului (http:// sau https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Titlu (opțional)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>Înapoi 10 secunde (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Ieșire din ecran complet (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>Înainte 10 secunde (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Ecran complet (F11, Enter sau clic pe butonul din mijloc)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Se încarcă subtitrările…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Nu există model offline pentru {0} → {1}. Descărcați unul din Setări → Traducere offline.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Fără sunet</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Acest videoclip nu are subtitrări text care pot fi traduse.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Redare / pauză (Spațiu)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Salvează subtitrările traduse ca .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Poziție</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Viteză</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Subtitrări</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Dezactivate</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Pista {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Tradu din</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Tradu subtitrările în</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Traduce subtitrările pe PC-ul dvs. în timp ce vizionați. Nimic nu este trimis pe internet.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Dezactivată</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Se traduc subtitrările… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Subtitrările au fost traduse.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Salvat: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Volum</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} scurs · au rămas circa {2}</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} scurs · se estimează timpul rămas…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>În pauză la {0} · {1} scurs</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Anulează tot</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Anulat</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Închide fereastra când totul este gata</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Continuă conversia</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Încă se convertesc fișiere: {0}. Opriți și închideți fereastra?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Oprește și închide</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Opriți conversia?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Salvat ca {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Eșuat: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Toate conversiile s-au încheiat</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} convertite, {1} eșuate</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Se convertește {0} din {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Deschide fișierul</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Se convertește</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>În așteptare…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Despre</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge este software liber cu sursă deschisă, sub licența MIT: îl puteți folosi, studia, modifica și distribui, cu condiția să păstrați numele autorului și textul licenței. Este oferit fără nicio garanție. Folosește doar .NET și componente integrate în Windows; traducerea offline folosește modelele OPUS-MT ale Universității din Helsinki (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Autor: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Setări implicite de conversie</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Limba subtitrărilor fără etichetă de limbă</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Descarcă</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Descarcă toate limbile</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Anulat după {0} modele.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Gata: {0} modele descărcate; {1} perechi de limbi nu sunt oferite de OPUS-MT.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Toate modelele lingvistice sunt deja instalate.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Descărcați {0} modele lingvistice, în total circa {1} GB? Poate dura mult; puteți anula oricând și păstra ce s-a descărcat deja.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Modele între engleză și fiecare limbă, în ambele sensuri: subtitrările pot fi apoi traduse offline între oricare două limbi</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Descărcarea a fost anulată.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Modelul {0} → {1} a fost instalat.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Descarcă un model</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Se descarcă modelul {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Se descarcă modelul {0} din {1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Modele instalate</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Limbă</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>Licența MIT</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Licențe terțe</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Minimizează în zona de notificare</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Când este minimizată, fereastra se ascunde lângă ceas; muzica se aude în continuare, iar meniul pictogramei are Redare/Pauză, Următoarea și Anterioara.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Folderul modelelor</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Niciun model de traducere instalat încă.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Deschide folderul</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Conversii simultane în fundal</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>„Deschide în Fedia Morge” și „Extrage aici” la arhive</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Arhive</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Formate audio în meniu</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>„Adaugă la arhivă” la fiecare fișier și folder</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Formate de imagine în meniu</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Meniul contextual Explorer</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Adaugă „Convertește în” în meniul de clic dreapta al imaginilor, videoclipurilor și muzicii, „Deschide în Fedia Morge” și „Extrage aici” la arhive și „Adaugă la arhivă” la fiecare fișier și folder. Conversiile rulează în fundal, iar fișierul nou se salvează lângă original. În Windows 11, opțiunile se află în „Afișați mai multe opțiuni”.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Afișează „Convertește în” în meniul de clic dreapta</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Formate video în meniu</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Cod sursă pe GitHub</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Temă</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Setări</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Traducere offline</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge traduce subtitrările cu propriul motor neuronal, care rulează integral pe PC-ul dvs. Fiecare pereche de limbi necesită un model (circa 300–950 MB), descărcat o singură dată de pe Hugging Face. Perechile fără model direct se traduc prin engleză.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Adaugă la arhivă (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Convertește în</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Extrage aici (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Deschide în Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>integrată</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>de {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Creează una proprie</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Copiază tema vizuală activă într-una nouă pe care o puteți edita</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Șterge tema vizuală</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>Ștergeți tema vizuală „{0}”? Folderul ei va fi eliminat.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>O temă vizuală schimbă întregul aspect al Fedia Morge: culori, fundal, forme, fonturi și locul comenzilor. Faceți clic pe una pentru a o activa. Temele proprii se află în folderul temelor vizuale, fiecare în folderul ei cu un skin.json; modificările apar imediat.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Cum se face o temă vizuală</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Instalează o temă vizuală…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Numele temei dvs.</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Deschide folderul temelor vizuale</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Teme vizuale</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Întunecat</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Luminos</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Folosește setarea Windows</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Folosește setarea sistemului</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} fișiere convertite</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Conversie finalizată</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Afișează în folder</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Ieșire</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Deschide Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Pauză</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Redare</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Închide</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Minimizează</value>
+  </data>
+</root>

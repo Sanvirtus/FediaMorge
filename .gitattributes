@@ -1,0 +1,13 @@
+# Normalize line endings in the repository; Windows checkouts get CRLF.
+* text=auto
+
+# The build scripts need CRLF whatever the Git settings of the machine are.
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# A shell script does not run with CRLF.
+*.sh text eol=lf
+
+# Binary assets.
+*.png binary
+*.ico binary

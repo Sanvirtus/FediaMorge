@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Plays and converts media on macOS and Linux with the ffmpeg program the user installed. Nothing of ffmpeg is
+    linked, bundled or downloaded: it runs as a separate program.
+  -->
+  <Import Project="..\FediaMorge.Library.props"/>
+
+  <PropertyGroup>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Audio\FediaMorge.Audio.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Media\FediaMorge.Media.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Music\FediaMorge.Music.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Subtitles\FediaMorge.Subtitles.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Translation\FediaMorge.Translation.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Audio.Helpers"/>
+    <Using Include="FediaMorge.Audio.Interfaces"/>
+    <Using Include="FediaMorge.Common.Enums"/>
+    <Using Include="FediaMorge.Common.Models"/>
+    <Using Include="FediaMorge.FFmpeg.Helpers"/>
+    <Using Include="FediaMorge.FFmpeg.Models"/>
+    <Using Include="FediaMorge.Media.Interfaces"/>
+    <Using Include="FediaMorge.Media.Models"/>
+    <Using Include="FediaMorge.Subtitles.Interfaces"/>
+    <Using Include="FediaMorge.Translation.Interfaces"/>
+  </ItemGroup>
+
+</Project>

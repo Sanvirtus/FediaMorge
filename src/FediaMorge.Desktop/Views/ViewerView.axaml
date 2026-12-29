@@ -1,0 +1,49 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+    x:Class="FediaMorge.Desktop.Views.ViewerView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    xmlns:viewModels="using:FediaMorge.Desktop.ViewModels"
+    xmlns:views="using:FediaMorge.Desktop.Views"
+    x:DataType="viewModels:MainViewModel">
+
+    <DockPanel>
+        <Grid DockPanel.Dock="Top" ColumnDefinitions="Auto,Auto,*" ColumnSpacing="4" Margin="12,8"
+              IsVisible="{Binding !IsFullScreen}">
+            <Button Classes="tool" Click="OnOpenClick">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Open}" />
+                    <TextBlock Text="{helpers:Loc Main_Open}" />
+                </StackPanel>
+            </Button>
+            <Button Grid.Column="1" Classes="tool" Command="{Binding ConvertOpenFileCommand}">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                    <PathIcon Data="{StaticResource Icon.Convert}" />
+                    <TextBlock Text="{helpers:Loc Main_Convert}" />
+                </StackPanel>
+            </Button>
+            <TextBlock Grid.Column="2" Margin="12,0" VerticalAlignment="Center" FontWeight="SemiBold"
+                       TextTrimming="CharacterEllipsis" Text="{Binding OpenFileName}" />
+        </Grid>
+        <Panel>
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="10" MaxWidth="460" Margin="20"
+                        IsVisible="{Binding !HasOpenFile}">
+                <PathIcon Width="56" Height="56" Data="{StaticResource Icon.Image}" />
+                <TextBlock Classes="heading" HorizontalAlignment="Center" Text="{helpers:Loc Main_DropHint}" />
+                <TextBlock Classes="secondary" TextAlignment="Center" TextWrapping="Wrap"
+                           Text="{helpers:Loc Main_DropSubHint}" />
+                <Button Classes="accent" HorizontalAlignment="Center" Padding="24,10" Content="{helpers:Loc Main_Open}"
+                        Click="OnOpenClick" />
+            </StackPanel>
+            <views:ImageView DataContext="{Binding Image}" Margin="8,0,8,8"
+                             IsVisible="{Binding $parent[UserControl].((viewModels:MainViewModel)DataContext).IsImageOpen}" />
+            <views:VideoView x:Name="VideoPage" DataContext="{Binding Video}"
+                             IsVisible="{Binding $parent[UserControl].((viewModels:MainViewModel)DataContext).IsVideoOpen}" />
+        </Panel>
+    </DockPanel>
+</UserControl>

@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Media Foundation: reading media information and converting video and audio. -->
+  <Import Project="..\FediaMorge.MultiLibrary.props"/>
+
+  <PropertyGroup>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Imaging\FediaMorge.Imaging.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Music\FediaMorge.Music.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Subtitles\FediaMorge.Subtitles.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Translation\FediaMorge.Translation.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Common.Enums"/>
+    <Using Include="FediaMorge.Common.Models"/>
+    <Using Include="FediaMorge.Common.Interfaces"/>
+    <Using Include="FediaMorge.Imaging.Models"/>
+    <Using Include="FediaMorge.Imaging.Interfaces"/>
+    <Using Include="FediaMorge.Subtitles.Models"/>
+    <Using Include="FediaMorge.Subtitles.Interfaces"/>
+    <Using Include="FediaMorge.Translation.Models"/>
+    <Using Include="FediaMorge.Translation.Interfaces"/>
+    <Using Include="FediaMorge.Media.Models"/>
+    <Using Include="FediaMorge.Media.Interfaces"/>
+  </ItemGroup>
+
+  <!-- Everything else is Media Foundation; FediaMorge.FFmpeg does its work on macOS and Linux. -->
+  <ItemGroup Condition="'$(IsWindowsPart)' != 'true'">
+    <Compile Remove="Helpers\**;Interfaces\Interop\**;Services\**"/>
+    <Compile Include="Helpers\SubtitleSideCarExporter.cs;Services\MediaConversionService.cs"/>
+  </ItemGroup>
+
+</Project>

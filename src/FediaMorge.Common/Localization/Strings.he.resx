@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'he'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>הוספת קבצים…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>הוספת תיקייה…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>בוטל.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>לא ניתן לפתוח את הארכיון „{0}”: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>דחיסה</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>דחיסה</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>הסתיים: {0}, {1}, תוך {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>שחררו כאן קבצים ותיקיות</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>התיקייה ריקה</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>שמירת שניהם (קבצים חדשים יקבלו מספר)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>בתיקייה זו כבר קיימים קבצים באותם שמות: {0}. מה לעשות איתם?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>החלפת הקבצים הקיימים</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>דילוג ושמירת הקבצים הקיימים</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>חלק מהקבצים כבר קיימים</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>חילוץ לכאן</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>חילוץ הכול לתיקייה חדשה לצד הארכיון</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>חילוץ הנבחרים…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>חילוץ אל…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>חולץ אל {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>מחלץ… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} קבצים</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>תבנית</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>דחיסה</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>המהירה ביותר</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>מרבית</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>רגילה</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>אחסון (ללא דחיסה)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>דחיסה חזקה יותר יוצרת ארכיונים קטנים יותר אך אורכת זמן רב יותר</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>אולטרה</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>תאריך שינוי</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>שם</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>פותח את {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>שמירה בשם</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>לאחר דחיסה</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>דוחס… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>הסרה מהרשימה</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>הצגה בתיקייה</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>פתיחת התיקייה</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>גודל</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>קבצים ותיקיות</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>למעלה</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>עיון…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>ביטול</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>רצועות שמע</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>ההמרה בוטלה.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>הסתיים: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>ההמרה נכשלה: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>שימוש בהאצת חומרה (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>קובץ מקור</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>שמירת הכול</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>שמירת הנבחרות</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>הצגה בתיקייה</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>קובץ פלט</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>אוטומטי: name_converted.ext לצד המקור</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>השהיה</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>העתקת זרמים תואמים ללא קידוד מחדש (מהיר)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>אם תבנית היעד תומכת במקודד הקיים, הזרם מועתק כמות שהוא במקום להיות מקודד מחדש.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>קורא רצועות…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>איכות</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>הסרת הכול</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>המשך</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>ממיר…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>המר</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>רצועות כתוביות</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 ו־WMV אינם יכולים לאחסן כתוביות טקסט, ולכן כתוביות שנשמרו (ותורגמו) נשמרות כקובצי .srt לצד הסרטון המומר.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>המר ל</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>המרת מדיה</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>תרגום מ</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>תרגום כתוביות ללא חיבור</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>תרגום אל</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV מקודד במעבד בלבד ועלול לארוך זמן רב בסרטונים גדולים. MP4 (H.264) משתמש בכרטיס המסך ולרוב מהיר פי כמה וכמה.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>אירעה שגיאה לא צפויה ו־Fedia Morge חייבת להיסגר. הפרטים נשמרו בקובץ זה: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>אירעה שגיאה לא צפויה. אפשר להמשיך לעבוד, אבל אם משהו מתנהג באופן מוזר, הפעילו מחדש את Fedia Morge. הפרטים נשמרו ביומן.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>פתיחת תיקיית היומן</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>היומן נשאר במחשב שלכם. ייתכן שיש בו שמות קבצים, לכן עברו עליו לפני שליחתו למישהו.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>משהו השתבש</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>לשם כך נדרשת התוכנה החינמית ffmpeg. התקינו אותה באמצעות "{0}" ונסו שוב.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>כתוביות SubRip</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>הוספה למיקס</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>ניקוי המיקס</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>בחרו סגנון ו־Fedia Morge תלחין, תנגן ותערבב מיד שיר מקורי: ללא דגימות, ללא אינטרנט ואף פעם לא אותו שיר. „הבא” כותב שיר חדש באותו סגנון. סמנו כמה סגנונות ולחצו על „ניגון המיקס” כדי לעבור ביניהם באקראי.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>שיר חדש</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>ניגון המיקס ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>שמירת השיר</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>נשמר: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>שומר… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>בחירת הכול</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>הפתיעו אותי</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>אקוסטי</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>להקות</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>רגוע</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>קולנועי</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>אלקטרוני</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>היפ הופ</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>עולם</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>בלקני</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>בארוק</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>קלטי</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>קלאסי</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>מותחן אפל</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>מזרח אסיה</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>פולק</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>הרואי</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>הודי</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>מארש</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>ימי הביניים</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>מדיטציה</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>מזרח תיכוני</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>נוקטורן לפסנתר</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>פולקה</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>סטיל בנד</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>גודל אמיתי (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>התאמה לחלון</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>הגדלה</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>הקטנה</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>חזרה לארכיון</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>דחיסה</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>אריזת קבצים ותיקיות בארכיון</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>המר</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>המרת הקובץ הפתוח לתבנית אחרת (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>שחרר כאן תמונה או סרטון</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>תומך ב־PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM ועוד</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>מוזיקה ורדיו</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>נגן מוזיקה, רשימות השמעה ורדיו אינטרנט</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>פתח</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>פתיחת תמונה או סרטון (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>הגדרות</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>שפה, ערכת נושא, תפריט הסייר ומודלי תרגום</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>„{0}” אינו קובץ תמונה או וידאו נתמך.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>הוספת קבצים</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>הוספת תיקייה</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>הוספת תחנה</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>הוספת כתובת הזרמה</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>איזון</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>איזון בין הרמקול השמאלי לימני (לחיצה כפולה למרכוז)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>ניקוי הרשימה</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>המוזיקה שלי</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>מחיקת רשימת ההשמעה</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>למחוק את רשימת ההשמעה „{0}”? קובצי המוזיקה עצמם לא יימחקו.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>עריכת תחנה</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>שחררו כאן קובצי מוזיקה או תיקיות, או השתמשו ב„הוספת קבצים”.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>ייצוא</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>פתיחת הנגן המלא</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>מחולל</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>ייבוא</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>נגן מוקטן</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>מעבר לנגן קטן שנשאר מעל חלונות אחרים</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>רשימת השמעה חדשה</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>הבא</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>בשידור</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>לא ניתן לנגן את „{0}”: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>רשימת השמעה</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>שם רשימת ההשמעה</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} רצועות · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>רשימת השמעה</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>הקודם</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>לחצו פעמיים על תחנה כדי להאזין. קישורי הזרמה (.pls, .m3u) והזרמות ישירות של Icecast/Shoutcast נתמכים.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>רדיו</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>הסרת הנבחרים</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>הסרת תחנה</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>להסיר את התחנה „{0}”?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>שינוי שם הרשימה</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>חזרה על הכול</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>ללא חזרה</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>חזרה על רצועה זו</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>חיפוש ברשימת ההשמעה</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>ערבוב</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>תיאור</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>סגנון</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>שם התחנה</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>כתובת ההזרמה (http:// או https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>כותרת (לא חובה)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>שמע</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 שניות אחורה (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>יציאה ממסך מלא (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 שניות קדימה (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>מסך מלא (F11, Enter או לחיצה אמצעית)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>טוען כתוביות…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>אין מודל לא מקוון עבור {0} → {1}. הורידו אותו דרך הגדרות → תרגום לא מקוון.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>השתקה</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>בסרטון זה אין כתוביות טקסט קריאות לתרגום.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>ניגון / השהיה (רווח)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>שמירת הכתוביות המתורגמות כ־.srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>מיקום</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>מהירות</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>כתוביות</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>כבוי</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>רצועה {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>תרגום מ</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>תרגם כתוביות ל</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>מתרגם את הכתוביות במחשב שלכם בזמן הצפייה. שום דבר לא נשלח לאינטרנט.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>כבוי</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>מתרגם כתוביות… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>הכתוביות תורגמו.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>נשמר: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>עוצמת קול</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · חלפו {1} · נותרו בערך {2}</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · חלפו {1} · מעריך את הזמן שנותר…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>מושהה ב־{0} · חלפו {1}</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>ביטול הכול</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>בוטל</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>סגירת חלון זה כשהכול מסתיים</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>המשך ההמרה</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>עדיין מתבצעת המרה של קבצים: {0}. לעצור ולסגור את החלון?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>עצירה וסגירה</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>לעצור את ההמרה?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>נשמר בשם {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>נכשל: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>כל ההמרות הסתיימו</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} הומרו, {1} נכשלו</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>ממיר {0} מתוך {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>פתיחת הקובץ</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — ממיר</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>ממתין…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>אודות</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge היא תוכנה חופשית בקוד פתוח ברישיון MIT: מותר להשתמש בה, ללמוד אותה, לשנותה ולשתפה, כל עוד שומרים על שם היוצר ועל נוסח הרישיון. היא ניתנת ללא כל אחריות. היא משתמשת רק ב־.NET וברכיבים המובנים של Windows; התרגום הלא מקוון משתמש במודלי OPUS-MT של אוניברסיטת הלסינקי (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>יוצר: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>ברירות מחדל להמרה</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>שפת כתוביות ללא תג שפה</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>הורדה</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>הורדת כל השפות</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>בוטל לאחר {0} מודלים.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>הסתיים: הורדו {0} מודלים; {1} צמדי שפות אינם מוצעים ב־OPUS-MT.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>כל מודלי השפה כבר מותקנים.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>להוריד {0} מודלי שפה, כ־{1} GB בסך הכול? זה עלול לארוך זמן רב; אפשר לבטל בכל רגע ולשמור את מה שכבר הורד.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>מודלים בין אנגלית לכל שפה, בשני הכיוונים: כך אפשר לתרגם כתוביות ללא חיבור בין כל שתי שפות</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>ההורדה בוטלה.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>המודל {0} → {1} הותקן.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>הורדת מודל</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>מוריד את המודל {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>מוריד מודל {0} מתוך {1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>כללי</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>מודלים מותקנים</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>שפה</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>רישיון MIT</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>רישיונות צד שלישי</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>מזעור לאזור ההודעות</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>בעת מזעור החלון מוסתר ליד השעון; המוזיקה ממשיכה, ובתפריט הסמל יש ניגון/השהיה, הבא והקודם.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>תיקיית המודלים</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>עדיין לא הותקנו מודלי תרגום.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>פתיחת התיקייה</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>המרות בו־זמניות ברקע</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>„פתיחה ב־Fedia Morge” ו„חילוץ לכאן” בארכיונים</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>ארכיונים</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>תבניות שמע בתפריט</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>„הוספה לארכיון” בכל קובץ ותיקייה</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>תבניות תמונה בתפריט</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>תפריט ההקשר של הסייר</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>מוסיף „המר ל” לתפריט הלחיצה הימנית של תמונות, סרטונים ומוזיקה, „פתיחה ב־Fedia Morge” ו„חילוץ לכאן” לארכיונים, ו„הוספה לארכיון” לכל קובץ ותיקייה. ההמרות פועלות ברקע והקובץ החדש נשמר לצד המקור. ב־Windows 11 הפריטים נמצאים תחת „הצג אפשרויות נוספות”.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>הצגת „המר ל” בתפריט הלחיצה הימנית</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>תבניות וידאו בתפריט</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>קוד המקור ב־GitHub</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>ערכת נושא</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>הגדרות</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>תרגום לא מקוון</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge מתרגמת כתוביות במנוע תרגום עצבי משלה, הפועל כולו במחשב שלכם. כל צמד שפות דורש מודל (כ־300–950 MB) שמורד פעם אחת מ־Hugging Face. צמדים ללא מודל ישיר מתורגמים דרך אנגלית.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>הוספה לארכיון (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>המר ל</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>חילוץ לכאן (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>פתיחה ב־Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>מובנה</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>מאת {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>יצירת עיצוב משלי</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>מעתיק את העיצוב הפעיל לעיצוב חדש שאפשר לערוך</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>מחיקת העיצוב</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>למחוק את העיצוב „{0}”? התיקייה שלו תוסר.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>עיצוב משנה את כל המראה של Fedia Morge: צבעים, רקע, צורות, גופנים ומיקום הפקדים. לחצו על עיצוב כדי לעבור אליו. העיצובים שלכם נמצאים בתיקיית העיצובים, כל אחד בתיקייה משלו עם skin.json; שינויים מופיעים מיד.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>איך יוצרים עיצוב</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>התקנת עיצוב…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>שם העיצוב שלכם</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>פתיחת תיקיית העיצובים</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>עיצובים</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>כהה</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>בהיר</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>השתמש בהגדרת Windows</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>השתמש בהגדרת המערכת</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} קבצים הומרו</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>ההמרה הושלמה</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>הצגה בתיקייה</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>יציאה</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>פתיחת Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>השהיה</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>ניגון</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>סגירה</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>מזעור</value>
+  </data>
+</root>

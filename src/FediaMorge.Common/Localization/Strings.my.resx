@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'my'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>ဖိုင်များ ထည့်ရန်…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>ဖိုဒါ ထည့်ရန်…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>ပယ်ဖျက်ပြီး။</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>မော်ကွန်းဖိုင် “{0}” ကို ဖွင့်၍မရပါ: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>ချုံ့ရန်</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>ချုံ့ရန်</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>ပြီးပါပြီ: {0}၊ {1}၊ ကြာချိန် {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>ဖိုင်များနှင့် ဖိုဒါများကို ဤနေရာတွင် ချပါ</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>ဤဖိုဒါသည် ဗလာဖြစ်နေသည်</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>နှစ်ခုလုံး သိမ်းထားရန် (ဖိုင်အသစ်များကို နံပါတ်တပ်မည်)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>ဤဖိုဒါတွင် အမည်တူ ဖိုင်များ ရှိနှင့်ပြီးသားဖြစ်သည်: {0}။ မည်သို့ လုပ်ဆောင်မည်နည်း။</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>ရှိပြီးသား ဖိုင်များကို အစားထိုးရန်</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>ကျော်ပြီး ရှိပြီးသား ဖိုင်များကို ထားရန်</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>အချို့ဖိုင်များ ရှိနှင့်ပြီးဖြစ်သည်</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>ဤနေရာတွင် ဖြည်ရန်</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>အားလုံးကို မော်ကွန်းဖိုင်ဘေးရှိ ဖိုဒါအသစ်ထဲသို့ ဖြည်ရန်</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>ရွေးထားသည်များ ဖြည်ရန်…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>ဖြည်မည့်နေရာ…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>{0} သို့ ဖြည်ပြီးပါပြီ</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>ဖြည်နေသည်… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>ဖိုင် {0} ခု</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>ဖော်မတ်</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>ချုံ့မှု</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>အမြန်ဆုံး</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>အများဆုံး</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>ပုံမှန်</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>သိမ်းဆည်းရုံသာ (မချုံ့ပါ)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>ပိုချုံ့လျှင် ဖိုင်ပိုသေးသော်လည်း အချိန်ပိုကြာသည်</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>အလွန်အမင်း</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>ပြင်ဆင်သည့်ရက်</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>အမည်</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>{0} ကို ဖွင့်နေသည်…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>အမည်ပေး၍ သိမ်းရန်</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>ချုံ့ပြီး</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>ချုံ့နေသည်… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>စာရင်းမှ ဖယ်ရှားရန်</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>ဖိုဒါတွင် ပြရန်</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>ဖိုဒါ ဖွင့်ရန်</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>အရွယ်အစား</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>ဖိုင်များနှင့် ဖိုဒါများ</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>အပေါ်သို့</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>ရှာဖွေရန်…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>မလုပ်တော့ပါ</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>အသံလမ်းကြောင်းများ</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>ပြောင်းလဲခြင်းကို ပယ်ဖျက်ပြီး။</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>ပြီးပါပြီ: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>ပြောင်းလဲ၍မရပါ: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>ဟာ့ဒ်ဝဲ အရှိန်မြှင့်မှု သုံးရန် (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>မူရင်းဖိုင်</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>အားလုံး ထားရန်</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>ရွေးထားသည်များ ထားရန်</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>ဖိုဒါတွင် ပြရန်</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>ထွက်ဖိုင်</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>အလိုအလျောက်: မူရင်းဖိုင်ဘေးတွင် အမည်_converted.ext</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>ခေတ္တရပ်ရန်</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>ကိုက်ညီသော စီးကြောင်းများကို ပြန်မကုဒ်ဘဲ ကူးရန် (မြန်)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>ပစ်မှတ်ဖော်မတ်က လက်ရှိကုဒက်ကို လက်ခံလျှင် စီးကြောင်းကို ပြန်မကုဒ်ဘဲ မူရင်းအတိုင်း ကူးယူသည်။</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>လမ်းကြောင်းများ ဖတ်နေသည်…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>အရည်အသွေး</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>အားလုံး ဖယ်ရှားရန်</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>ဆက်လုပ်ရန်</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>ပြောင်းလဲနေသည်…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>ပြောင်းရန်</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>စာတန်းထိုး လမ်းကြောင်းများ</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 နှင့် WMV တို့သည် စာသားစာတန်းထိုးများကို မသိမ်းနိုင်သဖြင့် ထားရှိသော (ဘာသာပြန်ထားသော) စာတန်းထိုးများကို ပြောင်းပြီးဗီဒီယိုဘေးတွင် .srt ဖိုင်များအဖြစ် သိမ်းပေးသည်။</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>သို့ ပြောင်းရန်</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>မီဒီယာ ပြောင်းလဲရန်</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>မူရင်းဘာသာစကား</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>စာတန်းထိုးများကို အော့ဖ်လိုင်း ဘာသာပြန်ရန်</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>ပြန်ဆိုမည့်ဘာသာစကား</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV ကို CPU ဖြင့်သာ ကုဒ်လုပ်ပြီး ဗီဒီယိုကြီးများအတွက် အလွန်ကြာနိုင်သည်။ MP4 (H.264) သည် ဂရပ်ဖစ်ကတ်ကို သုံးပြီး များသောအားဖြင့် အဆများစွာ ပိုမြန်သည်။</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>မမျှော်လင့်သော အမှားတစ်ခု ဖြစ်ပွားသဖြင့် Fedia Morge ကို ပိတ်ရပါမည်။ အသေးစိတ်ကို ဤဖိုင်တွင် သိမ်းထားသည်: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>မမျှော်လင့်သော အမှားတစ်ခု ဖြစ်ပွားခဲ့သည်။ ဆက်လုပ်နိုင်သော်လည်း တစ်ခုခု ထူးဆန်းနေလျှင် Fedia Morge ကို ပြန်ဖွင့်ပါ။ အသေးစိတ်ကို မှတ်တမ်းတွင် သိမ်းထားသည်။</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>မှတ်တမ်းဖိုဒါ ဖွင့်ရန်</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>မှတ်တမ်းသည် သင့် PC တွင်သာ ရှိသည်။ ဖိုင်အမည်များ ပါနိုင်သဖြင့် တစ်စုံတစ်ဦးထံ မပို့မီ စစ်ဆေးပါ။</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>တစ်ခုခု မှားယွင်းသွားသည်</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>ဤအရာအတွက် အခမဲ့ ffmpeg ပရိုဂရမ် လိုအပ်သည်။ "{0}" ဖြင့် ထည့်သွင်းပြီး ထပ်ကြိုးစားပါ။</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip စာတန်းထိုးများ</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>မစ်စ်သို့ ထည့်ရန်</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>မစ်စ်ကို ရှင်းရန်</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>အမျိုးအစားတစ်ခု ရွေးပါ၊ Fedia Morge က သီချင်းအသစ်တစ်ပုဒ်ကို ချက်ချင်း ရေးစပ်၊ တီးခတ်၊ ရောစပ်ပေးမည်: နမူနာသံမလို၊ အင်တာနက်မလို၊ ဘယ်တော့မှ မထပ်ပါ။ “ရှေ့တစ်ပုဒ်” သည် အမျိုးအစားတူ သီချင်းအသစ် ရေးပေးသည်။ အမျိုးအစားများစွာကို အမှတ်ခြစ်ပြီး “မစ်စ်ကို ဖွင့်ရန်” ကို နှိပ်လျှင် ကျပန်း ပြောင်းပေးမည်။</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>သီချင်းအသစ်</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>မစ်စ်ကို ဖွင့်ရန် ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>သီချင်း သိမ်းရန်</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>သိမ်းပြီးပါပြီ: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>သိမ်းနေသည်… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>အားလုံးကို ရွေးရန်</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>အံ့ဩစေပါ</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>အကူစတစ်</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>တီးဝိုင်းများ</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>အေးဆေး</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>ရုပ်ရှင်ဂီတ</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>အီလက်ထရောနစ်</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>ဟစ်ဟော့</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>ကမ္ဘာ့ဂီတ</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>ဘော်လကန်</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>ဘာရုတ်</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>ကဲလ်တစ်</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>အနောက်တိုင်းဂန္ထဝင်</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>မှောင်မိုက်သည်းထိတ်</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>အရှေ့အာရှ</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>ကျေးလက်ဂီတ</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>သူရဲကောင်းဆန်</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>အိန္ဒိယ</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>စစ်ချီသီချင်း</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>အလယ်ခေတ်</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>တရားထိုင်</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>အရှေ့အလယ်ပိုင်း</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>ပီယာနို ညဂီတ</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>ပိုလ်ကာ</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>စတီးလ်ဘန်း</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>အရွယ်အစားအမှန် (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>ဝင်းဒိုးနှင့် ကိုက်ညီစေရန်</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>ချဲ့ရန်</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>ချုံ့ကြည့်ရန်</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>မော်ကွန်းဖိုင်သို့ ပြန်သွားရန်</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>ချုံ့ရန်</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>ဖိုင်များနှင့် ဖိုဒါများကို မော်ကွန်းဖိုင်တစ်ခုအဖြစ် ထုပ်ပိုးရန်</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>ပြောင်းရန်</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>ဖွင့်ထားသောဖိုင်ကို အခြားဖော်မတ်သို့ ပြောင်းရန် (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>ပုံ သို့မဟုတ် ဗီဒီယိုကို ဤနေရာတွင် ချပါ</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM နှင့် အခြားများကို ပံ့ပိုးသည်</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>ဂီတနှင့် ရေဒီယို</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>ဂီတဖွင့်စက်၊ သီချင်းစာရင်းများနှင့် အင်တာနက်ရေဒီယို</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>ဖွင့်ရန်</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>ပုံ သို့မဟုတ် ဗီဒီယို ဖွင့်ရန် (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>ဆက်တင်များ</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>ဘာသာစကား၊ အပြင်အဆင်၊ Explorer မီနူးနှင့် ဘာသာပြန်မော်ဒယ်များ</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>“{0}” သည် ပံ့ပိုးထားသော ပုံ သို့မဟုတ် ဗီဒီယိုဖိုင် မဟုတ်ပါ။</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>ဖိုင်များ ထည့်ရန်</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>ဖိုဒါ ထည့်ရန်</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>ဌာန ထည့်ရန်</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>စီးကြောင်း URL ထည့်ရန်</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>အသံချိန်ခွင်</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>ဘယ်ညာ စပီကာ ချိန်ခွင် (အလယ်သို့ထားရန် နှစ်ချက်နှိပ်ပါ)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>သီချင်းစာရင်း ရှင်းရန်</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>ကျွန်ုပ်၏ ဂီတ</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>သီချင်းစာရင်း ဖျက်ရန်</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>သီချင်းစာရင်း “{0}” ကို ဖျက်မလား။ သီချင်းဖိုင်များကို မဖျက်ပါ။</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>ဌာန ပြင်ဆင်ရန်</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>သီချင်းဖိုင်များ သို့မဟုတ် ဖိုဒါများကို ဤနေရာတွင် ချပါ၊ သို့မဟုတ် “ဖိုင်များ ထည့်ရန်” ကို သုံးပါ။</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>ထုတ်ယူရန်</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>ဖွင့်စက်အပြည့် ဖွင့်ရန်</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>ဖန်တီးစက်</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>တင်သွင်းရန်</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>ဖွင့်စက်အသေး</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>အခြားဝင်းဒိုးများအပေါ်တွင် နေသော ဖွင့်စက်အသေးသို့ ပြောင်းရန်</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>သီချင်းစာရင်းအသစ်</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>ရှေ့တစ်ပုဒ်</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>ထုတ်လွှင့်နေသည်</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>“{0}” ကို ဖွင့်၍မရပါ: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>သီချင်းစာရင်း</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>သီချင်းစာရင်း အမည်</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} ပုဒ် · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>သီချင်းစာရင်း</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>ယခင်တစ်ပုဒ်</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>နားထောင်ရန် ဌာနကို နှစ်ချက်နှိပ်ပါ။ စီးကြောင်းလင့်ခ်များ (.pls, .m3u) နှင့် တိုက်ရိုက် Icecast/Shoutcast စီးကြောင်းများ အလုပ်လုပ်သည်။</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>ရေဒီယို</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>ရွေးထားသည်များ ဖယ်ရှားရန်</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>ဌာန ဖယ်ရှားရန်</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>ဌာန “{0}” ကို ဖယ်ရှားမလား။</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>သီချင်းစာရင်း အမည်ပြောင်းရန်</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>အားလုံး ပြန်ဖွင့်ရန်</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>ပြန်မဖွင့်ရန်</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>ဤသီချင်းကို ပြန်ဖွင့်ရန်</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>သီချင်းစာရင်းတွင် ရှာရန်</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>ကျပန်း</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>ဖော်ပြချက်</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>အမျိုးအစား</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>ဌာနအမည်</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>စီးကြောင်းလိပ်စာ (http:// သို့မဟုတ် https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>ခေါင်းစဉ် (မဖြည့်လည်းရ)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>အသံ</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 စက္ကန့် နောက်သို့ (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>မျက်နှာပြင်အပြည့်မှ ထွက်ရန် (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 စက္ကန့် ရှေ့သို့ (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>မျက်နှာပြင်အပြည့် (F11, Enter သို့မဟုတ် အလယ်ခလုတ်)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>စာတန်းထိုးများ ဖွင့်နေသည်…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>{0} → {1} အတွက် အော့ဖ်လိုင်းမော်ဒယ် မရှိပါ။ ဆက်တင်များ → အော့ဖ်လိုင်း ဘာသာပြန်ခြင်း တွင် ဒေါင်းလုဒ်လုပ်ပါ။</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>အသံပိတ်ရန်</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>ဤဗီဒီယိုတွင် ဘာသာပြန်နိုင်သော စာသားစာတန်းထိုး မရှိပါ။</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>ဖွင့် / ခေတ္တရပ် (Space)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>ဘာသာပြန်ထားသော စာတန်းထိုးကို .srt အဖြစ် သိမ်းရန်</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>တည်နေရာ</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>အမြန်နှုန်း</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>စာတန်းထိုး</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>ပိတ်</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>လမ်းကြောင်း {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>မူရင်းဘာသာစကား</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>စာတန်းထိုးကို ဘာသာပြန်ရန်</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>သင်ကြည့်နေစဉ် စာတန်းထိုးများကို သင့် PC ပေါ်တွင် ဘာသာပြန်ပေးသည်။ အင်တာနက်သို့ ဘာမျှ မပို့ပါ။</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>ပိတ်</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>စာတန်းထိုးများ ဘာသာပြန်နေသည်… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>စာတန်းထိုးများ ဘာသာပြန်ပြီးပါပြီ။</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>သိမ်းပြီးပါပြီ: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>အသံအတိုးအကျယ်</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} ကြာပြီ · {2} ခန့် ကျန်သည်</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} ကြာပြီ · ကျန်ချိန်ကို ခန့်မှန်းနေသည်…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>{0} တွင် ခေတ္တရပ်ထားသည် · {1} ကြာပြီ</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>အားလုံး ပယ်ဖျက်ရန်</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>ပယ်ဖျက်ပြီး</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>အားလုံးပြီးလျှင် ဤဝင်းဒိုးကို ပိတ်ရန်</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>ဆက်ပြောင်းရန်</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>ဖိုင်များ ပြောင်းလဲနေဆဲဖြစ်သည်: {0}။ ရပ်ပြီး ဝင်းဒိုးကို ပိတ်မလား။</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>ရပ်ပြီး ပိတ်ရန်</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>ပြောင်းလဲခြင်းကို ရပ်မလား။</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>{0} အဖြစ် သိမ်းပြီး · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>မအောင်မြင်ပါ: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>ပြောင်းလဲမှုအားလုံး ပြီးပါပြီ</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} ခု ပြောင်းပြီး၊ {1} ခု မအောင်မြင်ပါ</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>{1} ခုအနက် {0} ကို ပြောင်းနေသည်</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>ဖိုင်ဖွင့်ရန်</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — ပြောင်းလဲနေသည်</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>စောင့်နေသည်…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>အကြောင်း</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge သည် MIT လိုင်စင်အောက်ရှိ လွတ်လပ်သော ပွင့်လင်းအရင်းအမြစ် ဆော့ဖ်ဝဲဖြစ်သည်: ရေးသားသူအမည်နှင့် လိုင်စင်စာသားကို ထိန်းသိမ်းထားသရွေ့ ၎င်းကို သုံးနိုင်၊ လေ့လာနိုင်၊ ပြင်ဆင်နိုင်၊ မျှဝေနိုင်သည်။ အာမခံချက် မရှိပါ။ .NET နှင့် Windows ၏ ပါဝင်ပြီးသား အစိတ်အပိုင်းများကိုသာ သုံးသည်။ အော့ဖ်လိုင်းဘာသာပြန်ခြင်းသည် ဟယ်လ်ဆင်ကီတက္ကသိုလ်၏ OPUS-MT မော်ဒယ်များ (CC BY 4.0) ကို သုံးသည်။</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>ရေးသားသူ: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>ပြောင်းလဲမှု မူလဆက်တင်များ</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>ဘာသာစကားတဂ် မပါသော စာတန်းထိုး၏ ဘာသာစကား</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>ဒေါင်းလုဒ်</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>ဘာသာစကားအားလုံး ဒေါင်းလုဒ်လုပ်ရန်</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>မော်ဒယ် {0} ခုအပြီးတွင် ပယ်ဖျက်ခဲ့သည်။</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>ပြီးပါပြီ: မော်ဒယ် {0} ခု ဒေါင်းလုဒ်လုပ်ပြီး; ဘာသာစကားအတွဲ {1} ခုကို OPUS-MT တွင် မရနိုင်ပါ။</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>ဘာသာစကားမော်ဒယ်အားလုံး ထည့်သွင်းပြီးဖြစ်သည်။</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>ဘာသာစကားမော်ဒယ် {0} ခု၊ စုစုပေါင်း {1} GB ခန့်ကို ဒေါင်းလုဒ်လုပ်မလား။ အချိန်ကြာနိုင်သည်၊ အချိန်မရွေး ပယ်ဖျက်နိုင်ပြီး ရပြီးသားများ ကျန်ရှိမည်။</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>အင်္ဂလိပ်နှင့် ဘာသာစကားတိုင်းကြား အသွားအပြန် မော်ဒယ်များ: ထို့နောက် မည်သည့်ဘာသာစကားနှစ်ခုကြားမဆို စာတန်းထိုးများကို အော့ဖ်လိုင်း ဘာသာပြန်နိုင်သည်</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>ဒေါင်းလုဒ်ကို ပယ်ဖျက်ပြီး။</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>မော်ဒယ် {0} → {1} ကို ထည့်သွင်းပြီးပါပြီ။</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>မော်ဒယ် ဒေါင်းလုဒ်လုပ်ရန်</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>မော်ဒယ် {0} → {1} ကို ဒေါင်းလုဒ်လုပ်နေသည်…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>မော်ဒယ် {1} ခုအနက် {0} ကို ဒေါင်းလုဒ်လုပ်နေသည်: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>အထွေထွေ</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>ထည့်သွင်းထားသော မော်ဒယ်များ</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>ဘာသာစကား</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>MIT လိုင်စင်</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>ပြင်ပအဖွဲ့အစည်း လိုင်စင်များ</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>အသိပေးချက်နေရာသို့ ချုံ့ရန်</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>ချုံ့လိုက်လျှင် ဝင်းဒိုးသည် နာရီဘေးတွင် ဝှက်နေမည်၊ ဂီတ ဆက်ဖွင့်နေပြီး အိုင်ကွန်မီနူးတွင် ဖွင့်/ခေတ္တရပ်၊ ရှေ့တစ်ပုဒ်နှင့် ယခင်တစ်ပုဒ် ရှိသည်။</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>မော်ဒယ်ဖိုဒါ</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>ဘာသာပြန်မော်ဒယ် မထည့်သွင်းရသေးပါ။</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>ဖိုဒါ ဖွင့်ရန်</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>နောက်ခံတွင် တစ်ပြိုင်နက် ပြောင်းလဲမှုအရေအတွက်</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>မော်ကွန်းဖိုင်များတွင် “Fedia Morge ဖြင့် ဖွင့်ရန်” နှင့် “ဤနေရာတွင် ဖြည်ရန်”</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>မော်ကွန်းဖိုင်များ</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>မီနူးရှိ အသံဖော်မတ်များ</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>ဖိုင်နှင့် ဖိုဒါတိုင်းတွင် “မော်ကွန်းဖိုင်သို့ ထည့်ရန်”</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>မီနူးရှိ ပုံဖော်မတ်များ</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Explorer ညာကလစ်မီနူး</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>ပုံ၊ ဗီဒီယိုနှင့် ဂီတတို့၏ ညာကလစ်မီနူးတွင် “သို့ ပြောင်းရန်”၊ မော်ကွန်းဖိုင်များတွင် “Fedia Morge ဖြင့် ဖွင့်ရန်” နှင့် “ဤနေရာတွင် ဖြည်ရန်”၊ ဖိုင်နှင့် ဖိုဒါတိုင်းတွင် “မော်ကွန်းဖိုင်သို့ ထည့်ရန်” ကို ထည့်ပေးသည်။ ပြောင်းလဲမှုကို နောက်ခံတွင် လုပ်ဆောင်ပြီး ဖိုင်အသစ်ကို မူရင်းဘေးတွင် သိမ်းသည်။ Windows 11 တွင် ၎င်းတို့သည် “Show more options” အောက်တွင် ရှိသည်။</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>ညာကလစ်မီနူးတွင် “သို့ ပြောင်းရန်” ပြရန်</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>မီနူးရှိ ဗီဒီယိုဖော်မတ်များ</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>GitHub ရှိ အရင်းအမြစ်ကုဒ်</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>အပြင်အဆင်</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>ဆက်တင်များ</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>အော့ဖ်လိုင်း ဘာသာပြန်ခြင်း</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge သည် သင့် PC ပေါ်တွင် လုံးဝအလုပ်လုပ်သော ကိုယ်ပိုင် neural ဘာသာပြန်အင်ဂျင်ဖြင့် စာတန်းထိုးများကို ဘာသာပြန်သည်။ ဘာသာစကားအတွဲတိုင်းအတွက် မော်ဒယ်တစ်ခု (300–950 MB ခန့်) လိုပြီး Hugging Face မှ တစ်ကြိမ်သာ ဒေါင်းလုဒ်လုပ်ရသည်။ တိုက်ရိုက်မော်ဒယ် မရှိသော အတွဲများကို အင်္ဂလိပ်မှတစ်ဆင့် ဘာသာပြန်သည်။</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>မော်ကွန်းဖိုင်သို့ ထည့်ရန် (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>သို့ ပြောင်းရန်</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>ဤနေရာတွင် ဖြည်ရန် (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Fedia Morge ဖြင့် ဖွင့်ရန်</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>ပါဝင်ပြီးသား</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>ဖန်တီးသူ: {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>ကိုယ်ပိုင် ဖန်တီးရန်</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>လက်ရှိ စကင်ကို သင်ပြင်ဆင်နိုင်သော စကင်အသစ်အဖြစ် ကူးယူသည်</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>စကင် ဖျက်ရန်</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>စကင် “{0}” ကို ဖျက်မလား။ ၎င်း၏ဖိုဒါကို ဖယ်ရှားမည်။</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>စကင်သည် Fedia Morge ၏ ပုံပန်းတစ်ခုလုံးကို ပြောင်းလဲပေးသည်: အရောင်၊ နောက်ခံ၊ ပုံသဏ္ဌာန်၊ ဖောင့်နှင့် ခလုတ်နေရာများ။ ပြောင်းရန် စကင်ကို နှိပ်ပါ။ သင့်စကင်များသည် စကင်ဖိုဒါတွင် ရှိပြီး တစ်ခုစီတွင် skin.json ပါသော ဖိုဒါရှိသည်၊ ပြင်ဆင်မှုများ ချက်ချင်း ပေါ်လာသည်။</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>စကင် ဖန်တီးနည်း</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>စကင် ထည့်သွင်းရန်…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>သင့်စကင်၏ အမည်</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>စကင်ဖိုဒါ ဖွင့်ရန်</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>စကင်များ</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>အမှောင်</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>အလင်း</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Windows ဆက်တင်ကို သုံးရန်</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>စနစ်ဆက်တင်ကို သုံးရန်</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>ဖိုင် {0} ခု ပြောင်းပြီးပါပြီ</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>ပြောင်းလဲမှု ပြီးဆုံးပါပြီ</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>ဖိုဒါတွင် ပြရန်</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>ထွက်ရန်</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Fedia Morge ဖွင့်ရန်</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>ခေတ္တရပ်ရန်</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>ဖွင့်ရန်</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>ပိတ်ရန်</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>ချုံ့ထားရန်</value>
+  </data>
+</root>

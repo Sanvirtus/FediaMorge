@@ -1,0 +1,91 @@
+{
+  "id": "fireflies",
+  "name": "Firefly Night",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "A warm summer night in the meadow: fireflies wandering and glowing under faint stars.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#C8F050",
+    "accentText": "#DAFF70",
+    "onAccent": "#101A00",
+    "surface": "#A0081410",
+    "surfaceBorder": "#40C8F050",
+    "layer": "#40040A06",
+    "textSecondary": "#9AB098"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 90,
+    "gradientStops": [
+      "#050B14",
+      "#07141A",
+      "#0A1A12",
+      "#050A06"
+    ],
+    "glows": [
+      {
+        "color": "#30305020",
+        "centerX": 0.5,
+        "centerY": 1,
+        "radius": 0.6
+      },
+      {
+        "color": "#20C8F050",
+        "centerX": 0.8,
+        "centerY": 0.2,
+        "radius": 0.3
+      },
+      {
+        "color": "#2050A0FF",
+        "centerX": 0.85,
+        "centerY": 0.1,
+        "radius": 0.15
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 16,
+    "controlCornerRadius": 8,
+    "buttonShape": "Round"
+  },
+  "fonts": {
+    "heading": "Segoe UI Variable Display"
+  },
+  "layout": {
+    "navigation": "Left",
+    "coverSide": "Left",
+    "transport": "UnderCover",
+    "coverShape": "Circle"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Circle",
+      "motion": "Twinkle",
+      "colors": [
+        "#A0FFFFFF"
+      ],
+      "count": 40,
+      "minSize": 1,
+      "maxSize": 2,
+      "speed": 0.8,
+      "opacity": 0.8
+    },
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Wander",
+      "colors": [
+        "#FFE6FF60",
+        "#FFC8F050",
+        "#E0FFF080"
+      ],
+      "count": 32,
+      "minSize": 6,
+      "maxSize": 14,
+      "speed": 0.8,
+      "opacity": 1
+    }
+  ]
+}

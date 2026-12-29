@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'hr'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Dodaj datoteke…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Dodaj mapu…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Otkazano.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Arhiva „{0}” ne može se otvoriti: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Komprimiraj</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Komprimiraj</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Gotovo: {0}, {1}, za {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Ovdje ispustite datoteke i mape</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Ova je mapa prazna</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Zadrži obje (nove datoteke dobivaju broj)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>U ovoj mapi već postoje datoteke s istim nazivima: {0}. Što učiniti s njima?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Zamijeni postojeće datoteke</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Preskoči i zadrži postojeće datoteke</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Neke datoteke već postoje</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Raspakiraj ovdje</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Raspakiraj sve u novu mapu pokraj arhive</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Raspakiraj odabrano…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Raspakiraj u…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Raspakirano u {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Raspakiravanje… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>Datoteke: {0}</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Kompresija</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Najbrža</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Maksimalna</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Normalna</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Bez kompresije</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Jača kompresija daje manje arhive, ali traje dulje</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Izmijenjeno</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Naziv</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>Otvaranje {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Spremi kao</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Pakirano</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Pakiranje… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Ukloni s popisa</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Prikaži u mapi</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Otvori mapu</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Veličina</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Datoteke i mape</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Gore</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Pregledaj…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Odustani</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Zvučni zapisi</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Pretvorba je otkazana.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Gotovo: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Pretvorba nije uspjela: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Koristi hardversko ubrzanje (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Izvorna datoteka</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Zadrži sve</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Zadrži odabrane</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Prikaži u mapi</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Izlazna datoteka</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Automatski: naziv_converted.ext pokraj izvornika</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Pauza</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Kopiraj kompatibilne tokove bez ponovnog kodiranja (brzo)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Ako odredišni spremnik podržava postojeći kodek, tok se kopira nepromijenjen umjesto ponovnog kodiranja.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Čitanje zapisa…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Kvaliteta</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Ukloni sve</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Nastavi</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Pretvaranje…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Pretvori</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Titlovi</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 i WMV ne mogu pohraniti tekstualne titlove, pa se zadržani (i prevedeni) titlovi spremaju kao .srt datoteke pokraj pretvorenog videozapisa.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Pretvori u</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Pretvori medije</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Prevedi s</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Prevedi titlove izvan mreže</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Prevedi na</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV se kodira samo procesorom i za velike videozapise može trajati dugo. MP4 (H.264) koristi grafičku karticu i obično je višestruko brži.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Došlo je do neočekivane pogreške i Fedia Morge se mora zatvoriti. Pojedinosti su spremljene u ovu datoteku: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Došlo je do neočekivane pogreške. Možete nastaviti raditi, ali ako se nešto čudno ponaša, ponovno pokrenite Fedia Morge. Pojedinosti su spremljene u zapisnik.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Otvori mapu zapisnika</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Zapisnik ostaje na vašem računalu. Može sadržavati nazive datoteka, pa ga pregledajte prije slanja.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Nešto je pošlo po zlu</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Za ovo je potreban besplatni program ffmpeg. Instalirajte ga naredbom „{0}” i pokušajte ponovno.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip titlovi</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Dodaj u miks</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Isprazni miks</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Odaberite žanr i Fedia Morge odmah sklada, svira i miksa izvornu pjesmu: bez uzoraka, bez interneta i nikad istu. „Sljedeća” piše novu pjesmu u istom žanru. Označite više žanrova i pritisnite „Sviraj miks” za nasumično prelaženje među njima.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Nova pjesma</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Sviraj miks ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Spremi pjesmu</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Spremljeno: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Spremanje… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Odaberi sve</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Iznenadi me</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Akustična</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Sastavi</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Opuštajuća</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Filmska</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Elektronička</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hip-hop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Svijet</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balkanska</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Barok</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Keltska</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Klasična</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Mračni triler</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Istočna Azija</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Folk</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Herojska</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Indijska</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Koračnica</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Srednjovjekovna</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Meditacija</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Bliski istok</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Klavirski nokturno</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polka</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steel band</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Stvarna veličina (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Prilagodi prozoru</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Povećaj</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Smanji</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Natrag na arhivu</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Komprimiraj</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Zapakiraj datoteke i mape u arhivu</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Pretvori</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Pretvori otvorenu datoteku u drugi format (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Ovdje ispustite sliku ili videozapis</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Podržava PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM i druge</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Glazba i radio</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Glazbeni svirač, popisi i internetski radio</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Otvori</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Otvori sliku ili videozapis (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Postavke</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Jezik, tema, izbornik Explorera i modeli prijevoda</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>„{0}” nije podržana datoteka slike ili videozapisa.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Dodaj datoteke</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Dodaj mapu</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Dodaj postaju</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Dodaj URL prijenosa</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Balans</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Balans između lijevog i desnog zvučnika (dvaput kliknite za sredinu)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Isprazni popis</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Moja glazba</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Izbriši popis</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>Izbrisati popis „{0}”? Same glazbene datoteke neće se izbrisati.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Uredi postaju</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Ovdje ispustite glazbene datoteke ili mape ili upotrijebite „Dodaj datoteke”.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Izvezi</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Otvori puni svirač</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Generator</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Uvezi</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Mini svirač</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Prebaci na mali svirač koji ostaje iznad drugih prozora</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Novi popis</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Sljedeća</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>U eteru</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>„{0}” se ne može reproducirati: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Popis za reprodukciju</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Naziv popisa</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>Pjesme: {0} · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Popis za reprodukciju</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Prethodna</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Dvaput kliknite postaju za slušanje. Rade poveznice na prijenose (.pls, .m3u) i izravni Icecast/Shoutcast prijenosi.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Radio</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Ukloni odabrano</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Ukloni postaju</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Ukloniti postaju „{0}”?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Preimenuj popis</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Ponavljaj sve</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Bez ponavljanja</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Ponavljaj ovu pjesmu</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Pretraži popis</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Nasumično</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Opis</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Žanr</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Naziv postaje</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Adresa prijenosa (http:// ili https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Naslov (neobavezno)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Zvuk</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 sekundi natrag (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Izađi iz cijelog zaslona (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 sekundi naprijed (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Cijeli zaslon (F11, Enter ili srednja tipka miša)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Učitavanje titlova…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Nema izvanmrežnog modela za {0} → {1}. Preuzmite ga u Postavke → Izvanmrežni prijevod.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Isključi zvuk</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Ovaj videozapis nema čitljivih tekstualnih titlova za prijevod.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Reproduciraj / pauziraj (Razmaknica)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Spremi prevedene titlove kao .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Položaj</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Brzina</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Titlovi</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Isključeno</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Zapis {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Prevedi s</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Prevedi titlove na</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Prevodi titlove na vašem računalu dok gledate. Ništa se ne šalje na internet.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Isključeno</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Prevođenje titlova… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Titlovi su prevedeni.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Spremljeno: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Glasnoća</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · proteklo {1} · preostalo oko {2}</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · proteklo {1} · procjena preostalog vremena…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>Pauzirano na {0} · proteklo {1}</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Otkaži sve</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Otkazano</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Zatvori ovaj prozor kad sve bude gotovo</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Nastavi pretvaranje</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Datoteke se još pretvaraju: {0}. Zaustaviti ih i zatvoriti prozor?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Zaustavi i zatvori</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Zaustaviti pretvaranje?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Spremljeno kao {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Nije uspjelo: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Sve su pretvorbe završene</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>Pretvoreno: {0}, neuspjelo: {1}</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Pretvaranje {0} od {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Otvori datoteku</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Pretvaranje</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Čekanje…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>O programu</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge je slobodan softver otvorenog koda pod licencom MIT: smijete ga koristiti, proučavati, mijenjati i dijeliti, pod uvjetom da zadržite ime autora i tekst licence. Isporučuje se bez ikakvog jamstva. Koristi samo .NET i ugrađene komponente sustava Windows; izvanmrežni prijevod koristi modele OPUS-MT Sveučilišta u Helsinkiju (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Autor: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Zadane postavke pretvorbe</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Jezik titlova bez oznake jezika</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Preuzmi</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Preuzmi sve jezike</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Otkazano, preuzeti modeli: {0}.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Gotovo. Preuzeti modeli: {0}; jezični parovi koje OPUS-MT ne nudi: {1}.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Svi su jezični modeli već instalirani.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Preuzeti jezične modele ({0}, ukupno oko {1} GB)? To može trajati dugo; možete otkazati u bilo kojem trenutku i zadržati već preuzeto.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Modeli između engleskog i svakog jezika, u oba smjera: titlovi se tada mogu prevoditi izvan mreže između bilo koja dva jezika</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Preuzimanje je otkazano.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Model {0} → {1} je instaliran.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Preuzmi model</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Preuzimanje modela {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Preuzimanje modela {0} od {1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Općenito</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Instalirani modeli</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Jezik</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>Licenca MIT</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Licence trećih strana</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Smanji u područje obavijesti</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Kad se smanji, prozor se skriva pokraj sata; glazba svira dalje, a izbornik ikone nudi Reproduciraj/Pauziraj, Sljedeća i Prethodna.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Mapa modela</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Još nema instaliranih modela prijevoda.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Otvori mapu</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Istodobne pretvorbe u pozadini</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>„Otvori u programu Fedia Morge” i „Raspakiraj ovdje” za arhive</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Arhive</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Zvučni formati u izborniku</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>„Dodaj u arhivu” za svaku datoteku i mapu</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Formati slika u izborniku</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Kontekstni izbornik Explorera</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Dodaje „Pretvori u” u izbornik desne tipke za slike, videozapise i glazbu, „Otvori u programu Fedia Morge” i „Raspakiraj ovdje” za arhive te „Dodaj u arhivu” za svaku datoteku i mapu. Pretvorbe se izvode u pozadini, a nova se datoteka sprema pokraj izvornika. U sustavu Windows 11 stavke su pod „Pokaži više mogućnosti”.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Prikaži „Pretvori u” u izborniku desne tipke</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Videoformati u izborniku</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Izvorni kod na GitHubu</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Postavke</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Izvanmrežni prijevod</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge prevodi titlove vlastitim neuronskim sustavom koji u cijelosti radi na vašem računalu. Svaki jezični par treba model (oko 300–950 MB), koji se jednom preuzima s Hugging Facea. Parovi bez izravnog modela prevode se preko engleskog.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Dodaj u arhivu (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Pretvori u</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Raspakiraj ovdje (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Otvori u programu Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>ugrađeni</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>autor: {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Izradi vlastiti</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Kopira aktivni izgled u novi koji možete uređivati</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Izbriši izgled</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>Izbrisati izgled „{0}”? Njegova će se mapa ukloniti.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Izgled mijenja cijeli Fedia Morge: boje, pozadinu, oblike, fontove i raspored kontrola. Kliknite izgled da biste ga uključili. Vaši su izgledi u mapi izgleda, svaki u svojoj mapi s datotekom skin.json; izmjene se odmah vide.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Kako izraditi izgled</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Instaliraj izgled…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Naziv vašeg izgleda</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Otvori mapu izgleda</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Izgledi</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Tamna</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Svijetla</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Koristi postavku sustava Windows</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Koristi postavku sustava</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>Pretvorene datoteke: {0}</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Pretvorba je dovršena</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Prikaži u mapi</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Izlaz</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Otvori Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Pauza</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Reproduciraj</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Zatvori</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Smanji</value>
+  </data>
+</root>

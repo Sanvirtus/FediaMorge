@@ -1,0 +1,105 @@
+{
+  "id": "retrowave",
+  "name": "Retrowave Sunset",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "An endless 1986 drive: a neon sun sinking behind a pink grid, sparkles and a spinning record.",
+  "baseTheme": "Dark",
+  "colors": {
+    "accent": "#FF3EA5",
+    "accentText": "#FF6EC0",
+    "onAccent": "#1A0012",
+    "surface": "#B0160A26",
+    "surfaceBorder": "#50FF3EA5",
+    "layer": "#50100620",
+    "textSecondary": "#C8A0D0"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 90,
+    "gradientStops": [
+      "#0B0320",
+      "#2A0845",
+      "#6A1260",
+      "#D4386A",
+      "#FF8A3D"
+    ],
+    "glows": [
+      {
+        "color": "#80FFB03D",
+        "centerX": 0.5,
+        "centerY": 0.95,
+        "radius": 0.35
+      },
+      {
+        "color": "#40FF3EA5",
+        "centerX": 0.5,
+        "centerY": 0.7,
+        "radius": 0.6
+      }
+    ],
+    "gridColor": "#30FF3EA5",
+    "gridSpacing": 44
+  },
+  "shape": {
+    "cornerRadius": 6,
+    "controlCornerRadius": 4,
+    "buttonShape": "Soft"
+  },
+  "fonts": {
+    "text": "Bahnschrift",
+    "heading": "Bahnschrift",
+    "numbers": "Bahnschrift"
+  },
+  "layout": {
+    "navigation": "Top",
+    "coverSide": "Left",
+    "transport": "BottomBar",
+    "coverShape": "Circle",
+    "spinCover": true
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Star",
+      "motion": "Twinkle",
+      "colors": [
+        "#FFFFFFFF",
+        "#E0FFC8F0"
+      ],
+      "count": 36,
+      "minSize": 4,
+      "maxSize": 9,
+      "speed": 1,
+      "opacity": 0.9
+    },
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Float",
+      "colors": [
+        "#50FF3EA5",
+        "#50FFA03D"
+      ],
+      "count": 4,
+      "minSize": 200,
+      "maxSize": 400,
+      "speed": 0.8,
+      "opacity": 0.7
+    },
+    {
+      "kind": "Particles",
+      "shape": "Line",
+      "motion": "Streak",
+      "colors": [
+        "#C0FF6EC0",
+        "#A0FFC8F0"
+      ],
+      "count": 3,
+      "minSize": 80,
+      "maxSize": 150,
+      "speed": 1.8,
+      "opacity": 0.7
+    }
+  ]
+}

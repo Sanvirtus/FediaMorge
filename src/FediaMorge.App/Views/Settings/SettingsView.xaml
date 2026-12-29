@@ -1,0 +1,252 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+  x:Class="FediaMorge.App.Views.Settings.SettingsView"
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:helpers="using:FediaMorge.App.Helpers"
+  xmlns:shared="using:FediaMorge.Presentation.ViewModels.Settings"
+  xmlns:viewModels="using:FediaMorge.App.ViewModels.Settings">
+
+  <UserControl.Resources>
+    <Style x:Key="SectionCard" TargetType="StackPanel">
+      <Setter Property="Spacing" Value="10" />
+      <Setter Property="Padding" Value="16" />
+      <Setter Property="CornerRadius" Value="8" />
+      <Setter Property="Background" Value="{ThemeResource CardBackgroundFillColorDefaultBrush}" />
+    </Style>
+    <DataTemplate x:Key="FormatToggleTemplate" x:DataType="viewModels:FormatToggleViewModel">
+      <CheckBox MinWidth="200" Content="{x:Bind Label}" IsChecked="{x:Bind IsEnabled, Mode=TwoWay}" />
+    </DataTemplate>
+  </UserControl.Resources>
+
+  <NavigationView x:Name="Navigation" PaneDisplayMode="Left" OpenPaneLength="300" IsBackButtonVisible="Collapsed"
+                  IsSettingsVisible="False"
+                  IsPaneToggleButtonVisible="False" SelectionChanged="OnNavigationSelectionChanged">
+    <NavigationView.MenuItems>
+      <NavigationViewItem Tag="General" Content="{helpers:Loc Key=Settings_General}">
+        <NavigationViewItem.Icon>
+          <FontIcon Glyph="&#xE713;" />
+        </NavigationViewItem.Icon>
+      </NavigationViewItem>
+      <NavigationViewItem Tag="Skins" Content="{helpers:Loc Key=Skins_Title}">
+        <NavigationViewItem.Icon>
+          <FontIcon Glyph="&#xE790;" />
+        </NavigationViewItem.Icon>
+      </NavigationViewItem>
+      <NavigationViewItem Tag="Shell" Content="{helpers:Loc Key=Settings_ShellIntegration}">
+        <NavigationViewItem.Icon>
+          <FontIcon Glyph="&#xE8A7;" />
+        </NavigationViewItem.Icon>
+      </NavigationViewItem>
+      <NavigationViewItem Tag="Conversion" Content="{helpers:Loc Key=Settings_Conversion}">
+        <NavigationViewItem.Icon>
+          <FontIcon Glyph="&#xE8AB;" />
+        </NavigationViewItem.Icon>
+      </NavigationViewItem>
+      <NavigationViewItem Tag="Translation" Content="{helpers:Loc Key=Settings_Translation}">
+        <NavigationViewItem.Icon>
+          <FontIcon Glyph="&#xF2B7;" />
+        </NavigationViewItem.Icon>
+      </NavigationViewItem>
+    </NavigationView.MenuItems>
+    <NavigationView.FooterMenuItems>
+      <NavigationViewItem Tag="About" Content="{helpers:Loc Key=Settings_About}">
+        <NavigationViewItem.Icon>
+          <FontIcon Glyph="&#xE946;" />
+        </NavigationViewItem.Icon>
+      </NavigationViewItem>
+    </NavigationView.FooterMenuItems>
+
+    <Grid>
+      <ScrollViewer x:Name="GeneralPage" Padding="28,16,28,24" Visibility="Collapsed">
+        <StackPanel MaxWidth="820" HorizontalAlignment="Left" Spacing="16">
+          <TextBlock Style="{StaticResource SubtitleTextBlockStyle}" Text="{helpers:Loc Key=Settings_General}" />
+          <StackPanel Style="{StaticResource SectionCard}">
+            <ComboBox MinWidth="300" Header="{helpers:Loc Key=Settings_Language}"
+                      ItemsSource="{x:Bind ViewModel.Languages}"
+                      SelectedIndex="{x:Bind ViewModel.SelectedLanguageIndex, Mode=TwoWay}" />
+            <ComboBox MinWidth="300" Header="{helpers:Loc Key=Settings_Theme}" ItemsSource="{x:Bind ViewModel.Themes}"
+                      SelectedIndex="{x:Bind ViewModel.SelectedThemeIndex, Mode=TwoWay}" />
+            <ToggleSwitch OnContent="" OffContent="" Header="{helpers:Loc Key=Settings_MinimizeToTray}"
+                          IsOn="{x:Bind ViewModel.MinimizeToTray, Mode=TwoWay}" />
+            <TextBlock TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                       Text="{helpers:Loc Key=Settings_MinimizeToTray_Description}" />
+          </StackPanel>
+        </StackPanel>
+      </ScrollViewer>
+      <!-- The gallery uses the whole width, so a wide or full-screen window shows more skins per row. -->
+      <ScrollViewer x:Name="SkinsPage" Padding="28,16,28,24" Visibility="Collapsed">
+        <StackPanel HorizontalAlignment="Stretch" Spacing="16">
+          <TextBlock Style="{StaticResource SubtitleTextBlockStyle}" Text="{helpers:Loc Key=Skins_Title}" />
+          <StackPanel Style="{StaticResource SectionCard}">
+            <ContentControl x:Name="SkinGalleryHost" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch" />
+          </StackPanel>
+        </StackPanel>
+      </ScrollViewer>
+      <ScrollViewer x:Name="ShellPage" Padding="28,16,28,24" Visibility="Collapsed">
+        <StackPanel MaxWidth="820" HorizontalAlignment="Left" Spacing="16">
+          <TextBlock Style="{StaticResource SubtitleTextBlockStyle}" Text="{helpers:Loc Key=Settings_ShellIntegration}" />
+          <StackPanel Style="{StaticResource SectionCard}">
+            <ToggleSwitch OnContent="" OffContent="" Header="{helpers:Loc Key=Settings_ShellIntegration_Toggle}"
+                          IsOn="{x:Bind ViewModel.IsShellIntegrationEnabled, Mode=TwoWay}" />
+            <TextBlock TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                       Text="{helpers:Loc Key=Settings_ShellIntegration_Description}" />
+            <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}"
+                       Text="{helpers:Loc Key=Settings_ShellImageFormats}" />
+            <ItemsRepeater ItemsSource="{x:Bind ViewModel.ImageFormats}"
+                           ItemTemplate="{StaticResource FormatToggleTemplate}">
+              <ItemsRepeater.Layout>
+                <UniformGridLayout MinItemWidth="210" MinColumnSpacing="8" />
+              </ItemsRepeater.Layout>
+            </ItemsRepeater>
+            <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}"
+                       Text="{helpers:Loc Key=Settings_ShellVideoFormats}" />
+            <ItemsRepeater ItemsSource="{x:Bind ViewModel.VideoFormats}"
+                           ItemTemplate="{StaticResource FormatToggleTemplate}">
+              <ItemsRepeater.Layout>
+                <UniformGridLayout MinItemWidth="210" MinColumnSpacing="8" />
+              </ItemsRepeater.Layout>
+            </ItemsRepeater>
+            <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}"
+                       Text="{helpers:Loc Key=Settings_ShellAudioFormats}" />
+            <ItemsRepeater ItemsSource="{x:Bind ViewModel.AudioFormats}"
+                           ItemTemplate="{StaticResource FormatToggleTemplate}">
+              <ItemsRepeater.Layout>
+                <UniformGridLayout MinItemWidth="210" MinColumnSpacing="8" />
+              </ItemsRepeater.Layout>
+            </ItemsRepeater>
+            <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}"
+                       Text="{helpers:Loc Key=Settings_ShellArchives}" />
+            <CheckBox Content="{helpers:Loc Key=Settings_ShellArchiveVerbs}"
+                      IsChecked="{x:Bind ViewModel.ShellArchiveVerbs, Mode=TwoWay}" />
+            <CheckBox Content="{helpers:Loc Key=Settings_ShellCompressVerb}"
+                      IsChecked="{x:Bind ViewModel.ShellCompressVerb, Mode=TwoWay}" />
+            <TextBlock TextWrapping="Wrap" Foreground="{ThemeResource SystemFillColorCriticalBrush}"
+                       Text="{x:Bind ViewModel.ShellStatus, Mode=OneWay}" />
+          </StackPanel>
+        </StackPanel>
+      </ScrollViewer>
+      <ScrollViewer x:Name="ConversionPage" Padding="28,16,28,24" Visibility="Collapsed">
+        <StackPanel MaxWidth="820" HorizontalAlignment="Left" Spacing="16">
+          <TextBlock Style="{StaticResource SubtitleTextBlockStyle}" Text="{helpers:Loc Key=Settings_Conversion}" />
+          <StackPanel Style="{StaticResource SectionCard}">
+            <Slider Width="360" HorizontalAlignment="Left" Header="{helpers:Loc Key=Convert_Quality}" Minimum="1"
+                    Maximum="100" StepFrequency="1"
+                    Value="{x:Bind ViewModel.ImageQuality, Mode=TwoWay}" />
+            <ToggleSwitch OnContent="" OffContent="" Header="{helpers:Loc Key=Convert_PreferCopy}"
+                          IsOn="{x:Bind ViewModel.PreferStreamCopy, Mode=TwoWay}" />
+            <ToggleSwitch OnContent="" OffContent="" Header="{helpers:Loc Key=Convert_Hardware}"
+                          IsOn="{x:Bind ViewModel.UseHardwareAcceleration, Mode=TwoWay}" />
+            <NumberBox HorizontalAlignment="Left" Header="{helpers:Loc Key=Settings_ParallelJobs}" Minimum="1"
+                       Maximum="16" SpinButtonPlacementMode="Inline"
+                       Value="{x:Bind ViewModel.MaxParallelJobs, Mode=TwoWay}" />
+          </StackPanel>
+        </StackPanel>
+      </ScrollViewer>
+      <ScrollViewer x:Name="TranslationPage" Padding="28,16,28,24" Visibility="Collapsed">
+        <StackPanel MaxWidth="820" HorizontalAlignment="Left" Spacing="16">
+          <TextBlock Style="{StaticResource SubtitleTextBlockStyle}" Text="{helpers:Loc Key=Settings_Translation}" />
+          <StackPanel Style="{StaticResource SectionCard}">
+            <TextBlock TextWrapping="Wrap" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                       Text="{helpers:Loc Key=Settings_Translation_Description}" />
+            <ComboBox MinWidth="300" Header="{helpers:Loc Key=Settings_DefaultSubtitleLanguage}"
+                      ItemsSource="{x:Bind ViewModel.Languages}"
+                      SelectedIndex="{x:Bind ViewModel.DefaultSubtitleLanguageIndex, Mode=TwoWay}" />
+
+            <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}"
+                       Text="{helpers:Loc Key=Settings_InstalledModels}" />
+            <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                       Text="{helpers:Loc Key=Settings_NoModels}"
+                       Visibility="{x:Bind ViewModel.TranslationModels.HasNoModels, Mode=OneWay}" />
+            <ItemsRepeater ItemsSource="{x:Bind ViewModel.TranslationModels.InstalledModels}">
+              <ItemsRepeater.ItemTemplate>
+                <DataTemplate x:DataType="shared:InstalledModelViewModel">
+                  <Grid ColumnSpacing="8" Padding="0,2">
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <TextBlock VerticalAlignment="Center" Text="{x:Bind Label}" />
+                    <Button Grid.Column="1" Command="{x:Bind DeleteCommand}">
+                      <FontIcon FontSize="14" Glyph="&#xE74D;" />
+                    </Button>
+                  </Grid>
+                </DataTemplate>
+              </ItemsRepeater.ItemTemplate>
+            </ItemsRepeater>
+            <Grid ColumnSpacing="8">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <TextBox Header="{helpers:Loc Key=Settings_ModelsFolder}" IsReadOnly="True"
+                       Text="{x:Bind ViewModel.TranslationModels.ModelsDirectory, Mode=OneWay}" />
+              <Button Grid.Column="1" VerticalAlignment="Bottom" Click="OnOpenModelsFolder"
+                      Content="{helpers:Loc Key=Settings_OpenFolder}" />
+            </Grid>
+
+            <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}"
+                       Text="{helpers:Loc Key=Settings_DownloadModel}" />
+            <!-- The languages share one row and the buttons get the next, so nothing is cut off in a narrow window. -->
+            <Grid ColumnSpacing="8">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" /><ColumnDefinition Width="*" />
+              </Grid.ColumnDefinitions>
+              <ComboBox HorizontalAlignment="Stretch" Header="{helpers:Loc Key=Convert_TranslateFrom}"
+                        ItemsSource="{x:Bind ViewModel.TranslationModels.Languages}"
+                        SelectedIndex="{x:Bind ViewModel.TranslationModels.DownloadSourceIndex, Mode=TwoWay}" />
+              <ComboBox Grid.Column="1" HorizontalAlignment="Stretch" Header="{helpers:Loc Key=Convert_TranslateTo}"
+                        ItemsSource="{x:Bind ViewModel.TranslationModels.Languages}"
+                        SelectedIndex="{x:Bind ViewModel.TranslationModels.DownloadTargetIndex, Mode=TwoWay}" />
+            </Grid>
+            <StackPanel Orientation="Horizontal" Spacing="8">
+              <Button Style="{StaticResource AccentButtonStyle}"
+                      Command="{x:Bind ViewModel.TranslationModels.DownloadCommand}"
+                      Content="{helpers:Loc Key=Settings_Download}" />
+              <Button Click="OnDownloadAllModels"
+                      IsEnabled="{x:Bind ViewModel.TranslationModels.CanDownload, Mode=OneWay}"
+                      ToolTipService.ToolTip="{helpers:Loc Key=Settings_DownloadAll_Tooltip}">
+                <StackPanel Orientation="Horizontal" Spacing="8">
+                  <FontIcon FontSize="14" Glyph="&#xE896;" />
+                  <TextBlock Text="{helpers:Loc Key=Settings_DownloadAll}" />
+                </StackPanel>
+              </Button>
+              <Button Command="{x:Bind ViewModel.TranslationModels.CancelDownloadCommand}"
+                      Content="{helpers:Loc Key=Common_Cancel}"
+                      Visibility="{x:Bind ViewModel.TranslationModels.IsDownloading, Mode=OneWay}" />
+            </StackPanel>
+            <ProgressBar Maximum="100" Value="{x:Bind ViewModel.TranslationModels.DownloadProgress, Mode=OneWay}"
+                         Visibility="{x:Bind ViewModel.TranslationModels.IsDownloading, Mode=OneWay}" />
+            <TextBlock TextWrapping="Wrap" Text="{x:Bind ViewModel.TranslationModels.StatusText, Mode=OneWay}" />
+          </StackPanel>
+        </StackPanel>
+      </ScrollViewer>
+      <ScrollViewer x:Name="AboutPage" Padding="28,16,28,24" Visibility="Collapsed">
+        <StackPanel MaxWidth="820" HorizontalAlignment="Left" Spacing="16">
+          <TextBlock Style="{StaticResource SubtitleTextBlockStyle}" Text="{helpers:Loc Key=Settings_About}" />
+          <StackPanel Style="{StaticResource SectionCard}">
+            <TextBlock Style="{StaticResource BodyStrongTextBlockStyle}" Text="{x:Bind ViewModel.VersionText}" />
+            <HyperlinkButton Padding="0" Content="{x:Bind ViewModel.AuthorText}"
+                             NavigateUri="{x:Bind ViewModel.AuthorProfile}" />
+            <TextBlock TextWrapping="Wrap" Text="{helpers:Loc Key=Settings_AboutText}" />
+            <!-- One link per line: side by side they do not fit in most languages. -->
+            <StackPanel Margin="-12,0,0,0">
+              <HyperlinkButton Content="{helpers:Loc Key=Settings_SourceCode}"
+                               NavigateUri="{x:Bind ViewModel.SourceRepository}" />
+              <HyperlinkButton Content="{helpers:Loc Key=Settings_License}"
+                               NavigateUri="{x:Bind ViewModel.LicenseText}" />
+              <HyperlinkButton Content="{helpers:Loc Key=Settings_ThirdPartyLicenses}"
+                               Click="OnOpenThirdPartyLicenses" />
+              <HyperlinkButton Content="{helpers:Loc Key=Error_OpenLog}" Click="OnOpenLogFolder"
+                               ToolTipService.ToolTip="{helpers:Loc Key=Error_OpenLog_Tooltip}" />
+              <HyperlinkButton Content="OPUS-MT (Helsinki-NLP) — CC BY 4.0"
+                               NavigateUri="https://github.com/Helsinki-NLP/Opus-MT" />
+            </StackPanel>
+          </StackPanel>
+        </StackPanel>
+      </ScrollViewer>
+    </Grid>
+  </NavigationView>
+</UserControl>

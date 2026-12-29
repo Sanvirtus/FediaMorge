@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- ZIP, 7z, TAR, GZIP and Brotli archives: listing, extracting and creating. -->
+  <Import Project="..\FediaMorge.Library.props"/>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FediaMorge.Common\FediaMorge.Common.csproj"/>
+    <ProjectReference Include="..\FediaMorge.Compression\FediaMorge.Compression.csproj"/>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="FediaMorge.Compression.Enums"/>
+    <Using Include="FediaMorge.Compression.Models"/>
+    <Using Include="FediaMorge.Archives.Enums"/>
+    <Using Include="FediaMorge.Archives.Models"/>
+    <Using Include="FediaMorge.Archives.Interfaces"/>
+  </ItemGroup>
+
+</Project>

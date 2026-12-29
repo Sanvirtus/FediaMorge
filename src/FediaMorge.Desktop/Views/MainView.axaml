@@ -1,0 +1,123 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+    x:Class="FediaMorge.Desktop.Views.MainView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    xmlns:viewModels="using:FediaMorge.Desktop.ViewModels"
+    xmlns:views="using:FediaMorge.Desktop.Views"
+    x:DataType="viewModels:MainViewModel">
+
+    <UserControl.Styles>
+        <Style Selector="Border.page">
+            <Setter Property="CornerRadius" Value="{DynamicResource SkinCardCornerRadius}" />
+        </Style>
+        <Style Selector="Border.page.full">
+            <Setter Property="CornerRadius" Value="0" />
+        </Style>
+    </UserControl.Styles>
+
+    <Panel>
+        <views:SkinBackdrop x:Name="Backdrop" />
+        <views:ParticleLayer x:Name="Particles" />
+
+        <DockPanel x:Name="Frame" Margin="12">
+            <Border x:Name="Navigation" DockPanel.Dock="Left" IsVisible="{Binding !IsFullScreen}">
+                <WrapPanel x:Name="PageButtons" ItemSpacing="6" LineSpacing="6">
+                    <RadioButton Classes="page" GroupName="Page" IsChecked="{Binding IsPlaylist}">
+                        <StackPanel Spacing="4">
+                            <PathIcon Data="{StaticResource Icon.Playlist}" />
+                            <TextBlock HorizontalAlignment="Center" FontSize="12"
+                                       Text="{helpers:Loc Music_PlaylistTab}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton Classes="page" GroupName="Page" IsChecked="{Binding IsRadio}">
+                        <StackPanel Spacing="4">
+                            <PathIcon Data="{StaticResource Icon.Radio}" />
+                            <TextBlock HorizontalAlignment="Center" FontSize="12" Text="{helpers:Loc Music_RadioTab}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton Classes="page" GroupName="Page" IsChecked="{Binding IsGenerator}">
+                        <StackPanel Spacing="4">
+                            <PathIcon Data="{StaticResource Icon.Generator}" />
+                            <TextBlock HorizontalAlignment="Center" FontSize="12"
+                                       Text="{helpers:Loc Music_GeneratorTab}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton Classes="page" GroupName="Page" IsChecked="{Binding IsViewer}">
+                        <StackPanel Spacing="4">
+                            <PathIcon Data="{StaticResource Icon.Image}" />
+                            <TextBlock HorizontalAlignment="Center" FontSize="12" Text="{helpers:Loc Main_Open}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton Classes="page" GroupName="Page" IsChecked="{Binding IsConvert}">
+                        <StackPanel Spacing="4">
+                            <PathIcon Data="{StaticResource Icon.Convert}" />
+                            <TextBlock HorizontalAlignment="Center" FontSize="12" Text="{helpers:Loc Main_Convert}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton Classes="page" GroupName="Page" IsChecked="{Binding IsArchive}">
+                        <StackPanel Spacing="4">
+                            <PathIcon Data="{StaticResource Icon.Archive}" />
+                            <TextBlock HorizontalAlignment="Center" FontSize="12"
+                                       Text="{helpers:Loc Settings_ShellArchives}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton Classes="page" GroupName="Page" IsChecked="{Binding IsCompress}">
+                        <StackPanel Spacing="4">
+                            <PathIcon Data="{StaticResource Icon.Compress}" />
+                            <TextBlock HorizontalAlignment="Center" FontSize="12" Text="{helpers:Loc Main_Compress}" />
+                        </StackPanel>
+                    </RadioButton>
+                    <RadioButton Classes="page" GroupName="Page" IsChecked="{Binding IsSettings}">
+                        <StackPanel Spacing="4">
+                            <PathIcon Data="{StaticResource Icon.Settings}" />
+                            <TextBlock HorizontalAlignment="Center" FontSize="12" Text="{helpers:Loc Main_Settings}" />
+                        </StackPanel>
+                    </RadioButton>
+                </WrapPanel>
+            </Border>
+
+            <views:PlayerBar DockPanel.Dock="Bottom" Margin="0,12,0,0" DataContext="{Binding Player}"
+                             IsVisible="{Binding $parent[UserControl].((viewModels:MainViewModel)DataContext).IsPlayerVisible}" />
+
+            <Border DockPanel.Dock="Top" Margin="0,0,0,12" Padding="14,8"
+                    CornerRadius="{DynamicResource SkinCardCornerRadius}"
+                    Background="#C42B1C" IsVisible="{Binding HasError}">
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                    <TextBlock VerticalAlignment="Center" Foreground="White" TextWrapping="Wrap"
+                               Text="{Binding ErrorMessage}" />
+                    <Button Grid.Column="1" Classes="tool" Foreground="White" Command="{Binding CloseErrorCommand}">
+                        <PathIcon Data="{StaticResource Icon.Close}" />
+                    </Button>
+                </Grid>
+            </Border>
+
+            <Border Classes="page" Classes.full="{Binding IsFullScreen}" Background="{DynamicResource SkinLayerBrush}"
+                    ClipToBounds="True">
+                <Panel>
+                    <views:PlaylistView DataContext="{Binding Playlist}"
+                                        IsVisible="{Binding $parent[UserControl].((viewModels:MainViewModel)DataContext).IsPlaylist}" />
+                    <views:RadioView DataContext="{Binding Radio}"
+                                     IsVisible="{Binding $parent[UserControl].((viewModels:MainViewModel)DataContext).IsRadio}" />
+                    <views:GeneratorView DataContext="{Binding Generator}"
+                                         IsVisible="{Binding $parent[UserControl].((viewModels:MainViewModel)DataContext).IsGenerator}" />
+                    <views:ViewerView
+                        IsVisible="{Binding IsViewer}" />
+                    <views:ConvertView DataContext="{Binding Conversion}"
+                                       IsVisible="{Binding $parent[UserControl].((viewModels:MainViewModel)DataContext).IsConvert}" />
+                    <views:ArchiveView x:Name="ArchivePage" DataContext="{Binding Archive}"
+                                       IsVisible="{Binding $parent[UserControl].((viewModels:MainViewModel)DataContext).IsArchive}" />
+                    <views:CreateArchiveView DataContext="{Binding Compress}"
+                                             IsVisible="{Binding $parent[UserControl].((viewModels:MainViewModel)DataContext).IsCompress}" />
+                    <views:SettingsView DataContext="{Binding Settings}"
+                                        IsVisible="{Binding $parent[UserControl].((viewModels:MainViewModel)DataContext).IsSettings}" />
+                </Panel>
+            </Border>
+        </DockPanel>
+    </Panel>
+</UserControl>

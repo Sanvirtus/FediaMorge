@@ -1,0 +1,85 @@
+{
+  "id": "desert",
+  "name": "Desert Dunes",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Midday over the dunes: warm sand tones, shimmering heat and dust carried by the wind.",
+  "baseTheme": "Light",
+  "colors": {
+    "accent": "#C8641E",
+    "accentText": "#A04C10",
+    "onAccent": "#FFFFFF",
+    "surface": "#C0FFF8EC",
+    "surfaceBorder": "#50C8641E",
+    "layer": "#60FFF2DE",
+    "textSecondary": "#7A5C40"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 90,
+    "gradientStops": [
+      "#FCE8C8",
+      "#F6D3A0",
+      "#EDB878",
+      "#D8925A"
+    ],
+    "glows": [
+      {
+        "color": "#90FFF4D0",
+        "centerX": 0.8,
+        "centerY": 0.1,
+        "radius": 0.35
+      },
+      {
+        "color": "#40FF9A50",
+        "centerX": 0.2,
+        "centerY": 0.9,
+        "radius": 0.6
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 10,
+    "controlCornerRadius": 6,
+    "buttonShape": "Soft"
+  },
+  "fonts": {
+    "heading": "Bahnschrift"
+  },
+  "layout": {
+    "navigation": "Top",
+    "coverSide": "Left",
+    "transport": "BottomBar",
+    "coverShape": "Rounded"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Float",
+      "colors": [
+        "#50FFFFFF"
+      ],
+      "count": 4,
+      "minSize": 200,
+      "maxSize": 380,
+      "speed": 0.8,
+      "opacity": 0.7
+    },
+    {
+      "kind": "Particles",
+      "shape": "Circle",
+      "motion": "Wind",
+      "colors": [
+        "#A0C8925A",
+        "#80A0703C",
+        "#90E8B878"
+      ],
+      "count": 70,
+      "minSize": 1.5,
+      "maxSize": 4,
+      "speed": 1.4,
+      "opacity": 0.8
+    }
+  ]
+}

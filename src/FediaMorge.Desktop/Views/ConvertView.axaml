@@ -1,0 +1,125 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+    x:Class="FediaMorge.Desktop.Views.ConvertView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    xmlns:ffmpeg="using:FediaMorge.FFmpeg.Services"
+    xmlns:conversion="using:FediaMorge.Presentation.ViewModels.Conversion"
+    x:DataType="conversion:ConversionViewModel">
+
+    <Grid RowDefinitions="*,Auto" RowSpacing="8" Margin="16,12">
+        <ScrollViewer>
+            <StackPanel Spacing="12">
+                <TextBlock Classes="heading" Text="{helpers:Loc Convert_Title}" />
+                <Border Classes="card">
+                    <StackPanel Spacing="8" IsEnabled="{Binding !IsRunning}">
+                        <TextBlock Text="{helpers:Loc Convert_Input}" />
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                            <TextBox IsReadOnly="True" Text="{Binding InputPath, Mode=OneWay}" />
+                            <Button Grid.Column="1" Content="{helpers:Loc Common_Browse}" Click="OnBrowseInputClick" />
+                        </Grid>
+                        <TextBlock Text="{helpers:Loc Convert_TargetFormat}" />
+                        <ComboBox MinWidth="280" ItemsSource="{Binding Targets}"
+                                  SelectedIndex="{Binding SelectedTargetIndex}" />
+                        <TextBlock Text="{helpers:Loc Convert_Output}" />
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                            <TextBox IsReadOnly="True" PlaceholderText="{helpers:Loc Convert_OutputAutomatic}"
+                                     Text="{Binding OutputPath, Mode=OneWay}" />
+                            <Button Grid.Column="1" Content="{helpers:Loc Common_Browse}" Click="OnBrowseOutputClick" />
+                        </Grid>
+                    </StackPanel>
+                </Border>
+
+                <Border Classes="card" IsVisible="{Binding IsImage}">
+                    <Grid ColumnDefinitions="Auto,*,40" ColumnSpacing="12">
+                        <TextBlock VerticalAlignment="Center" Text="{helpers:Loc Convert_Quality}" />
+                        <Slider Grid.Column="1" Minimum="1" Maximum="100" IsSnapToTickEnabled="True" TickFrequency="1"
+                                Value="{Binding Quality}" AutomationProperties.Name="{helpers:Loc Convert_Quality}" />
+                        <TextBlock Grid.Column="2" VerticalAlignment="Center" Text="{Binding Quality, StringFormat=0}" />
+                    </Grid>
+                </Border>
+
+                <Border Classes="card" IsVisible="{Binding AudioSection.HasTracks}">
+                    <StackPanel Spacing="8" IsEnabled="{Binding !IsRunning}">
+                        <TextBlock FontWeight="SemiBold" Text="{helpers:Loc Convert_AudioTracks}" />
+                        <WrapPanel ItemSpacing="16">
+                            <RadioButton GroupName="AudioSection" Content="{helpers:Loc Convert_KeepAll}"
+                                         IsChecked="{Binding AudioSection.ModeIndex, Converter={x:Static helpers:IndexConverter.Instance}, ConverterParameter=0}" />
+                            <RadioButton GroupName="AudioSection" Content="{helpers:Loc Convert_KeepSelected}"
+                                         IsChecked="{Binding AudioSection.ModeIndex, Converter={x:Static helpers:IndexConverter.Instance}, ConverterParameter=1}" />
+                            <RadioButton GroupName="AudioSection" Content="{helpers:Loc Convert_RemoveAll}"
+                                         IsChecked="{Binding AudioSection.ModeIndex, Converter={x:Static helpers:IndexConverter.Instance}, ConverterParameter=2}" />
+                        </WrapPanel>
+                        <ItemsControl ItemsSource="{Binding AudioSection.Tracks}"
+                                      IsEnabled="{Binding AudioSection.IsTrackListEnabled}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate x:DataType="conversion:SelectableTrackViewModel">
+                                    <CheckBox IsChecked="{Binding IsSelected}" Content="{Binding Label}" />
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Border>
+
+                <Border Classes="card" IsVisible="{Binding SubtitleSection.HasTracks}">
+                    <StackPanel Spacing="8" IsEnabled="{Binding !IsRunning}">
+                        <TextBlock FontWeight="SemiBold" Text="{helpers:Loc Convert_SubtitleTracks}" />
+                        <WrapPanel ItemSpacing="16">
+                            <RadioButton GroupName="SubtitleSection" Content="{helpers:Loc Convert_KeepAll}"
+                                         IsChecked="{Binding SubtitleSection.ModeIndex, Converter={x:Static helpers:IndexConverter.Instance}, ConverterParameter=0}" />
+                            <RadioButton GroupName="SubtitleSection" Content="{helpers:Loc Convert_KeepSelected}"
+                                         IsChecked="{Binding SubtitleSection.ModeIndex, Converter={x:Static helpers:IndexConverter.Instance}, ConverterParameter=1}" />
+                            <RadioButton GroupName="SubtitleSection" Content="{helpers:Loc Convert_RemoveAll}"
+                                         IsChecked="{Binding SubtitleSection.ModeIndex, Converter={x:Static helpers:IndexConverter.Instance}, ConverterParameter=2}" />
+                        </WrapPanel>
+                        <ItemsControl ItemsSource="{Binding SubtitleSection.Tracks}"
+                                      IsEnabled="{Binding SubtitleSection.IsTrackListEnabled}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate x:DataType="conversion:SelectableTrackViewModel">
+                                    <CheckBox IsChecked="{Binding IsSelected}" Content="{Binding Label}" />
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                        <TextBlock Classes="secondary" TextWrapping="Wrap" Text="{helpers:Loc Convert_SubtitlesNote}" />
+                        <CheckBox IsChecked="{Binding IsTranslationEnabled}"
+                                  Content="{helpers:Loc Convert_TranslateSubtitles}" />
+                        <WrapPanel ItemSpacing="8" IsVisible="{Binding IsTranslationEnabled}">
+                            <ComboBox MinWidth="220" ItemsSource="{Binding SubtitleTracks}"
+                                      SelectedIndex="{Binding TranslationSourceIndex}"
+                                      ToolTip.Tip="{helpers:Loc Convert_TranslateFrom}"
+                                      AutomationProperties.Name="{helpers:Loc Convert_TranslateFrom}" />
+                            <ComboBox MinWidth="220" ItemsSource="{Binding TranslationLanguages}"
+                                      SelectedIndex="{Binding TranslationTargetIndex}"
+                                      ToolTip.Tip="{helpers:Loc Convert_TranslateTo}"
+                                      AutomationProperties.Name="{helpers:Loc Convert_TranslateTo}" />
+                        </WrapPanel>
+                    </StackPanel>
+                </Border>
+
+                <CheckBox IsVisible="{Binding IsVideo}" IsChecked="{Binding PreferStreamCopy}"
+                          Content="{helpers:Loc Convert_PreferCopy}"
+                          ToolTip.Tip="{helpers:Loc Convert_PreferCopy_Tooltip}" />
+                <TextBlock Foreground="#E08A00" TextWrapping="Wrap" Text="{Binding Warnings}"
+                           IsVisible="{Binding Warnings, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="1" Spacing="6">
+            <ProgressBar Maximum="100" Value="{Binding ProgressValue}" />
+            <TextBlock FontWeight="SemiBold" Text="{Binding ProgressText}" />
+            <TextBlock TextWrapping="Wrap" Text="{Binding StatusText}" />
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+                <Button Content="{Binding PauseResumeLabel}" Command="{Binding PauseResumeCommand}"
+                        IsVisible="{x:Static ffmpeg:FFmpegVideoConversionService.CanPause}" />
+                <Button Content="{helpers:Loc Convert_OpenFolder}" Command="{Binding OpenFolderCommand}" />
+                <Button Content="{helpers:Loc Common_Cancel}" Command="{Binding CancelCommand}" />
+                <Button Classes="accent" Content="{helpers:Loc Convert_Start}" Command="{Binding StartCommand}" />
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</UserControl>

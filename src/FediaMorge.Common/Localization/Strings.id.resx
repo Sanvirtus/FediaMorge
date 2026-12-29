@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'id'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Tambah file…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Tambah folder…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>Dibatalkan.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>Tidak dapat membuka arsip “{0}”: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Kompres</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Kompres</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Selesai: {0}, {1}, dalam {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Letakkan file dan folder di sini</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Folder ini kosong</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>Simpan keduanya (file baru diberi nomor)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>File dengan nama yang sama sudah ada di folder ini: {0}. Apa yang harus dilakukan?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Ganti file yang ada</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Lewati dan pertahankan file yang ada</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Beberapa file sudah ada</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Ekstrak di sini</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Ekstrak semuanya ke folder baru di samping arsip</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Ekstrak yang dipilih…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Ekstrak ke…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Diekstrak ke {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Mengekstrak… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} file</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Kompresi</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>Tercepat</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>Maksimum</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Simpan (tanpa kompresi)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Kompresi lebih kuat menghasilkan arsip lebih kecil tetapi lebih lama</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Diubah</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Nama</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>Membuka {0}…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Simpan sebagai</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Terkompresi</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Mengemas… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Hapus dari daftar</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Tampilkan di folder</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Buka folder</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Ukuran</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>File dan folder</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Naik</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Telusuri…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Trek audio</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Konversi dibatalkan.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Selesai: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Konversi gagal: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Gunakan akselerasi perangkat keras (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>File sumber</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Simpan semua</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Simpan yang dipilih</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Tampilkan di folder</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>File hasil</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Otomatis: nama_converted.ext di samping sumber</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Jeda</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Salin aliran yang kompatibel tanpa enkode ulang (cepat)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Jika kontainer tujuan mendukung codec yang ada, aliran disalin apa adanya alih-alih dienkode ulang.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Membaca trek…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Kualitas</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Hapus semua</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Lanjutkan</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Mengonversi…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Konversi</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Trek subtitle</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 dan WMV tidak dapat menyimpan subtitle teks, jadi subtitle yang disimpan (dan diterjemahkan) dibuat sebagai file .srt di samping video hasil konversi.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Konversi ke</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Konversi media</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Terjemahkan dari</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Terjemahkan subtitle secara offline</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Terjemahkan ke</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV hanya dienkode dengan CPU dan bisa sangat lama untuk video besar. MP4 (H.264) memakai kartu grafis dan biasanya berkali-kali lebih cepat.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Terjadi kesalahan tak terduga dan Fedia Morge harus ditutup. Detailnya disimpan di file ini: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Terjadi kesalahan tak terduga. Anda dapat terus bekerja, tetapi jika ada yang aneh, mulai ulang Fedia Morge. Detailnya disimpan di log.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Buka folder log</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Log tetap berada di PC Anda. Isinya bisa memuat nama file, jadi periksa dahulu sebelum mengirimkannya kepada siapa pun.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Terjadi masalah</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Ini memerlukan program gratis ffmpeg. Instal dengan "{0}", lalu coba lagi.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>Subtitle SubRip</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Tambahkan ke mix</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Kosongkan mix</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Pilih genre dan Fedia Morge langsung menggubah, memainkan, dan me-mix lagu orisinal: tanpa sampel, tanpa internet, tidak pernah sama. “Berikutnya” menulis lagu baru dalam genre yang sama. Centang beberapa genre lalu tekan “Putar mix” untuk berpindah secara acak di antaranya.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Lagu baru</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Putar mix ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Simpan lagu</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Disimpan: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Menyimpan… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Pilih semua</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Beri saya kejutan</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Akustik</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Band</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Santai</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Musik film</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Elektronik</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hip-hop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Dunia</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balkan</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Barok</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Keltik</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Klasik</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Thriller gelap</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Asia Timur</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Folk</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Heroik</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>India</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Mars</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Abad Pertengahan</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Meditasi</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Timur Tengah</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Nokturno piano</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polka</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steel band</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Ukuran sebenarnya (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Paskan ke jendela</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Perbesar</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Perkecil</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Kembali ke arsip</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Kompres</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Kemas file dan folder ke dalam arsip</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Konversi</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Konversi file yang terbuka ke format lain (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Letakkan gambar atau video di sini</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>Mendukung PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM, dan lainnya</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Musik &amp; radio</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Pemutar musik, daftar putar, dan radio internet</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Buka</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Buka gambar atau video (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Bahasa, tema, menu Explorer, dan model terjemahan</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>“{0}” bukan file gambar atau video yang didukung.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Tambah file</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Tambah folder</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>Tambah stasiun</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Tambah URL streaming</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Keseimbangan</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Keseimbangan speaker kiri dan kanan (klik dua kali untuk ke tengah)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Kosongkan daftar putar</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Musik saya</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Hapus daftar putar</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>Hapus daftar putar “{0}”? File musiknya tidak ikut dihapus.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>Edit stasiun</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Letakkan file atau folder musik di sini, atau gunakan “Tambah file”.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Ekspor</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Buka pemutar lengkap</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Generator</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>Impor</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Pemutar mini</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Beralih ke pemutar ringkas yang tetap di atas jendela lain</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Daftar putar baru</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Berikutnya</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>Mengudara</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>Tidak dapat memutar “{0}”: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Daftar putar</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Nama daftar putar</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} trek · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Daftar putar</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Sebelumnya</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Klik dua kali stasiun untuk mendengarkan. Tautan streaming (.pls, .m3u) dan streaming langsung Icecast/Shoutcast didukung.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Radio</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Hapus yang dipilih</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>Hapus stasiun</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>Hapus stasiun “{0}”?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Ganti nama daftar putar</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Ulangi semua</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Tanpa pengulangan</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Ulangi trek ini</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Cari di daftar putar</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Acak</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Deskripsi</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>Nama stasiun</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Alamat streaming (http:// atau https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Judul (opsional)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>Mundur 10 detik (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Keluar dari layar penuh (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>Maju 10 detik (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Layar penuh (F11, Enter, atau klik tengah)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Memuat subtitle…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>Tidak ada model offline untuk {0} → {1}. Unduh di Pengaturan → Terjemahan offline.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Bisukan</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Video ini tidak memiliki subtitle teks yang dapat diterjemahkan.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Putar / jeda (Spasi)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Simpan subtitle terjemahan sebagai .srt</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Posisi</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Kecepatan</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Subtitle</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Mati</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Trek {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Terjemahkan dari</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Terjemahkan subtitle ke</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Menerjemahkan subtitle di PC Anda saat Anda menonton. Tidak ada yang dikirim ke internet.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Mati</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Menerjemahkan subtitle… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Subtitle telah diterjemahkan.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Disimpan: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · {1} berlalu · sekitar {2} lagi</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · {1} berlalu · memperkirakan sisa waktu…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>Dijeda di {0} · {1} berlalu</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Batalkan semua</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>Dibatalkan</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Tutup jendela ini setelah semuanya selesai</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Lanjutkan konversi</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>File masih dikonversi: {0}. Hentikan dan tutup jendela?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Hentikan dan tutup</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Hentikan konversi?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>Disimpan sebagai {0} · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Gagal: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Semua konversi selesai</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} dikonversi, {1} gagal</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Mengonversi {0} dari {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Buka file</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Mengonversi</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Menunggu…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Tentang</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge adalah perangkat lunak bebas dan sumber terbuka berlisensi MIT: Anda boleh menggunakan, mempelajari, mengubah, dan membagikannya selama mempertahankan nama pembuat dan teks lisensi. Tidak ada jaminan apa pun. Aplikasi ini hanya memakai .NET dan komponen bawaan Windows; terjemahan offline memakai model OPUS-MT dari Universitas Helsinki (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Pembuat: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Setelan bawaan konversi</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Bahasa subtitle tanpa tanda bahasa</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>Unduh</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Unduh semua bahasa</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>Dibatalkan setelah {0} model.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Selesai: {0} model diunduh; {1} pasangan bahasa tidak tersedia di OPUS-MT.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Semua model bahasa sudah terpasang.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>Unduh {0} model bahasa, total sekitar {1} GB? Ini bisa memakan waktu lama; Anda dapat membatalkan kapan saja dan tetap menyimpan yang sudah diunduh.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>Model antara bahasa Inggris dan setiap bahasa, dua arah: subtitle lalu dapat diterjemahkan offline antara dua bahasa mana pun</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>Unduhan dibatalkan.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>Model {0} → {1} terpasang.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Unduh model</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>Mengunduh model {0} → {1}…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Mengunduh model {0} dari {1}: {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Umum</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Model terpasang</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Bahasa</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>Lisensi MIT</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Lisensi pihak ketiga</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Perkecil ke area notifikasi</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Saat diperkecil, jendela bersembunyi di samping jam; musik tetap berputar dan menu ikonnya berisi Putar/Jeda, Berikutnya, dan Sebelumnya.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Folder model</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Belum ada model terjemahan yang terpasang.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Buka folder</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Konversi latar belakang bersamaan</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>“Buka di Fedia Morge” dan “Ekstrak di sini” pada arsip</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Arsip</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Format audio di menu</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>“Tambahkan ke arsip” pada setiap file dan folder</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Format gambar di menu</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Menu konteks Explorer</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Menambahkan “Konversi ke” ke menu klik kanan gambar, video, dan musik, “Buka di Fedia Morge” dan “Ekstrak di sini” ke arsip, serta “Tambahkan ke arsip” ke setiap file dan folder. Konversi berjalan di latar belakang dan file baru disimpan di samping aslinya. Di Windows 11, entri ini ada di “Tampilkan opsi lainnya”.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Tampilkan “Konversi ke” di menu klik kanan</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Format video di menu</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>Kode sumber di GitHub</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Terjemahan offline</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge menerjemahkan subtitle dengan mesin terjemahan neural miliknya sendiri yang berjalan sepenuhnya di PC Anda. Setiap pasangan bahasa memerlukan model (sekitar 300–950 MB) yang diunduh sekali dari Hugging Face. Pasangan tanpa model langsung diterjemahkan melalui bahasa Inggris.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Tambahkan ke arsip (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Konversi ke</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Ekstrak di sini (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Buka di Fedia Morge</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>bawaan</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>oleh {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Buat sendiri</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Menyalin skin aktif menjadi skin baru yang dapat Anda edit</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Hapus skin</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>Hapus skin “{0}”? Foldernya akan dihapus.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Skin mengubah seluruh tampilan Fedia Morge: warna, latar, bentuk, font, dan letak kontrol. Klik skin untuk beralih. Skin Anda berada di folder skin, masing-masing satu folder dengan skin.json; perubahan langsung terlihat.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Cara membuat skin</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Pasang skin…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Nama skin Anda</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Buka folder skin</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Skin</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Gelap</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Terang</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Gunakan pengaturan Windows</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Gunakan pengaturan sistem</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} file dikonversi</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Konversi selesai</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Tampilkan di folder</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Keluar</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Buka Fedia Morge</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Jeda</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Putar</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Tutup</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Perkecil</value>
+  </data>
+</root>

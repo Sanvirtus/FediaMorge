@@ -1,0 +1,108 @@
+{
+  "id": "candy",
+  "name": "Candy Pop",
+  "author": "Sanvirtus",
+  "version": "1.0",
+  "description": "Bubblegum pastels, floating hearts, sugary sparkles and big round buttons.",
+  "baseTheme": "Light",
+  "colors": {
+    "accent": "#FF4F9A",
+    "accentText": "#D61F72",
+    "onAccent": "#FFFFFF",
+    "surface": "#C8FFFFFF",
+    "surfaceBorder": "#50FF4F9A",
+    "layer": "#70FFF4FA",
+    "textSecondary": "#8A5A78"
+  },
+  "background": {
+    "kind": "Gradient",
+    "gradientAngle": 135,
+    "gradientStops": [
+      "#FFE4F1",
+      "#FFF0E0",
+      "#E6F0FF",
+      "#F0E4FF"
+    ],
+    "glows": [
+      {
+        "color": "#80FFB8DA",
+        "centerX": 0.1,
+        "centerY": 0.1,
+        "radius": 0.5
+      },
+      {
+        "color": "#70B8E0FF",
+        "centerX": 0.9,
+        "centerY": 0.9,
+        "radius": 0.5
+      },
+      {
+        "color": "#60FFF0A0",
+        "centerX": 0.9,
+        "centerY": 0.1,
+        "radius": 0.35
+      }
+    ]
+  },
+  "shape": {
+    "cornerRadius": 20,
+    "controlCornerRadius": 12,
+    "buttonShape": "Round"
+  },
+  "fonts": {
+    "heading": "Segoe Print"
+  },
+  "layout": {
+    "navigation": "Top",
+    "coverSide": "Left",
+    "transport": "UnderCover",
+    "coverShape": "Circle"
+  },
+  "effects": [
+    {
+      "kind": "Particles",
+      "shape": "Glow",
+      "motion": "Float",
+      "colors": [
+        "#70FFB8DA",
+        "#70A8D8FF",
+        "#70FFE890"
+      ],
+      "count": 10,
+      "minSize": 60,
+      "maxSize": 160,
+      "speed": 0.8,
+      "opacity": 0.8
+    },
+    {
+      "kind": "Particles",
+      "shape": "Heart",
+      "motion": "Rise",
+      "colors": [
+        "#E0FF4F9A",
+        "#D0FF85B8",
+        "#C0FFB0D0",
+        "#C0B07CFF"
+      ],
+      "count": 22,
+      "minSize": 10,
+      "maxSize": 22,
+      "speed": 0.9,
+      "opacity": 0.85
+    },
+    {
+      "kind": "Particles",
+      "shape": "Star",
+      "motion": "Twinkle",
+      "colors": [
+        "#E0FFFFFF",
+        "#C0FF4F9A"
+      ],
+      "count": 18,
+      "minSize": 6,
+      "maxSize": 12,
+      "speed": 1,
+      "opacity": 0.9
+    }
+  ]
+}

@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations for 'tr'. Corrections by native speakers are welcome. -->
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral,
+      PublicKeyToken=b77a5c561934e089
+    </value>
+  </resheader>
+  <data name="Archive_AddFiles" xml:space="preserve">
+    <value>Dosya ekle…</value>
+  </data>
+  <data name="Archive_AddFolder" xml:space="preserve">
+    <value>Klasör ekle…</value>
+  </data>
+  <data name="Archive_Cancelled" xml:space="preserve">
+    <value>İptal edildi.</value>
+  </data>
+  <data name="Archive_CannotOpen" xml:space="preserve">
+    <value>“{0}” arşivi açılamıyor: {1}</value>
+  </data>
+  <data name="Archive_Create" xml:space="preserve">
+    <value>Sıkıştır</value>
+  </data>
+  <data name="Archive_CreateTitle" xml:space="preserve">
+    <value>Sıkıştır</value>
+  </data>
+  <data name="Archive_Created" xml:space="preserve">
+    <value>Bitti: {0}, {1}, süre {2}</value>
+  </data>
+  <data name="Archive_DropHint" xml:space="preserve">
+    <value>Dosya ve klasörleri buraya bırakın</value>
+  </data>
+  <data name="Archive_EmptyFolder" xml:space="preserve">
+    <value>Bu klasör boş</value>
+  </data>
+  <data name="Archive_ExistingKeepBoth" xml:space="preserve">
+    <value>İkisini de tut (yeni dosyalara numara verilir)</value>
+  </data>
+  <data name="Archive_ExistingMessage" xml:space="preserve">
+    <value>Bu klasörde aynı adlı dosyalar zaten var: {0}. Bunlara ne yapılsın?</value>
+  </data>
+  <data name="Archive_ExistingReplace" xml:space="preserve">
+    <value>Var olan dosyaları değiştir</value>
+  </data>
+  <data name="Archive_ExistingSkip" xml:space="preserve">
+    <value>Atla ve var olan dosyaları koru</value>
+  </data>
+  <data name="Archive_ExistingTitle" xml:space="preserve">
+    <value>Bazı dosyalar zaten var</value>
+  </data>
+  <data name="Archive_ExtractHere" xml:space="preserve">
+    <value>Buraya çıkar</value>
+  </data>
+  <data name="Archive_ExtractHere_Tooltip" xml:space="preserve">
+    <value>Her şeyi arşivin yanındaki yeni bir klasöre çıkar</value>
+  </data>
+  <data name="Archive_ExtractSelected" xml:space="preserve">
+    <value>Seçilenleri çıkar…</value>
+  </data>
+  <data name="Archive_ExtractTo" xml:space="preserve">
+    <value>Şuraya çıkar…</value>
+  </data>
+  <data name="Archive_Extracted" xml:space="preserve">
+    <value>Çıkarıldı: {0}</value>
+  </data>
+  <data name="Archive_Extracting" xml:space="preserve">
+    <value>Çıkarılıyor… {0}</value>
+  </data>
+  <data name="Archive_FileCount" xml:space="preserve">
+    <value>{0} dosya</value>
+  </data>
+  <data name="Archive_Format" xml:space="preserve">
+    <value>Biçim</value>
+  </data>
+  <data name="Archive_Level" xml:space="preserve">
+    <value>Sıkıştırma</value>
+  </data>
+  <data name="Archive_Level_Fastest" xml:space="preserve">
+    <value>En hızlı</value>
+  </data>
+  <data name="Archive_Level_Maximum" xml:space="preserve">
+    <value>En yüksek</value>
+  </data>
+  <data name="Archive_Level_Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="Archive_Level_Store" xml:space="preserve">
+    <value>Depola (sıkıştırma yok)</value>
+  </data>
+  <data name="Archive_Level_Tooltip" xml:space="preserve">
+    <value>Daha güçlü sıkıştırma daha küçük arşivler oluşturur ama daha uzun sürer</value>
+  </data>
+  <data name="Archive_Level_Ultra" xml:space="preserve">
+    <value>Ultra</value>
+  </data>
+  <data name="Archive_Modified" xml:space="preserve">
+    <value>Değiştirilme</value>
+  </data>
+  <data name="Archive_Name" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="Archive_Opening" xml:space="preserve">
+    <value>{0} açılıyor…</value>
+  </data>
+  <data name="Archive_Output" xml:space="preserve">
+    <value>Farklı kaydet</value>
+  </data>
+  <data name="Archive_Packed" xml:space="preserve">
+    <value>Sıkıştırılmış</value>
+  </data>
+  <data name="Archive_Packing" xml:space="preserve">
+    <value>Paketleniyor… {0}</value>
+  </data>
+  <data name="Archive_Remove" xml:space="preserve">
+    <value>Listeden kaldır</value>
+  </data>
+  <data name="Archive_ShowArchive" xml:space="preserve">
+    <value>Klasörde göster</value>
+  </data>
+  <data name="Archive_ShowFolder" xml:space="preserve">
+    <value>Klasörü aç</value>
+  </data>
+  <data name="Archive_Size" xml:space="preserve">
+    <value>Boyut</value>
+  </data>
+  <data name="Archive_Sources" xml:space="preserve">
+    <value>Dosyalar ve klasörler</value>
+  </data>
+  <data name="Archive_Up" xml:space="preserve">
+    <value>Yukarı</value>
+  </data>
+  <data name="Common_Browse" xml:space="preserve">
+    <value>Gözat…</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Convert_AudioTracks" xml:space="preserve">
+    <value>Ses parçaları</value>
+  </data>
+  <data name="Convert_Cancelled" xml:space="preserve">
+    <value>Dönüştürme iptal edildi.</value>
+  </data>
+  <data name="Convert_Completed" xml:space="preserve">
+    <value>Bitti: {0}</value>
+  </data>
+  <data name="Convert_Failed" xml:space="preserve">
+    <value>Dönüştürme başarısız: {0}</value>
+  </data>
+  <data name="Convert_Hardware" xml:space="preserve">
+    <value>Donanım hızlandırmayı kullan (GPU)</value>
+  </data>
+  <data name="Convert_Input" xml:space="preserve">
+    <value>Kaynak dosya</value>
+  </data>
+  <data name="Convert_KeepAll" xml:space="preserve">
+    <value>Tümünü tut</value>
+  </data>
+  <data name="Convert_KeepSelected" xml:space="preserve">
+    <value>Seçilenleri tut</value>
+  </data>
+  <data name="Convert_OpenFolder" xml:space="preserve">
+    <value>Klasörde göster</value>
+  </data>
+  <data name="Convert_Output" xml:space="preserve">
+    <value>Çıktı dosyası</value>
+  </data>
+  <data name="Convert_OutputAutomatic" xml:space="preserve">
+    <value>Otomatik: kaynağın yanında ad_converted.ext</value>
+  </data>
+  <data name="Convert_Pause" xml:space="preserve">
+    <value>Duraklat</value>
+  </data>
+  <data name="Convert_PreferCopy" xml:space="preserve">
+    <value>Uyumlu akışları yeniden kodlamadan kopyala (hızlı)</value>
+  </data>
+  <data name="Convert_PreferCopy_Tooltip" xml:space="preserve">
+    <value>Hedef kapsayıcı var olan codec’i destekliyorsa akış yeniden kodlanmak yerine olduğu gibi kopyalanır.</value>
+  </data>
+  <data name="Convert_Probing" xml:space="preserve">
+    <value>Parçalar okunuyor…</value>
+  </data>
+  <data name="Convert_Quality" xml:space="preserve">
+    <value>Kalite</value>
+  </data>
+  <data name="Convert_RemoveAll" xml:space="preserve">
+    <value>Tümünü kaldır</value>
+  </data>
+  <data name="Convert_Resume" xml:space="preserve">
+    <value>Sürdür</value>
+  </data>
+  <data name="Convert_Running" xml:space="preserve">
+    <value>Dönüştürülüyor…</value>
+  </data>
+  <data name="Convert_Start" xml:space="preserve">
+    <value>Dönüştür</value>
+  </data>
+  <data name="Convert_SubtitleTracks" xml:space="preserve">
+    <value>Altyazı parçaları</value>
+  </data>
+  <data name="Convert_SubtitlesNote" xml:space="preserve">
+    <value>MP4 ve WMV metin altyazıları saklayamaz; bu yüzden tutulan (ve çevrilen) altyazılar dönüştürülen videonun yanına .srt dosyası olarak kaydedilir.</value>
+  </data>
+  <data name="Convert_TargetFormat" xml:space="preserve">
+    <value>Şuna dönüştür</value>
+  </data>
+  <data name="Convert_Title" xml:space="preserve">
+    <value>Medya dönüştür</value>
+  </data>
+  <data name="Convert_TranslateFrom" xml:space="preserve">
+    <value>Kaynak dil</value>
+  </data>
+  <data name="Convert_TranslateSubtitles" xml:space="preserve">
+    <value>Altyazıları çevrimdışı çevir</value>
+  </data>
+  <data name="Convert_TranslateTo" xml:space="preserve">
+    <value>Hedef dil</value>
+  </data>
+  <data name="Convert_WmvSlowHint" xml:space="preserve">
+    <value>WMV yalnızca işlemcide kodlanır ve büyük videolarda uzun sürebilir. MP4 (H.264) ekran kartını kullanır ve genellikle kat kat daha hızlıdır.</value>
+  </data>
+  <data name="Error_FatalMessage" xml:space="preserve">
+    <value>Beklenmeyen bir hata oluştu ve Fedia Morge kapanmak zorunda. Ayrıntılar şu dosyaya kaydedildi: {0}</value>
+  </data>
+  <data name="Error_Message" xml:space="preserve">
+    <value>Beklenmeyen bir hata oluştu. Çalışmaya devam edebilirsiniz, ancak bir şey tuhaf davranırsa Fedia Morge uygulamasını yeniden başlatın. Ayrıntılar günlüğe kaydedildi.</value>
+  </data>
+  <data name="Error_OpenLog" xml:space="preserve">
+    <value>Günlük klasörünü aç</value>
+  </data>
+  <data name="Error_OpenLog_Tooltip" xml:space="preserve">
+    <value>Günlük bilgisayarınızda kalır. Dosya adları içerebilir; birine göndermeden önce gözden geçirin.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Bir şeyler ters gitti</value>
+  </data>
+  <data name="FFmpeg_Missing" xml:space="preserve">
+    <value>Bunun için ücretsiz ffmpeg programı gerekiyor. "{0}" ile yükleyip yeniden deneyin.</value>
+  </data>
+  <data name="FileType_Subtitles" xml:space="preserve">
+    <value>SubRip altyazıları</value>
+  </data>
+  <data name="Generator_AddToMix" xml:space="preserve">
+    <value>Karışıma ekle</value>
+  </data>
+  <data name="Generator_Bpm" xml:space="preserve">
+    <value>{0} BPM</value>
+  </data>
+  <data name="Generator_ClearMix" xml:space="preserve">
+    <value>Karışımı temizle</value>
+  </data>
+  <data name="Generator_Hint" xml:space="preserve">
+    <value>Bir tür seçin; Fedia Morge hemen özgün bir şarkı besteler, çalar ve mikser: örnek yok, internet yok, asla aynısı değil. “Sonraki” aynı türde yeni bir şarkı yazar. Birkaç tür işaretleyip “Karışımı çal” düğmesine basarak aralarında rastgele geçiş yapın.</value>
+  </data>
+  <data name="Generator_NewSong" xml:space="preserve">
+    <value>Yeni şarkı</value>
+  </data>
+  <data name="Generator_PlayMix" xml:space="preserve">
+    <value>Karışımı çal ({0})</value>
+  </data>
+  <data name="Generator_SaveSong" xml:space="preserve">
+    <value>Şarkıyı kaydet</value>
+  </data>
+  <data name="Generator_Saved" xml:space="preserve">
+    <value>Kaydedildi: {0}</value>
+  </data>
+  <data name="Generator_Saving" xml:space="preserve">
+    <value>Kaydediliyor… {0:P0}</value>
+  </data>
+  <data name="Generator_SelectAll" xml:space="preserve">
+    <value>Tümünü seç</value>
+  </data>
+  <data name="Generator_SurpriseMe" xml:space="preserve">
+    <value>Beni şaşırt</value>
+  </data>
+  <data name="GenreCategory_Acoustic" xml:space="preserve">
+    <value>Akustik</value>
+  </data>
+  <data name="GenreCategory_Band" xml:space="preserve">
+    <value>Gruplar</value>
+  </data>
+  <data name="GenreCategory_Chill" xml:space="preserve">
+    <value>Sakin</value>
+  </data>
+  <data name="GenreCategory_Cinematic" xml:space="preserve">
+    <value>Film müziği</value>
+  </data>
+  <data name="GenreCategory_Electronic" xml:space="preserve">
+    <value>Elektronik</value>
+  </data>
+  <data name="GenreCategory_Urban" xml:space="preserve">
+    <value>Hip-hop</value>
+  </data>
+  <data name="GenreCategory_World" xml:space="preserve">
+    <value>Dünya</value>
+  </data>
+  <data name="Genre_afrobeat" xml:space="preserve">
+    <value>Afrobeat</value>
+  </data>
+  <data name="Genre_ambient" xml:space="preserve">
+    <value>Ambient</value>
+  </data>
+  <data name="Genre_balkan" xml:space="preserve">
+    <value>Balkan</value>
+  </data>
+  <data name="Genre_baroque" xml:space="preserve">
+    <value>Barok</value>
+  </data>
+  <data name="Genre_big-band" xml:space="preserve">
+    <value>Big Band</value>
+  </data>
+  <data name="Genre_bluegrass" xml:space="preserve">
+    <value>Bluegrass</value>
+  </data>
+  <data name="Genre_blues" xml:space="preserve">
+    <value>Blues</value>
+  </data>
+  <data name="Genre_boom-bap" xml:space="preserve">
+    <value>Boom Bap</value>
+  </data>
+  <data name="Genre_bossa-nova" xml:space="preserve">
+    <value>Bossa Nova</value>
+  </data>
+  <data name="Genre_celtic" xml:space="preserve">
+    <value>Kelt</value>
+  </data>
+  <data name="Genre_chillout" xml:space="preserve">
+    <value>Chillout</value>
+  </data>
+  <data name="Genre_chiptune" xml:space="preserve">
+    <value>Chiptune</value>
+  </data>
+  <data name="Genre_classical" xml:space="preserve">
+    <value>Klasik</value>
+  </data>
+  <data name="Genre_country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="Genre_dark-thriller" xml:space="preserve">
+    <value>Karanlık gerilim</value>
+  </data>
+  <data name="Genre_disco" xml:space="preserve">
+    <value>Disco</value>
+  </data>
+  <data name="Genre_drill" xml:space="preserve">
+    <value>Drill</value>
+  </data>
+  <data name="Genre_drum-and-bass" xml:space="preserve">
+    <value>Drum &amp; Bass</value>
+  </data>
+  <data name="Genre_dubstep" xml:space="preserve">
+    <value>Dubstep</value>
+  </data>
+  <data name="Genre_east-asian" xml:space="preserve">
+    <value>Doğu Asya</value>
+  </data>
+  <data name="Genre_electro" xml:space="preserve">
+    <value>Electro</value>
+  </data>
+  <data name="Genre_eurodance" xml:space="preserve">
+    <value>Eurodance</value>
+  </data>
+  <data name="Genre_flamenco" xml:space="preserve">
+    <value>Flamenco</value>
+  </data>
+  <data name="Genre_folk" xml:space="preserve">
+    <value>Halk müziği</value>
+  </data>
+  <data name="Genre_funk" xml:space="preserve">
+    <value>Funk</value>
+  </data>
+  <data name="Genre_future-bass" xml:space="preserve">
+    <value>Future Bass</value>
+  </data>
+  <data name="Genre_gospel" xml:space="preserve">
+    <value>Gospel</value>
+  </data>
+  <data name="Genre_grunge" xml:space="preserve">
+    <value>Grunge</value>
+  </data>
+  <data name="Genre_hardstyle" xml:space="preserve">
+    <value>Hardstyle</value>
+  </data>
+  <data name="Genre_heroic" xml:space="preserve">
+    <value>Kahramanca</value>
+  </data>
+  <data name="Genre_house" xml:space="preserve">
+    <value>House</value>
+  </data>
+  <data name="Genre_indian" xml:space="preserve">
+    <value>Hint</value>
+  </data>
+  <data name="Genre_jazz" xml:space="preserve">
+    <value>Jazz</value>
+  </data>
+  <data name="Genre_jungle" xml:space="preserve">
+    <value>Jungle</value>
+  </data>
+  <data name="Genre_lofi" xml:space="preserve">
+    <value>Lo-fi Hip-Hop</value>
+  </data>
+  <data name="Genre_march" xml:space="preserve">
+    <value>Marş</value>
+  </data>
+  <data name="Genre_medieval" xml:space="preserve">
+    <value>Orta Çağ</value>
+  </data>
+  <data name="Genre_meditation" xml:space="preserve">
+    <value>Meditasyon</value>
+  </data>
+  <data name="Genre_metal" xml:space="preserve">
+    <value>Metal</value>
+  </data>
+  <data name="Genre_middle-eastern" xml:space="preserve">
+    <value>Orta Doğu</value>
+  </data>
+  <data name="Genre_phonk" xml:space="preserve">
+    <value>Phonk</value>
+  </data>
+  <data name="Genre_piano-nocturne" xml:space="preserve">
+    <value>Piyano noktürnü</value>
+  </data>
+  <data name="Genre_polka" xml:space="preserve">
+    <value>Polka</value>
+  </data>
+  <data name="Genre_psytrance" xml:space="preserve">
+    <value>Psytrance</value>
+  </data>
+  <data name="Genre_punk" xml:space="preserve">
+    <value>Punk</value>
+  </data>
+  <data name="Genre_ragtime" xml:space="preserve">
+    <value>Ragtime</value>
+  </data>
+  <data name="Genre_reggae" xml:space="preserve">
+    <value>Reggae</value>
+  </data>
+  <data name="Genre_reggaeton" xml:space="preserve">
+    <value>Reggaeton</value>
+  </data>
+  <data name="Genre_rock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="Genre_salsa" xml:space="preserve">
+    <value>Salsa</value>
+  </data>
+  <data name="Genre_ska" xml:space="preserve">
+    <value>Ska</value>
+  </data>
+  <data name="Genre_soul" xml:space="preserve">
+    <value>Soul</value>
+  </data>
+  <data name="Genre_steel-band" xml:space="preserve">
+    <value>Steel band</value>
+  </data>
+  <data name="Genre_surf-rock" xml:space="preserve">
+    <value>Surf Rock</value>
+  </data>
+  <data name="Genre_synthwave" xml:space="preserve">
+    <value>Synthwave</value>
+  </data>
+  <data name="Genre_tango" xml:space="preserve">
+    <value>Tango</value>
+  </data>
+  <data name="Genre_techno" xml:space="preserve">
+    <value>Techno</value>
+  </data>
+  <data name="Genre_trance" xml:space="preserve">
+    <value>Trance</value>
+  </data>
+  <data name="Genre_trap" xml:space="preserve">
+    <value>Trap</value>
+  </data>
+  <data name="Genre_uk-garage" xml:space="preserve">
+    <value>UK Garage</value>
+  </data>
+  <data name="Genre_vaporwave" xml:space="preserve">
+    <value>Vaporwave</value>
+  </data>
+  <data name="Image_ActualSize" xml:space="preserve">
+    <value>Gerçek boyut (100 %)</value>
+  </data>
+  <data name="Image_Fit" xml:space="preserve">
+    <value>Pencereye sığdır</value>
+  </data>
+  <data name="Image_ZoomIn" xml:space="preserve">
+    <value>Yakınlaştır</value>
+  </data>
+  <data name="Image_ZoomOut" xml:space="preserve">
+    <value>Uzaklaştır</value>
+  </data>
+  <data name="Main_BackToArchive" xml:space="preserve">
+    <value>Arşive dön</value>
+  </data>
+  <data name="Main_Compress" xml:space="preserve">
+    <value>Sıkıştır</value>
+  </data>
+  <data name="Main_Compress_Tooltip" xml:space="preserve">
+    <value>Dosya ve klasörleri bir arşivde topla</value>
+  </data>
+  <data name="Main_Convert" xml:space="preserve">
+    <value>Dönüştür</value>
+  </data>
+  <data name="Main_Convert_Tooltip" xml:space="preserve">
+    <value>Açık dosyayı başka bir biçime dönüştür (Ctrl+E)</value>
+  </data>
+  <data name="Main_DropHint" xml:space="preserve">
+    <value>Bir resmi veya videoyu buraya bırakın</value>
+  </data>
+  <data name="Main_DropSubHint" xml:space="preserve">
+    <value>PNG, JPEG, WebP, HEIC, AVIF, GIF, TIFF, MP4, MKV, MOV, AVI, WMV, WebM ve daha fazlasını destekler</value>
+  </data>
+  <data name="Main_Music" xml:space="preserve">
+    <value>Müzik ve radyo</value>
+  </data>
+  <data name="Main_Music_Tooltip" xml:space="preserve">
+    <value>Müzik çalar, çalma listeleri ve internet radyosu</value>
+  </data>
+  <data name="Main_Open" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="Main_Open_Tooltip" xml:space="preserve">
+    <value>Resim veya video aç (Ctrl+O)</value>
+  </data>
+  <data name="Main_Settings" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="Main_Settings_Tooltip" xml:space="preserve">
+    <value>Dil, tema, Gezgin menüsü ve çeviri modelleri</value>
+  </data>
+  <data name="Main_UnsupportedFile" xml:space="preserve">
+    <value>“{0}” desteklenen bir resim veya video dosyası değil.</value>
+  </data>
+  <data name="Music_AddFiles" xml:space="preserve">
+    <value>Dosya ekle</value>
+  </data>
+  <data name="Music_AddFolder" xml:space="preserve">
+    <value>Klasör ekle</value>
+  </data>
+  <data name="Music_AddStation" xml:space="preserve">
+    <value>İstasyon ekle</value>
+  </data>
+  <data name="Music_AddStream" xml:space="preserve">
+    <value>Akış URL’si ekle</value>
+  </data>
+  <data name="Music_Balance" xml:space="preserve">
+    <value>Denge</value>
+  </data>
+  <data name="Music_Balance_Tooltip" xml:space="preserve">
+    <value>Sol ve sağ hoparlör arasındaki denge (ortalamak için çift tıklayın)</value>
+  </data>
+  <data name="Music_Bitrate" xml:space="preserve">
+    <value>{0} kbit/s</value>
+  </data>
+  <data name="Music_ClearPlaylist" xml:space="preserve">
+    <value>Listeyi temizle</value>
+  </data>
+  <data name="Music_DefaultPlaylistName" xml:space="preserve">
+    <value>Müziklerim</value>
+  </data>
+  <data name="Music_DeletePlaylist" xml:space="preserve">
+    <value>Listeyi sil</value>
+  </data>
+  <data name="Music_DeletePlaylistConfirm" xml:space="preserve">
+    <value>“{0}” çalma listesi silinsin mi? Müzik dosyalarının kendisi silinmez.</value>
+  </data>
+  <data name="Music_EditStation" xml:space="preserve">
+    <value>İstasyonu düzenle</value>
+  </data>
+  <data name="Music_EmptyPlaylist" xml:space="preserve">
+    <value>Müzik dosyalarını veya klasörlerini buraya bırakın ya da “Dosya ekle” düğmesini kullanın.</value>
+  </data>
+  <data name="Music_Export" xml:space="preserve">
+    <value>Dışa aktar</value>
+  </data>
+  <data name="Music_FullPlayer" xml:space="preserve">
+    <value>Tam oynatıcıyı aç</value>
+  </data>
+  <data name="Music_GeneratorTab" xml:space="preserve">
+    <value>Üretici</value>
+  </data>
+  <data name="Music_Import" xml:space="preserve">
+    <value>İçe aktar</value>
+  </data>
+  <data name="Music_MiniPlayer" xml:space="preserve">
+    <value>Mini oynatıcı</value>
+  </data>
+  <data name="Music_MiniPlayer_Tooltip" xml:space="preserve">
+    <value>Diğer pencerelerin üstünde kalan küçük oynatıcıya geç</value>
+  </data>
+  <data name="Music_NewPlaylist" xml:space="preserve">
+    <value>Yeni çalma listesi</value>
+  </data>
+  <data name="Music_Next" xml:space="preserve">
+    <value>Sonraki</value>
+  </data>
+  <data name="Music_OnAir" xml:space="preserve">
+    <value>Yayında</value>
+  </data>
+  <data name="Music_PlaybackFailed" xml:space="preserve">
+    <value>“{0}” çalınamıyor: {1}</value>
+  </data>
+  <data name="Music_Playlist" xml:space="preserve">
+    <value>Çalma listesi</value>
+  </data>
+  <data name="Music_PlaylistName" xml:space="preserve">
+    <value>Çalma listesi adı</value>
+  </data>
+  <data name="Music_PlaylistSummary" xml:space="preserve">
+    <value>{0} parça · {1}</value>
+  </data>
+  <data name="Music_PlaylistTab" xml:space="preserve">
+    <value>Çalma listesi</value>
+  </data>
+  <data name="Music_Previous" xml:space="preserve">
+    <value>Önceki</value>
+  </data>
+  <data name="Music_RadioHint" xml:space="preserve">
+    <value>Dinlemek için bir istasyona çift tıklayın. Akış bağlantıları (.pls, .m3u) ve doğrudan Icecast/Shoutcast akışları çalışır.</value>
+  </data>
+  <data name="Music_RadioTab" xml:space="preserve">
+    <value>Radyo</value>
+  </data>
+  <data name="Music_RemoveSelected" xml:space="preserve">
+    <value>Seçilenleri kaldır</value>
+  </data>
+  <data name="Music_RemoveStation" xml:space="preserve">
+    <value>İstasyonu kaldır</value>
+  </data>
+  <data name="Music_RemoveStationConfirm" xml:space="preserve">
+    <value>“{0}” istasyonu kaldırılsın mı?</value>
+  </data>
+  <data name="Music_RenamePlaylist" xml:space="preserve">
+    <value>Listeyi yeniden adlandır</value>
+  </data>
+  <data name="Music_RepeatAll" xml:space="preserve">
+    <value>Tümünü yinele</value>
+  </data>
+  <data name="Music_RepeatOff" xml:space="preserve">
+    <value>Yineleme kapalı</value>
+  </data>
+  <data name="Music_RepeatOne" xml:space="preserve">
+    <value>Bu parçayı yinele</value>
+  </data>
+  <data name="Music_Search" xml:space="preserve">
+    <value>Listede ara</value>
+  </data>
+  <data name="Music_Shuffle" xml:space="preserve">
+    <value>Karıştır</value>
+  </data>
+  <data name="Music_StationDescription" xml:space="preserve">
+    <value>Açıklama</value>
+  </data>
+  <data name="Music_StationGenre" xml:space="preserve">
+    <value>Tür</value>
+  </data>
+  <data name="Music_StationName" xml:space="preserve">
+    <value>İstasyon adı</value>
+  </data>
+  <data name="Music_StreamAddress" xml:space="preserve">
+    <value>Akış adresi (http:// veya https://)</value>
+  </data>
+  <data name="Music_StreamTitle" xml:space="preserve">
+    <value>Başlık (isteğe bağlı)</value>
+  </data>
+  <data name="Player_AudioTrack" xml:space="preserve">
+    <value>Ses</value>
+  </data>
+  <data name="Player_Back10" xml:space="preserve">
+    <value>10 saniye geri (←)</value>
+  </data>
+  <data name="Player_ExitFullScreen" xml:space="preserve">
+    <value>Tam ekrandan çık (Esc)</value>
+  </data>
+  <data name="Player_Forward10" xml:space="preserve">
+    <value>10 saniye ileri (→)</value>
+  </data>
+  <data name="Player_FullScreen" xml:space="preserve">
+    <value>Tam ekran (F11, Enter veya orta tıklama)</value>
+  </data>
+  <data name="Player_LoadingSubtitles" xml:space="preserve">
+    <value>Altyazılar yükleniyor…</value>
+  </data>
+  <data name="Player_ModelMissing" xml:space="preserve">
+    <value>{0} → {1} için çevrimdışı model yok. Ayarlar → Çevrimdışı çeviri bölümünden indirin.</value>
+  </data>
+  <data name="Player_Mute" xml:space="preserve">
+    <value>Sesi kapat</value>
+  </data>
+  <data name="Player_NoSubtitleSource" xml:space="preserve">
+    <value>Bu videoda çevrilecek okunabilir metin altyazısı yok.</value>
+  </data>
+  <data name="Player_PlayPause" xml:space="preserve">
+    <value>Oynat / duraklat (Boşluk)</value>
+  </data>
+  <data name="Player_SaveTranslation" xml:space="preserve">
+    <value>Çevrilen altyazıları .srt olarak kaydet</value>
+  </data>
+  <data name="Player_Seek" xml:space="preserve">
+    <value>Konum</value>
+  </data>
+  <data name="Player_Speed" xml:space="preserve">
+    <value>Hız</value>
+  </data>
+  <data name="Player_Subtitles" xml:space="preserve">
+    <value>Altyazılar</value>
+  </data>
+  <data name="Player_SubtitlesOff" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="Player_TrackNumber" xml:space="preserve">
+    <value>Parça {0}</value>
+  </data>
+  <data name="Player_TranslateFrom" xml:space="preserve">
+    <value>Kaynak dil</value>
+  </data>
+  <data name="Player_TranslateTo" xml:space="preserve">
+    <value>Altyazıları şu dile çevir</value>
+  </data>
+  <data name="Player_TranslateTo_Tooltip" xml:space="preserve">
+    <value>Siz izlerken altyazıları bilgisayarınızda çevirir. İnternete hiçbir şey gönderilmez.</value>
+  </data>
+  <data name="Player_TranslationOff" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="Player_TranslationProgress" xml:space="preserve">
+    <value>Altyazılar çevriliyor… {0} / {1}</value>
+  </data>
+  <data name="Player_TranslationReady" xml:space="preserve">
+    <value>Altyazılar çevrildi.</value>
+  </data>
+  <data name="Player_TranslationSaved" xml:space="preserve">
+    <value>Kaydedildi: {0}</value>
+  </data>
+  <data name="Player_Volume" xml:space="preserve">
+    <value>Ses düzeyi</value>
+  </data>
+  <data name="Progress_Detail" xml:space="preserve">
+    <value>{0} · geçen süre {1} · yaklaşık {2} kaldı</value>
+  </data>
+  <data name="Progress_Estimating" xml:space="preserve">
+    <value>{0} · geçen süre {1} · kalan süre hesaplanıyor…</value>
+  </data>
+  <data name="Progress_Paused" xml:space="preserve">
+    <value>{0} konumunda duraklatıldı · geçen süre {1}</value>
+  </data>
+  <data name="Queue_CancelAll" xml:space="preserve">
+    <value>Tümünü iptal et</value>
+  </data>
+  <data name="Queue_Cancelled" xml:space="preserve">
+    <value>İptal edildi</value>
+  </data>
+  <data name="Queue_CloseWhenFinished" xml:space="preserve">
+    <value>Her şey bitince bu pencereyi kapat</value>
+  </data>
+  <data name="Queue_ConfirmKeep" xml:space="preserve">
+    <value>Dönüştürmeye devam et</value>
+  </data>
+  <data name="Queue_ConfirmMessage" xml:space="preserve">
+    <value>Hâlâ dönüştürülen dosyalar var: {0}. Durdurulup pencere kapatılsın mı?</value>
+  </data>
+  <data name="Queue_ConfirmStop" xml:space="preserve">
+    <value>Durdur ve kapat</value>
+  </data>
+  <data name="Queue_ConfirmTitle" xml:space="preserve">
+    <value>Dönüştürme durdurulsun mu?</value>
+  </data>
+  <data name="Queue_Done" xml:space="preserve">
+    <value>{0} olarak kaydedildi · {1}</value>
+  </data>
+  <data name="Queue_Failed" xml:space="preserve">
+    <value>Başarısız: {0}</value>
+  </data>
+  <data name="Queue_HeaderDone" xml:space="preserve">
+    <value>Tüm dönüştürmeler bitti</value>
+  </data>
+  <data name="Queue_HeaderProblems" xml:space="preserve">
+    <value>{0} dönüştürüldü, {1} başarısız</value>
+  </data>
+  <data name="Queue_HeaderRunning" xml:space="preserve">
+    <value>Dönüştürülüyor: {0} / {1}</value>
+  </data>
+  <data name="Queue_OpenFile" xml:space="preserve">
+    <value>Dosyayı aç</value>
+  </data>
+  <data name="Queue_Title" xml:space="preserve">
+    <value>Fedia Morge — Dönüştürülüyor</value>
+  </data>
+  <data name="Queue_Waiting" xml:space="preserve">
+    <value>Bekliyor…</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+  <data name="Settings_AboutText" xml:space="preserve">
+    <value>Fedia Morge, MIT lisansıyla sunulan özgür ve açık kaynaklı bir yazılımdır: yazarın adını ve lisans metnini koruduğunuz sürece onu kullanabilir, inceleyebilir, değiştirebilir ve paylaşabilirsiniz. Hiçbir garanti verilmez. Yalnızca .NET ve Windows’un yerleşik bileşenlerini kullanır; çevrimdışı çeviri Helsinki Üniversitesi’nin OPUS-MT modellerini kullanır (CC BY 4.0).</value>
+  </data>
+  <data name="Settings_Author" xml:space="preserve">
+    <value>Yazar: {0}</value>
+  </data>
+  <data name="Settings_Conversion" xml:space="preserve">
+    <value>Dönüştürme varsayılanları</value>
+  </data>
+  <data name="Settings_DefaultSubtitleLanguage" xml:space="preserve">
+    <value>Dil etiketi olmayan altyazıların dili</value>
+  </data>
+  <data name="Settings_Download" xml:space="preserve">
+    <value>İndir</value>
+  </data>
+  <data name="Settings_DownloadAll" xml:space="preserve">
+    <value>Tüm dilleri indir</value>
+  </data>
+  <data name="Settings_DownloadAll_Cancelled" xml:space="preserve">
+    <value>{0} modelden sonra iptal edildi.</value>
+  </data>
+  <data name="Settings_DownloadAll_Completed" xml:space="preserve">
+    <value>Bitti: {0} model indirildi; {1} dil çifti OPUS-MT tarafından sunulmuyor.</value>
+  </data>
+  <data name="Settings_DownloadAll_Nothing" xml:space="preserve">
+    <value>Tüm dil modelleri zaten yüklü.</value>
+  </data>
+  <data name="Settings_DownloadAll_Question" xml:space="preserve">
+    <value>{0} dil modeli, toplam yaklaşık {1} GB indirilsin mi? Uzun sürebilir; istediğiniz an iptal edip indirilenleri koruyabilirsiniz.</value>
+  </data>
+  <data name="Settings_DownloadAll_Tooltip" xml:space="preserve">
+    <value>İngilizce ile her dil arasında iki yönlü modeller: böylece altyazılar herhangi iki dil arasında çevrimdışı çevrilebilir</value>
+  </data>
+  <data name="Settings_DownloadCancelled" xml:space="preserve">
+    <value>İndirme iptal edildi.</value>
+  </data>
+  <data name="Settings_DownloadCompleted" xml:space="preserve">
+    <value>{0} → {1} modeli yüklendi.</value>
+  </data>
+  <data name="Settings_DownloadModel" xml:space="preserve">
+    <value>Model indir</value>
+  </data>
+  <data name="Settings_Downloading" xml:space="preserve">
+    <value>{0} → {1} modeli indiriliyor…</value>
+  </data>
+  <data name="Settings_DownloadingAll" xml:space="preserve">
+    <value>Model indiriliyor ({0} / {1}): {2} → {3}…</value>
+  </data>
+  <data name="Settings_General" xml:space="preserve">
+    <value>Genel</value>
+  </data>
+  <data name="Settings_InstalledModels" xml:space="preserve">
+    <value>Yüklü modeller</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="Settings_License" xml:space="preserve">
+    <value>MIT lisansı</value>
+  </data>
+  <data name="Settings_ThirdPartyLicenses" xml:space="preserve">
+    <value>Üçüncü taraf lisansları</value>
+  </data>
+  <data name="Settings_MinimizeToTray" xml:space="preserve">
+    <value>Bildirim alanına küçült</value>
+  </data>
+  <data name="Settings_MinimizeToTray_Description" xml:space="preserve">
+    <value>Pencere küçültülünce saatin yanına gizlenir; müzik çalmaya devam eder ve simgenin menüsünde Oynat/Duraklat, Sonraki ve Önceki bulunur.</value>
+  </data>
+  <data name="Settings_ModelsFolder" xml:space="preserve">
+    <value>Model klasörü</value>
+  </data>
+  <data name="Settings_NoModels" xml:space="preserve">
+    <value>Henüz çeviri modeli yüklenmedi.</value>
+  </data>
+  <data name="Settings_OpenFolder" xml:space="preserve">
+    <value>Klasörü aç</value>
+  </data>
+  <data name="Settings_ParallelJobs" xml:space="preserve">
+    <value>Aynı anda arka plan dönüştürmeleri</value>
+  </data>
+  <data name="Settings_ShellArchiveVerbs" xml:space="preserve">
+    <value>Arşivlerde “Fedia Morge ile aç” ve “Buraya çıkar”</value>
+  </data>
+  <data name="Settings_ShellArchives" xml:space="preserve">
+    <value>Arşivler</value>
+  </data>
+  <data name="Settings_ShellAudioFormats" xml:space="preserve">
+    <value>Menüdeki ses biçimleri</value>
+  </data>
+  <data name="Settings_ShellCompressVerb" xml:space="preserve">
+    <value>Her dosya ve klasörde “Arşive ekle”</value>
+  </data>
+  <data name="Settings_ShellImageFormats" xml:space="preserve">
+    <value>Menüdeki resim biçimleri</value>
+  </data>
+  <data name="Settings_ShellIntegration" xml:space="preserve">
+    <value>Gezgin bağlam menüsü</value>
+  </data>
+  <data name="Settings_ShellIntegration_Description" xml:space="preserve">
+    <value>Resim, video ve müziklerin sağ tıklama menüsüne “Şuna dönüştür”, arşivlere “Fedia Morge ile aç” ve “Buraya çıkar”, her dosya ve klasöre “Arşive ekle” ekler. Dönüştürme arka planda çalışır ve yeni dosya özgün dosyanın yanına kaydedilir. Windows 11’de bu komutlar “Daha fazla seçenek göster” altındadır.</value>
+  </data>
+  <data name="Settings_ShellIntegration_Toggle" xml:space="preserve">
+    <value>Sağ tıklama menüsünde “Şuna dönüştür” göster</value>
+  </data>
+  <data name="Settings_ShellVideoFormats" xml:space="preserve">
+    <value>Menüdeki video biçimleri</value>
+  </data>
+  <data name="Settings_SourceCode" xml:space="preserve">
+    <value>GitHub’da kaynak kodu</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="Settings_Translation" xml:space="preserve">
+    <value>Çevrimdışı çeviri</value>
+  </data>
+  <data name="Settings_Translation_Description" xml:space="preserve">
+    <value>Fedia Morge altyazıları tamamen bilgisayarınızda çalışan kendi sinirsel çeviri motoruyla çevirir. Her dil çifti için Hugging Face’ten bir kez indirilen bir model (yaklaşık 300–950 MB) gerekir. Doğrudan modeli olmayan çiftler İngilizce üzerinden çevrilir.</value>
+  </data>
+  <data name="Shell_Compress" xml:space="preserve">
+    <value>Arşive ekle (Fedia Morge)</value>
+  </data>
+  <data name="Shell_ConvertTo" xml:space="preserve">
+    <value>Şuna dönüştür</value>
+  </data>
+  <data name="Shell_ExtractHere" xml:space="preserve">
+    <value>Buraya çıkar (Fedia Morge)</value>
+  </data>
+  <data name="Shell_OpenWith" xml:space="preserve">
+    <value>Fedia Morge ile aç</value>
+  </data>
+  <data name="Skins_BuiltIn" xml:space="preserve">
+    <value>yerleşik</value>
+  </data>
+  <data name="Skins_By" xml:space="preserve">
+    <value>yapan: {0}</value>
+  </data>
+  <data name="Skins_CreateCopy" xml:space="preserve">
+    <value>Kendiminkini oluştur</value>
+  </data>
+  <data name="Skins_CreateCopy_Tooltip" xml:space="preserve">
+    <value>Etkin görünümü düzenleyebileceğiniz yeni bir görünüme kopyalar</value>
+  </data>
+  <data name="Skins_Delete" xml:space="preserve">
+    <value>Görünümü sil</value>
+  </data>
+  <data name="Skins_DeleteConfirm" xml:space="preserve">
+    <value>“{0}” görünümü silinsin mi? Klasörü kaldırılacak.</value>
+  </data>
+  <data name="Skins_Description" xml:space="preserve">
+    <value>Görünüm, Fedia Morge uygulamasının tamamını değiştirir: renkler, arka plan, şekiller, yazı tipleri ve denetimlerin yeri. Geçmek için bir görünüme tıklayın. Kendi görünümleriniz görünüm klasöründedir, her biri skin.json içeren ayrı bir klasördür; değişiklikler hemen görünür.</value>
+  </data>
+  <data name="Skins_HowTo" xml:space="preserve">
+    <value>Görünüm nasıl yapılır</value>
+  </data>
+  <data name="Skins_Install" xml:space="preserve">
+    <value>Görünüm yükle…</value>
+  </data>
+  <data name="Skins_NewName" xml:space="preserve">
+    <value>Görünümünüzün adı</value>
+  </data>
+  <data name="Skins_OpenFolder" xml:space="preserve">
+    <value>Görünüm klasörünü aç</value>
+  </data>
+  <data name="Skins_Title" xml:space="preserve">
+    <value>Görünümler</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Koyu</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>Windows ayarını kullan</value>
+  </data>
+  <data name="Theme_SystemAnyOs" xml:space="preserve">
+    <value>Sistem ayarını kullan</value>
+  </data>
+  <data name="Toast_BatchCompleted" xml:space="preserve">
+    <value>{0} dosya dönüştürüldü</value>
+  </data>
+  <data name="Toast_Completed" xml:space="preserve">
+    <value>Dönüştürme tamamlandı</value>
+  </data>
+  <data name="Toast_ShowInFolder" xml:space="preserve">
+    <value>Klasörde göster</value>
+  </data>
+  <data name="Tray_Exit" xml:space="preserve">
+    <value>Çıkış</value>
+  </data>
+  <data name="Tray_Open" xml:space="preserve">
+    <value>Fedia Morge uygulamasını aç</value>
+  </data>
+  <data name="Tray_Pause" xml:space="preserve">
+    <value>Duraklat</value>
+  </data>
+  <data name="Tray_Play" xml:space="preserve">
+    <value>Oynat</value>
+  </data>
+  <data name="Window_Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="Window_Minimize" xml:space="preserve">
+    <value>Simge durumuna küçült</value>
+  </data>
+</root>

@@ -1,0 +1,228 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+  x:Class="FediaMorge.App.Views.Main.MainShellView"
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:helpers="using:FediaMorge.App.Helpers"
+  xmlns:views="using:FediaMorge.App.Views.Main"
+  KeyboardAcceleratorPlacementMode="Hidden"
+  AllowDrop="True"
+  DragOver="OnDragOver"
+  Drop="OnDrop">
+
+  <UserControl.KeyboardAccelerators>
+    <KeyboardAccelerator Key="O" Modifiers="Control" Invoked="OnOpenAccelerator" />
+    <KeyboardAccelerator Key="E" Modifiers="Control" Invoked="OnConvertAccelerator" />
+    <KeyboardAccelerator Key="F11" Invoked="OnFullScreenAccelerator" />
+    <KeyboardAccelerator Key="Escape" Invoked="OnEscapeAccelerator" />
+  </UserControl.KeyboardAccelerators>
+
+  <UserControl.Resources>
+    <Style x:Key="RailButtonStyle" TargetType="Button">
+      <Setter Property="Width" Value="68" />
+      <Setter Property="MinHeight" Value="60" />
+      <Setter Property="Padding" Value="2" />
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="BorderThickness" Value="0" />
+      <Setter Property="AllowFocusOnInteraction" Value="False" />
+    </Style>
+    <Style x:Key="RailToggleButtonStyle" TargetType="ToggleButton">
+      <Setter Property="Width" Value="68" />
+      <Setter Property="MinHeight" Value="60" />
+      <Setter Property="Padding" Value="2" />
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="BorderThickness" Value="0" />
+      <Setter Property="AllowFocusOnInteraction" Value="False" />
+    </Style>
+    <!-- Set by a style (not directly) so full screen can override it and ClearValue brings the skin's look back. -->
+    <Style x:Key="ContentAreaStyle" TargetType="Grid">
+      <Setter Property="Background" Value="{ThemeResource LayerFillColorDefaultBrush}" />
+      <Setter Property="CornerRadius" Value="{ThemeResource FediaCardCornerRadius}" />
+    </Style>
+  </UserControl.Resources>
+
+  <Grid x:Name="ShellRoot">
+    <Grid.RowDefinitions>
+      <RowDefinition x:Name="TitleRow" Height="48" />
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="*" />
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="Auto" />
+    </Grid.RowDefinitions>
+    <Grid.ColumnDefinitions>
+      <ColumnDefinition Width="Auto" />
+      <ColumnDefinition Width="*" />
+    </Grid.ColumnDefinitions>
+
+    <!-- Custom title bar (drag region); the system caption buttons sit on the right. -->
+    <Grid x:Name="AppTitleBar" Grid.ColumnSpan="2" Padding="16,0,150,0" ColumnSpacing="12">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="Auto" />
+        <ColumnDefinition Width="Auto" />
+        <ColumnDefinition Width="*" />
+      </Grid.ColumnDefinitions>
+      <Image Width="18" Height="18" Source="ms-appx:///Assets/FediaMorge.png" />
+      <TextBlock Grid.Column="1" VerticalAlignment="Center" Style="{StaticResource CaptionTextBlockStyle}"
+                 Text="Fedia Morge" />
+      <TextBlock Grid.Column="2" VerticalAlignment="Center" Style="{StaticResource CaptionTextBlockStyle}"
+                 Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextTrimming="CharacterEllipsis"
+                 Text="{x:Bind ViewModel.CurrentFileName, Mode=OneWay}" />
+    </Grid>
+
+    <CommandBar x:Name="Toolbar" Grid.Row="1" Grid.Column="1" HorizontalAlignment="Left" DefaultLabelPosition="Right"
+                Background="Transparent" IsOpen="False">
+      <AppBarButton AllowFocusOnInteraction="False" Command="{x:Bind ViewModel.OpenCommand}"
+                    Label="{helpers:Loc Key=Main_Open}" ToolTipService.ToolTip="{helpers:Loc Key=Main_Open_Tooltip}">
+        <AppBarButton.Icon>
+          <FontIcon Glyph="&#xE8E5;" />
+        </AppBarButton.Icon>
+      </AppBarButton>
+      <AppBarButton AllowFocusOnInteraction="False" Command="{x:Bind ViewModel.BackToArchiveCommand}"
+                    Label="{helpers:Loc Key=Main_BackToArchive}"
+                    Visibility="{x:Bind ViewModel.CanReturnToArchive, Mode=OneWay}">
+        <AppBarButton.Icon>
+          <FontIcon Glyph="&#xE72B;" />
+        </AppBarButton.Icon>
+      </AppBarButton>
+      <AppBarToggleButton AllowFocusOnInteraction="False" IsChecked="{x:Bind ViewModel.IsMusicVisible, Mode=TwoWay}"
+                          Label="{helpers:Loc Key=Main_Music}"
+                          ToolTipService.ToolTip="{helpers:Loc Key=Main_Music_Tooltip}">
+        <AppBarToggleButton.Icon>
+          <FontIcon Glyph="&#xE8D6;" />
+        </AppBarToggleButton.Icon>
+      </AppBarToggleButton>
+      <AppBarButton AllowFocusOnInteraction="False" Command="{x:Bind ViewModel.ConvertCommand}"
+                    Label="{helpers:Loc Key=Main_Convert}"
+                    ToolTipService.ToolTip="{helpers:Loc Key=Main_Convert_Tooltip}">
+        <AppBarButton.Icon>
+          <FontIcon Glyph="&#xE8AB;" />
+        </AppBarButton.Icon>
+      </AppBarButton>
+      <AppBarButton AllowFocusOnInteraction="False" Command="{x:Bind ViewModel.CompressCommand}"
+                    Label="{helpers:Loc Key=Main_Compress}"
+                    ToolTipService.ToolTip="{helpers:Loc Key=Main_Compress_Tooltip}">
+        <AppBarButton.Icon>
+          <FontIcon Glyph="&#xF012;" />
+        </AppBarButton.Icon>
+      </AppBarButton>
+      <AppBarSeparator />
+      <AppBarButton AllowFocusOnInteraction="False" Command="{x:Bind ViewModel.SettingsCommand}"
+                    Label="{helpers:Loc Key=Main_Settings}"
+                    ToolTipService.ToolTip="{helpers:Loc Key=Main_Settings_Tooltip}">
+        <AppBarButton.Icon>
+          <FontIcon Glyph="&#xE713;" />
+        </AppBarButton.Icon>
+      </AppBarButton>
+    </CommandBar>
+
+    <!-- Left navigation rail (skins with "navigation": "Left"); the toolbar above is hidden then. -->
+    <StackPanel x:Name="NavigationRail" Grid.Row="1" Grid.RowSpan="3" Width="80" Padding="8,4,4,8" Spacing="6"
+                Visibility="Collapsed">
+      <Button Style="{StaticResource RailButtonStyle}" Command="{x:Bind ViewModel.OpenCommand}"
+              ToolTipService.ToolTip="{helpers:Loc Key=Main_Open_Tooltip}"
+              AutomationProperties.Name="{helpers:Loc Key=Main_Open}">
+        <StackPanel Spacing="4">
+          <FontIcon FontSize="18" Glyph="&#xE8E5;" />
+          <TextBlock HorizontalAlignment="Center" TextAlignment="Center" FontSize="11" LineHeight="13"
+                     TextWrapping="Wrap" MaxLines="2" TextTrimming="CharacterEllipsis"
+                     Text="{helpers:Loc Key=Main_Open}" />
+        </StackPanel>
+      </Button>
+      <Button Style="{StaticResource RailButtonStyle}" Command="{x:Bind ViewModel.BackToArchiveCommand}"
+              Visibility="{x:Bind ViewModel.CanReturnToArchive, Mode=OneWay}"
+              AutomationProperties.Name="{helpers:Loc Key=Main_BackToArchive}">
+        <StackPanel Spacing="4">
+          <FontIcon FontSize="18" Glyph="&#xE72B;" />
+          <TextBlock HorizontalAlignment="Center" TextAlignment="Center" FontSize="11" LineHeight="13"
+                     TextWrapping="Wrap" MaxLines="2" TextTrimming="CharacterEllipsis"
+                     Text="{helpers:Loc Key=Main_BackToArchive}" />
+        </StackPanel>
+      </Button>
+      <ToggleButton Style="{StaticResource RailToggleButtonStyle}"
+                    IsChecked="{x:Bind ViewModel.IsMusicVisible, Mode=TwoWay}"
+                    ToolTipService.ToolTip="{helpers:Loc Key=Main_Music_Tooltip}"
+                    AutomationProperties.Name="{helpers:Loc Key=Main_Music}">
+        <StackPanel Spacing="4">
+          <FontIcon FontSize="18" Glyph="&#xE8D6;" />
+          <TextBlock HorizontalAlignment="Center" TextAlignment="Center" FontSize="11" LineHeight="13"
+                     TextWrapping="Wrap" MaxLines="2" TextTrimming="CharacterEllipsis"
+                     Text="{helpers:Loc Key=Main_Music}" />
+        </StackPanel>
+      </ToggleButton>
+      <Button Style="{StaticResource RailButtonStyle}" Command="{x:Bind ViewModel.ConvertCommand}"
+              ToolTipService.ToolTip="{helpers:Loc Key=Main_Convert_Tooltip}"
+              AutomationProperties.Name="{helpers:Loc Key=Main_Convert}">
+        <StackPanel Spacing="4">
+          <FontIcon FontSize="18" Glyph="&#xE8AB;" />
+          <TextBlock HorizontalAlignment="Center" TextAlignment="Center" FontSize="11" LineHeight="13"
+                     TextWrapping="Wrap" MaxLines="2" TextTrimming="CharacterEllipsis"
+                     Text="{helpers:Loc Key=Main_Convert}" />
+        </StackPanel>
+      </Button>
+      <Button Style="{StaticResource RailButtonStyle}" Command="{x:Bind ViewModel.CompressCommand}"
+              ToolTipService.ToolTip="{helpers:Loc Key=Main_Compress_Tooltip}"
+              AutomationProperties.Name="{helpers:Loc Key=Main_Compress}">
+        <StackPanel Spacing="4">
+          <FontIcon FontSize="18" Glyph="&#xF012;" />
+          <TextBlock HorizontalAlignment="Center" TextAlignment="Center" FontSize="11" LineHeight="13"
+                     TextWrapping="Wrap" MaxLines="2" TextTrimming="CharacterEllipsis"
+                     Text="{helpers:Loc Key=Main_Compress}" />
+        </StackPanel>
+      </Button>
+      <Button Style="{StaticResource RailButtonStyle}" Command="{x:Bind ViewModel.SettingsCommand}"
+              ToolTipService.ToolTip="{helpers:Loc Key=Main_Settings_Tooltip}"
+              AutomationProperties.Name="{helpers:Loc Key=Main_Settings}">
+        <StackPanel Spacing="4">
+          <FontIcon FontSize="18" Glyph="&#xE713;" />
+          <TextBlock HorizontalAlignment="Center" TextAlignment="Center" FontSize="11" LineHeight="13"
+                     TextWrapping="Wrap" MaxLines="2" TextTrimming="CharacterEllipsis"
+                     Text="{helpers:Loc Key=Main_Settings}" />
+        </StackPanel>
+      </Button>
+    </StackPanel>
+
+    <Grid x:Name="ContentArea" Grid.Row="2" Grid.Column="1" Margin="8,0,8,8" Style="{StaticResource ContentAreaStyle}">
+      <!-- Welcome / drop zone -->
+      <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="12"
+                  Visibility="{x:Bind ViewModel.IsWelcomeVisible, Mode=OneWay}">
+        <FontIcon FontSize="56" Glyph="&#xE7C3;" Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" />
+        <TextBlock HorizontalAlignment="Center" Style="{StaticResource SubtitleTextBlockStyle}"
+                   Text="{helpers:Loc Key=Main_DropHint}" />
+        <TextBlock HorizontalAlignment="Center" Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                   Text="{helpers:Loc Key=Main_DropSubHint}" />
+        <Button HorizontalAlignment="Center" Style="{StaticResource AccentButtonStyle}"
+                Command="{x:Bind ViewModel.OpenCommand}" Content="{helpers:Loc Key=Main_Open}" />
+      </StackPanel>
+
+      <ContentControl x:Name="ImageHost" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch"
+                      Visibility="{x:Bind ViewModel.IsImageViewerVisible, Mode=OneWay}" />
+      <ContentControl x:Name="VideoHost" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch"
+                      Visibility="{x:Bind ViewModel.IsVideoPlayerVisible, Mode=OneWay}" />
+      <ContentControl x:Name="MusicHost" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch"
+                      Visibility="{x:Bind ViewModel.IsMusicVisible, Mode=OneWay}" />
+      <ContentControl x:Name="ArchiveHost" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch"
+                      Visibility="{x:Bind ViewModel.IsArchiveViewerVisible, Mode=OneWay}" />
+
+      <ProgressRing Width="48" Height="48" IsActive="{x:Bind ViewModel.IsBusy, Mode=OneWay}" />
+    </Grid>
+
+    <InfoBar Grid.Row="4" Grid.Column="1" Margin="8,0,8,8" Severity="Error"
+             IsOpen="{x:Bind HasText(ViewModel.ErrorMessage), Mode=OneWay}"
+             Visibility="{x:Bind VisibleWhenText(ViewModel.ErrorMessage), Mode=OneWay}"
+             Message="{x:Bind ViewModel.ErrorMessage, Mode=OneWay}"
+             CloseButtonCommand="{x:Bind ViewModel.DismissErrorCommand}" />
+
+    <!-- Full screen only: Windows hides its caption buttons, so these appear when the mouse reaches the corner. -->
+    <views:FullScreenCaptionButtons x:Name="CaptionOverlay" Grid.RowSpan="5" Grid.ColumnSpan="2"
+                                    HorizontalAlignment="Right" VerticalAlignment="Top"
+                                    Visibility="Collapsed" Opacity="0" IsHitTestVisible="False">
+      <views:FullScreenCaptionButtons.OpacityTransition>
+        <ScalarTransition Duration="0:0:0.18" />
+      </views:FullScreenCaptionButtons.OpacityTransition>
+    </views:FullScreenCaptionButtons>
+  </Grid>
+</UserControl>

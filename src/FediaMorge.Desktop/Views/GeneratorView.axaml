@@ -1,0 +1,88 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<UserControl
+    x:Class="FediaMorge.Desktop.Views.GeneratorView"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:helpers="using:FediaMorge.Desktop.Helpers"
+    xmlns:viewModels="using:FediaMorge.Desktop.ViewModels"
+    x:DataType="viewModels:GeneratorViewModel">
+
+    <DockPanel Margin="16,12">
+        <StackPanel DockPanel.Dock="Top" Spacing="6" Margin="0,0,0,8">
+            <WrapPanel>
+                <Button Classes="tool" Command="{Binding SurpriseMeCommand}">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <PathIcon Data="{StaticResource Icon.Generator}" />
+                        <TextBlock Text="{helpers:Loc Generator_SurpriseMe}" />
+                    </StackPanel>
+                </Button>
+                <Button Classes="tool" Command="{Binding NewSongCommand}">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <PathIcon Data="{StaticResource Icon.Next}" />
+                        <TextBlock Text="{helpers:Loc Generator_NewSong}" />
+                    </StackPanel>
+                </Button>
+                <Button Classes="tool" Command="{Binding PlayMixCommand}">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <PathIcon Data="{StaticResource Icon.Play}" />
+                        <TextBlock Text="{Binding PlayMixLabel}" />
+                    </StackPanel>
+                </Button>
+                <Button Classes="tool" Content="{helpers:Loc Generator_SelectAll}" Command="{Binding SelectAllCommand}" />
+                <Button Classes="tool" Content="{helpers:Loc Generator_ClearMix}" Command="{Binding ClearMixCommand}" />
+                <Button Classes="tool" Click="OnSaveClick" IsEnabled="{Binding CanSave}">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <PathIcon Data="{StaticResource Icon.Save}" />
+                        <TextBlock Text="{helpers:Loc Generator_SaveSong}" />
+                    </StackPanel>
+                </Button>
+            </WrapPanel>
+            <TextBlock Classes="secondary" TextWrapping="Wrap" Text="{helpers:Loc Generator_Hint}" />
+            <TextBlock Classes="secondary" Text="{Binding SaveStatus}"
+                       IsVisible="{Binding SaveStatus, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+        </StackPanel>
+
+        <ScrollViewer>
+            <ItemsControl ItemsSource="{Binding Groups}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate x:DataType="viewModels:GenreGroupViewModel">
+                        <StackPanel Margin="0,4,12,14" Spacing="8">
+                            <TextBlock Classes="heading" Text="{Binding Name}" />
+                            <ItemsControl ItemsSource="{Binding Genres}">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <WrapPanel ItemWidth="190" />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate x:DataType="viewModels:GenreCardViewModel">
+                                        <Panel Margin="0,0,8,8">
+                                            <Button Classes="genre" Command="{Binding PlayCommand}"
+                                                    AutomationProperties.Name="{Binding Name}">
+                                                <Border Classes="genre" Classes.current="{Binding IsCurrent}"
+                                                        Background="{Binding Background}">
+                                                    <TextBlock VerticalAlignment="Bottom" FontWeight="SemiBold"
+                                                               Foreground="{Binding Foreground}"
+                                                               TextTrimming="CharacterEllipsis" Text="{Binding Name}" />
+                                                </Border>
+                                            </Button>
+                                            <CheckBox HorizontalAlignment="Right" VerticalAlignment="Top"
+                                                      Margin="0,2,6,0" MinWidth="0"
+                                                      IsChecked="{Binding IsInMix}"
+                                                      ToolTip.Tip="{helpers:Loc Generator_AddToMix}"
+                                                      AutomationProperties.Name="{helpers:Loc Generator_AddToMix}" />
+                                        </Panel>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+    </DockPanel>
+</UserControl>

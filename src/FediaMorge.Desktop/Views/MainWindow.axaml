@@ -1,0 +1,14 @@
+<!--
+  Fedia Morge — https://github.com/Sanvirtus/FediaMorge
+  Copyright (C) 2026 Sanvirtus
+  SPDX-License-Identifier: MIT
+-->
+<Window
+    x:Class="FediaMorge.Desktop.Views.MainWindow"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Fedia Morge"
+    Width="1180" Height="780" MinWidth="760" MinHeight="520"
+    Icon="/Assets/FediaMorge.png"
+    Background="{DynamicResource SkinWindowBrush}"
+    DragDrop.AllowDrop="True" />
